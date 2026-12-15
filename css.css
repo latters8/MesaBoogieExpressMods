@@ -1,0 +1,24 @@
+    /* Inline links inside cards / callouts */
+    .card a,
+    .callout a {
+      color: var(--accent-blue);
+      text-decoration: underline;
+      text-decoration-color: rgba(88, 166, 255, 0.4);
+      text-underline-offset: 2px;
+    }
+    .card a:hover,
+    .callout a:hover {
+      text-decoration-color: var(--accent-blue);
+    }
+
+    /* Footer document links */
+    footer a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+    footer .doc-links {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
