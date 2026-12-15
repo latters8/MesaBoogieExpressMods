@@ -1,32 +1,38 @@
 {
-  "name": "Mesa/Boogie Express 5:25 — Rev 1 Mod Guide",
+  "name": "Mesa/Boogie Express 5:25 Rev 1 — Mod Guide",
   "short_name": "Mark 5:25 Mod",
-  "description": "Mesa/Boogie Express 5:25 Rev 1 mod to Mark IIC+ / IV Blue Stripe voicing",
+  "description": "Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: три обратимых мода (R29, C44, R28) в сторону характера Mark IIC+ / Mark IV.",
+  "lang": "ru",
+  "dir": "ltr",
+  "id": "/MesaBoogieExpressMods/",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#0d1117",
-  "theme_color": "#0d1117",
-  "lang": "en",
+  "orientation": "any",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "categories": ["music", "education", "utilities"],
   "icons": [
+    {
+      "src": "assets/img/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
     {
       "src": "assets/img/android-chrome-192x192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "assets/img/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
     },
     {
-      "src": "assets/img/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "src": "assets/img/logo.webp",
+      "sizes": "any",
+      "type": "image/webp",
+      "purpose": "any"
     }
   ]
 }
