@@ -544,13 +544,8 @@ h3 {
 
 .mod-summary { margin: 0; color: var(--ink-soft); font-size: .98rem; }
 
-/* обновление внутри карточки мода */
-.mod-update {
-  margin: 1rem 0 0;
-  padding: .85rem 1rem;
-  font-size: .95rem;
-}
-.mod-update .callout-label { margin-bottom: .35rem; color: var(--amber); }
+/* выноска-обновление: метка акцентом */
+.callout-update .callout-label { color: var(--amber); }
 
 /* технические метки */
 .tag {
