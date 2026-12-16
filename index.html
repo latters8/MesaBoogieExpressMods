@@ -704,18 +704,18 @@
           <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
         </dialog>
 
-        <figure>
-          <img src="assets/img/macro-r30-annotated.webp" alt="Annotated macro of the board with the modified parts marked" width="1650" height="1450" loading="lazy" decoding="async" data-zoom="zoom-macro-r28" data-fallback>
+        <figure class="figure-tall">
+          <img src="assets/img/macro-r30-annotated.webp" alt="Annotated board macro with the modified parts marked by red arrows" width="1952" height="3024" loading="lazy" decoding="async" data-zoom="zoom-macro-r28" data-fallback>
           <div class="img-placeholder" hidden>assets/img/macro-r30-annotated.webp</div>
           <figcaption>
-            <span class="lang-ru"><strong>Экстремальное макро:</strong> припаяйте слюдяной конденсатор 500 В+ параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм, — ~13–17 кГц. У меня стоит 240 пФ / 500 В. На фото установленные детали отмечены красными стрелками.</span>
-            <span class="lang-en"><strong>Extreme macro:</strong> solder a 500 V+ Silver Mica cap across R28's left and right leads, keeping a 1–2 mm air gap from neighboring parts. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with r_a ≈ 62 kΩ: ~13–17 kHz. I have 240 pF / 500 V fitted. The installed parts are marked with red arrows.</span>
+            <span class="lang-ru"><strong>Макро платы после пайки:</strong> припаяйте слюдяной конденсатор 500 В+ параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм, — ~13–17 кГц. У меня стоит 240 пФ / 500 В. На фото установленные детали отмечены красными стрелками.</span>
+            <span class="lang-en"><strong>Board macro after soldering:</strong> solder a 500 V+ Silver Mica cap across R28's left and right leads, keeping a 1–2 mm air gap from neighboring parts. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with r_a ≈ 62 kΩ: ~13–17 kHz. I have 240 pF / 500 V fitted. The installed parts are marked with red arrows.</span>
           </figcaption>
         </figure>
         <dialog id="zoom-macro-r28" class="lightbox" aria-label="Extreme macro of the R28 solder point">
           <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
           <figure>
-            <img src="assets/img/macro-r30-annotated.webp" alt="Annotated macro of the board with the modified parts marked — enlarged" width="1650" height="1450">
+            <img src="assets/img/macro-r30-annotated.webp" alt="Annotated board macro with the modified parts marked by red arrows — enlarged" width="1952" height="3024">
           </figure>
           <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
         </dialog>
@@ -848,10 +848,13 @@
                 <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
                 <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/01-before-clean.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/01-before-clean.mp3" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|clean,чистый,чистая">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/01-before-clean.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
 
@@ -860,10 +863,13 @@
                 <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
                 <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/01-before-highgain.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/01-before-highgain.mp3" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/01-before-highgain.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
           </div>
@@ -877,10 +883,13 @@
                 <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
                 <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/02-mods12-clean.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/02-mods12-clean.mp3" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|clean,чистый,чистая">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/02-mods12-clean.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
 
@@ -889,10 +898,13 @@
                 <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
                 <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/02-mods12-highgain.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/02-mods12-highgain.mp3" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/02-mods12-highgain.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
           </div>
@@ -906,10 +918,13 @@
                 <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
                 <span class="tag tag-amber tag-inline"><span class="lang-ru">Все моды</span><span class="lang-en">All mods</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/03-mods123-clean.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/03-mods123-clean.mp3" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,все моды,03,stage3,all|clean,чистый,чистая">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/03-mods123-clean.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
 
@@ -918,10 +933,13 @@
                 <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
                 <span class="tag tag-amber tag-inline"><span class="lang-ru">Все моды</span><span class="lang-en">All mods</span></span>
               </div>
-              <div class="audio-placeholder">
-                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                <span class="audio-file">assets/audio/03-mods123-highgain.mp3</span>
-                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              <div class="audio-slot" data-audio-src="assets/audio/03-mods123-highgain.mp3" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,все моды,03,stage3,all|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
+                <div class="audio-placeholder">
+                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                  <span class="audio-file">assets/audio/03-mods123-highgain.mp3</span>
+                  <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+                </div>
+                <audio class="audio-player" controls preload="metadata" hidden></audio>
               </div>
             </div>
           </div>

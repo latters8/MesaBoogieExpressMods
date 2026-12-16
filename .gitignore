@@ -1,6 +1,14 @@
 # Исходники фотографий (файлы с камеры) остаются локально.
-# В репозитории хранятся только оптимизированные .webp.
+# В репозитории хранятся только оптимимированные .webp.
 assets/img/*.jpg
 assets/img/*.JPG
 assets/img/*.jpeg
 assets/img/*.JPEG
+
+# Сырые аудиозаписи из DAW (многомегабайтные .wav) остаются локально.
+# На сайт попадают сжатые .mp3 / .m4a / .ogg.
+assets/audio/*.wav
+assets/audio/*.WAV
+assets/audio/*.aif
+assets/audio/*.aiff
+assets/audio/*.flac

@@ -170,6 +170,186 @@
     });
   }
 
+  /* ------------------------------------------------------ аудиозаписи
+     Слот содержит и текстовую заглушку, и настоящий <audio>.
+     Пока файла нет в assets/audio — видна заглушка; как только mp3
+     появляется на сервере, плеер показывается автоматически.
+
+     Список файлов берётся из assets/audio/manifest.json: GitHub Pages
+     не умеет отдавать содержимое каталога. Файл подбирается по имени:
+     точное совпадение с data-audio-src, иначе — по правилу
+     data-audio-match. Правило состоит из групп, разделённых «|»;
+     в каждой группе перечислены альтернативы через запятую. Имя файла
+     подходит слоту, если в каждой группе совпала хотя бы одна
+     альтернатива. Альтернатива из нескольких слов ищется как
+     последовательность слов в имени файла.                        */
+  var AUDIO_DIR = 'assets/audio/';
+
+  function tokenize(value) {
+    return String(value)
+      .toLowerCase()
+      .split(/[^a-z0-9а-яё]+/i)
+      .filter(Boolean);
+  }
+
+  /* Совпадает ли последовательность слов alt с фрагментом tokens. */
+  function containsSequence(tokens, alt) {
+    if (!alt.length) return false;
+    if (alt.length === 1) return tokens.indexOf(alt[0]) !== -1;
+
+    for (var i = 0; i + alt.length <= tokens.length; i++) {
+      var hit = true;
+      for (var j = 0; j < alt.length; j++) {
+        if (tokens[i + j] !== alt[j]) {
+          hit = false;
+          break;
+        }
+      }
+      if (hit) return true;
+    }
+
+    return false;
+  }
+
+  /* Насколько хорошо файл подходит правилу.
+     За каждую группу берём самую «длинную» совпавшую альтернативу:
+     так «mods123» побеждает «01», и файл попадает в правильный этап. */
+  function ruleScore(fileTokens, rule) {
+    var groups = rule.split('|');
+    var score = 0;
+
+    for (var i = 0; i < groups.length; i++) {
+      var alternatives = groups[i].split(',');
+      var best = 0;
+
+      for (var j = 0; j < alternatives.length; j++) {
+        var alt = tokenize(alternatives[j]);
+        if (alt.length && containsSequence(fileTokens, alt)) {
+          best = Math.max(best, alternatives[j].length);
+        }
+      }
+
+      if (!best) return 0;
+      score += best;
+    }
+
+    return score;
+  }
+
+  /* Ведётся один источник на слот: повторный вызов просто меняет файл. */
+  function attachPlayer(slot, fileName) {
+    var player = $('.audio-player', slot);
+    var placeholder = $('.audio-placeholder', slot);
+    if (!player) return;
+
+    var src = AUDIO_DIR + encodeURIComponent(fileName);
+    var label = placeholder && $('.audio-file', placeholder);
+    if (label) label.textContent = src;
+
+    function showPlayer() {
+      if (placeholder) placeholder.hidden = true;
+      player.hidden = false;
+    }
+
+    function showPlaceholder() {
+      player.hidden = true;
+      if (placeholder) placeholder.hidden = false;
+    }
+
+    if (!player.dataset.audioBound) {
+      player.addEventListener('loadedmetadata', showPlayer);
+      player.addEventListener('canplay', showPlayer);
+      player.addEventListener('error', showPlaceholder);
+      player.dataset.audioBound = '1';
+    }
+
+    player.hidden = true;
+    player.src = src;
+    player.load();
+  }
+
+  function initAudioSlots() {
+    var slots = $$('.audio-slot');
+    if (!slots.length) return;
+
+    fetch('assets/audio/manifest.json', { cache: 'no-cache' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('no manifest');
+        return response.json();
+      })
+      .then(function (files) {
+        // манифест — единственный источник правды: файлов в нём нет,
+        // значит и плееров показывать нечего (заглушка остаётся видимой)
+        if (Array.isArray(files)) {
+          applyManifest(files);
+        } else {
+          applyExactNames();
+        }
+      })
+      .catch(function () {
+        // манифеста нет — пробуем только точные имена из разметки
+        applyExactNames();
+      });
+  }
+
+  /* Раскладывает файлы по слотам.
+     Сначала слоты с самыми строгими правилами: чем больше совпало
+     альтернатив, тем увереннее подбор. Это не даёт, например, файлу
+     «Mods 1-2 Highgain.mp3» уехать в слот «сток, хай-гейн». */
+  function applyManifest(files) {
+    var slots = $$('.audio-slot');
+    var used = {};
+
+    var plans = slots.map(function (slot) {
+      return {
+        slot: slot,
+        exact: (slot.getAttribute('data-audio-src') || '').replace(AUDIO_DIR, ''),
+        rule: slot.getAttribute('data-audio-match')
+      };
+    });
+
+    // 1. точные имена из разметки
+    plans.forEach(function (plan) {
+      if (!plan.exact || used[plan.exact]) return;
+      if (files.indexOf(plan.exact) === -1) return;
+      used[plan.exact] = true;
+      attachPlayer(plan.slot, plan.exact);
+      plan.done = true;
+    });
+
+    // 2. подбор по правилам, от строгих к свободным
+    var scored = [];
+
+    plans.forEach(function (plan) {
+      if (plan.done || !plan.rule) return;
+
+      files.forEach(function (file) {
+        if (used[file]) return;
+        var score = ruleScore(tokenize(file), plan.rule);
+        if (score > 0) scored.push({ plan: plan, file: file, score: score });
+      });
+    });
+
+    scored.sort(function (a, b) {
+      return b.score - a.score;
+    });
+
+    scored.forEach(function (item) {
+      if (item.plan.done || used[item.file]) return;
+      item.plan.done = true;
+      used[item.file] = true;
+      attachPlayer(item.plan.slot, item.file);
+    });
+  }
+
+  /* Если манифест недоступен — подставляем имена из разметки как есть. */
+  function applyExactNames() {
+    $$('.audio-slot').forEach(function (slot) {
+      var exact = (slot.getAttribute('data-audio-src') || '').replace(AUDIO_DIR, '');
+      if (exact) attachPlayer(slot, exact);
+    });
+  }
+
   /* ------------------------------------------------------- делегирование */
   document.addEventListener('click', function (event) {
     var target = event.target;
@@ -210,6 +390,7 @@
   function init() {
     initLang();
     initImageFallbacks();
+    initAudioSlots();
     syncHeaderHeight();
     syncNavOverflow();
     updateActive();
