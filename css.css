@@ -53,11 +53,13 @@
   --font-mono: "Cascadia Mono", Consolas, "SF Mono", Menlo, "Roboto Mono", monospace;
 
   /* метрики */
-  --wrap: 70rem;
+  --wrap: 70rem;                 /* шапка: логотип и навигация */
+  --column: 45rem;               /* колонка контента: текст, карточки, таблицы, фото */
   --gutter: clamp(1.15rem, 4vw, 2.5rem);
   --header-h: 104px;   /* фактическое значение выставляет script.js */
   --radius: 3px;
-  --measure: 66ch;
+  /* мера текста = ширина колонки: все блоки страницы выровнены по краям */
+  --measure: var(--column);
 }
 
 /* --------------------------------------------------------------------------
@@ -325,8 +327,10 @@ body[data-lang="ru"] .lang-en { display: none !important; }
 /* --------------------------------------------------------------------------
    4. Каркас страницы
    -------------------------------------------------------------------------- */
+/* колонка контента: ширина текста, карточек, таблиц и фото одна и та же,
+   поэтому правый край у всех блоков совпадает */
 main {
-  max-width: var(--wrap);
+  max-width: calc(var(--column) + var(--gutter) * 2);
   margin: 0 auto;
   padding: clamp(2rem, 5vw, 3.5rem) var(--gutter) 5rem;
 }
@@ -358,14 +362,14 @@ h1 {
   font-size: clamp(1.85rem, 4.6vw, 3rem);
   line-height: 1.1;
   letter-spacing: -.02em;
-  max-width: 20ch;
+  max-width: var(--column);
 }
 
 h2 {
   font-size: clamp(1.3rem, 2.6vw, 1.7rem);
   line-height: 1.2;
   letter-spacing: -.015em;
-  max-width: 30ch;
+  max-width: var(--column);
 }
 
 h3 {
@@ -621,6 +625,12 @@ th, td {
   border-bottom: 1px solid var(--line-soft);
 }
 th:last-child, td:last-child { border-right: 0; }
+
+/* пропорции колонок: в узкой колонке первый столбец иначе сжимается слишком сильно */
+.table-wrap th:first-child,
+.table-wrap td:first-child { width: 26%; }
+.table-wrap th:last-child,
+.table-wrap td:last-child { width: 40%; }
 
 thead th {
   background: var(--bg-panel);
