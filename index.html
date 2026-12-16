@@ -5,28 +5,74 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV</title>
   <meta name="description" content="Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: три обратимых мода (R29, C44, R28) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты и настройки.">
+  <meta name="author" content="latters8">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#14110f">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV">
   <meta property="og:description" content="Три обратимых мода (R29, C44, R28): схемы, точки пайки, расчёты и настройки.">
-  <meta property="og:image" content="assets/img/logo.webp">
+  <meta property="og:url" content="https://latters8.github.io/MesaBoogieExpressMods/">
+  <meta property="og:site_name" content="Express 5:25 Mod Guide">
+  <meta property="og:image" content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mesa/Boogie Mark 5:25 на тёмном фоне — инженерный гайд по модификации усилителя Express 5:25 Rev 1">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV">
+  <meta name="twitter:description" content="Три обратимых мода (R29, C44, R28): схемы, точки пайки, расчёты и настройки.">
+  <meta name="twitter:image" content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png">
 
   <link rel="canonical" href="https://latters8.github.io/MesaBoogieExpressMods/">
+  <link rel="alternate" hreflang="ru" href="https://latters8.github.io/MesaBoogieExpressMods/?lang=ru">
+  <link rel="alternate" hreflang="en" href="https://latters8.github.io/MesaBoogieExpressMods/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://latters8.github.io/MesaBoogieExpressMods/">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/android-chrome-192x192.png">
   <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest.json">
   <link rel="stylesheet" href="css.css">
 
   <link rel="preconnect" href="https://www.youtube-nocookie.com">
   <link rel="preconnect" href="https://www.tone3000.com">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "name": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
+    "headline": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
+    "description": "Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: три обратимых мода (R29, C44, R28) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты, настройки и записи усилителя.",
+    "inLanguage": ["ru", "en"],
+    "url": "https://latters8.github.io/MesaBoogieExpressMods/",
+    "image": "https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-16",
+    "isAccessibleForFree": true,
+    "keywords": "Mesa Boogie, Express 5:25, Mark IIC+, Mark IV, ламповый усилитель, модификация, R29, C44, R28, Contour, tube amp mod",
+    "about": {
+      "@type": "Product",
+      "name": "Mesa/Boogie Express 5:25 Rev 1"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "latters8",
+      "url": "https://github.com/latters8"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "latters8",
+      "url": "https://github.com/latters8"
+    }
+  }
+  </script>
 </head>
 
 <body data-lang="ru">
@@ -834,8 +880,8 @@
       <h3><span class="lang-ru">Собственные аудиозаписи</span><span class="lang-en">Own audio recordings</span></h3>
       <div class="prose">
         <p>
-          <span class="lang-ru">Записи сделаны в три этапа: стоковый усилитель, затем только моды 1 и 2, и наконец все три мода вместе с апдейтом R29. Во всех записях положение регуляторов на обоих каналах одинаковое и соответствует проверенным настройкам, описанным в разделе «Мод 3», а положение микрофона тоже не менялось. Отличается только набор установленных модов.</span>
-          <span class="lang-en">The recordings were made in three stages: the stock amp, then mods 1 and 2 only, and finally all three mods together with the R29 update. In every recording the knob positions on both channels are the same and match the verified settings described in the "Mod 3" section, and the microphone placement did not change either. Only the set of installed mods differs.</span>
+          <span class="lang-ru">Записи сделаны в три этапа: стоковый усилитель, затем только моды 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ, — и наконец все три мода вместе с апдейтом R29. Во всех записях положение регуляторов на обоих каналах одинаковое и соответствует проверенным настройкам, описанным в разделе «Мод 3», а положение микрофона тоже не менялось. Отличается только набор установленных модов.</span>
+          <span class="lang-en">The recordings were made in three stages: the stock amp, then mods 1 and 2 only — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF — and finally all three mods together with the R29 update. In every recording the knob positions on both channels are the same and match the verified settings described in the "Mod 3" section, and the microphone placement did not change either. Only the set of installed mods differs.</span>
         </p>
       </div>
 
@@ -876,7 +922,7 @@
         </section>
 
         <section class="audio-stage">
-          <h4><span class="stage-num">02</span><span class="lang-ru">После модов 1 и 2 — R29 + C44</span><span class="lang-en">After mods 1 and 2 — R29 + C44</span></h4>
+          <h4><span class="stage-num">02</span><span class="lang-ru">После модов 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ (Contour)</span><span class="lang-en">After mods 1 and 2 — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF (Contour)</span></h4>
           <div class="grid-2">
             <div class="demo-slot">
               <div class="demo-header">

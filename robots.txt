@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latters8.github.io/MesaBoogieExpressMods/sitemap.xml
