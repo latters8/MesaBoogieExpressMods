@@ -243,12 +243,12 @@
           <rect x="398" y="149" width="9" height="9" fill="#8baa6a"/>
           <rect x="748" y="113" width="9" height="9" fill="#6d9ac4"/>
 
-          <text x="70" y="36" fill="#d0553f" font-size="12.5" font-family="Consolas, monospace">1 · R29 + 510 kΩ → HPF 36→52 Hz</text>
+          <text x="70" y="36" fill="#d0553f" font-size="12.5" font-family="Consolas, monospace">1 · R29 + 330–360 kΩ → 36→60 Hz</text>
           <text x="332" y="36" fill="#8baa6a" font-size="12.5" font-family="Consolas, monospace">2 · C44 + 0.01 µF → 876→768 Hz</text>
-          <text x="648" y="36" fill="#6d9ac4" font-size="12.5" font-family="Consolas, monospace">3 · R28 + 180/240 pF</text>
+          <text x="648" y="36" fill="#6d9ac4" font-size="12.5" font-family="Consolas, monospace">3 · R28 + 240 pF</text>
 
           <text x="60" y="240" fill="#837868" font-size="12" font-family="Consolas, monospace">60 Hz</text>
-          <text x="142" y="240" fill="#d0553f" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~52 Hz</text>
+          <text x="142" y="240" fill="#d0553f" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~60 Hz</text>
           <text x="402" y="240" fill="#8baa6a" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~768 Hz</text>
           <text x="752" y="240" fill="#6d9ac4" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~13–17 kHz</text>
 
@@ -285,9 +285,25 @@
       <div class="mod-card mod-1">
         <h3><span class="tag tag-1">Mod 1</span><span class="ref">R29</span></h3>
         <p class="mod-summary">
-          <span class="lang-ru"><strong>Добавляем резистор к R29.</strong> Здесь большие оранжевые конденсаторы пропускают слишком много низа на ранней стадии усиления, что даёт рыхлый и бубнящий перегруз. Сеточная утечка перегруза: срез ФВЧ субниза уходит с ~36 Гц до ~52 Гц (с учётом делителя R31: ~53 → ~69 Гц). Низ подтягивается, низкая струна Ми (~82 Гц) остаётся на месте.</span>
-          <span class="lang-en"><strong>Add a resistor to R29.</strong> Here the large orange capacitors pass too much low end at an early amplification stage, resulting in flubby and boomy overdrive. Overdrive grid-leak resistor: shifts the sub-bass HPF cutoff from ~36 Hz to ~52 Hz (with R31 divider: ~53 → ~69 Hz), tightening the low end while keeping the low E string (~82 Hz) intact.</span>
+          <span class="lang-ru"><strong>Добавляем резистор к R29.</strong> Здесь большие оранжевые конденсаторы пропускают слишком много низа на ранней стадии усиления, что даёт рыхлый и бубнящий перегруз. Сеточная утечка перегруза: срез ФВЧ субниза уходит с ~36 Гц до ~60 Гц (с учётом делителя R31: ~53 → ~77 Гц). Низ подтягивается, низкая струна Ми (~82 Гц) остаётся на месте.</span>
+          <span class="lang-en"><strong>Add a resistor to R29.</strong> Here the large orange capacitors pass too much low end at an early amplification stage, resulting in flubby and boomy overdrive. Overdrive grid-leak resistor: shifts the sub-bass HPF cutoff from ~36 Hz to ~60 Hz (with R31 divider: ~53 → ~77 Hz), tightening the low end while keeping the low E string (~82 Hz) intact.</span>
         </p>
+
+        <div class="callout callout-note mod-update">
+          <span class="callout-label">UPD</span>
+          <p>
+            <span class="lang-ru">Поскольку низких частот всё ещё было слишком много, параллельно с существующей связкой резисторов 220 кОм + 510 кОм был установлен дополнительный резистор 1 МОм. В результате звук стал более интересным, чистым и сбалансированным, а эквалайзер стал работать адекватнее — особенно это заметно на басах, даже при включённом Contour. В сочетании с третьим модом удалось получить достаточно ровное звучание.</span>
+            <span class="lang-en">Since there was still too much low end, an additional 1 MΩ resistor was installed in parallel with the existing 220 kΩ + 510 kΩ combination. As a result the sound became more interesting, cleaner and more balanced, and the EQ started working properly — especially noticeable in the bass, even with Contour engaged. Combined with the third mod, a fairly even overall voicing was achieved.</span>
+          </p>
+        </div>
+
+        <div class="callout callout-note mod-update">
+          <span class="callout-label"><span class="lang-ru">Примечание</span><span class="lang-en">Note</span></span>
+          <p>
+            <span class="lang-ru">В комбинации 220 кОм + 510 кОм + 1 МОм можно использовать один дополнительный резистор. Связка 510 кОм + 1 МОм, которая получилась у автора, имеет эквивалентное сопротивление около 338 кОм — поэтому подойдёт один резистор 330–360 кОм (итог ~132–137 кОм).</span>
+            <span class="lang-en">In the 220 kΩ + 510 kΩ + 1 MΩ combination a single additional resistor is enough. The 510 kΩ + 1 MΩ pair the author ended up with has an equivalent resistance of about 338 kΩ — so one 330–360 kΩ resistor will do (total ~132–137 kΩ).</span>
+          </p>
+        </div>
       </div>
 
       <div class="mod-card mod-2">
@@ -304,6 +320,14 @@
           <span class="lang-ru"><strong>Добавляем высоковольтный конденсатор к R28</strong> (анодный резистор 100 кОм лампы V3A). Он сглаживает «песок» в верхней части спектра. Номинальная частота среза: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм у 12AX7, — ~13–17 кГц.</span>
           <span class="lang-en"><strong>Add a high-voltage capacitor to R28</strong> (100 kΩ anode resistor of V3A). It smooths out the high-frequency fizz. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with 12AX7 r_a ≈ 62 kΩ: ~13–17 kHz.</span>
         </p>
+
+        <div class="callout callout-note mod-update">
+          <span class="callout-label"><span class="lang-ru">Выбор автора</span><span class="lang-en">Author's choice</span></span>
+          <p>
+            <span class="lang-ru">Установлен конденсатор <strong>240 пФ, 500 В</strong> — результат очень понравился. Конденсатор на 180 пФ пока не доехал, и ставить его уже нет желания.</span>
+            <span class="lang-en">A <strong>240 pF, 500 V</strong> capacitor was installed — the result was very much liked. The 180 pF cap has not arrived yet, and there is no desire to install it anymore.</span>
+          </p>
+        </div>
       </div>
     </section>
 
@@ -436,8 +460,8 @@
           <img src="assets/img/board-after.webp" alt="Board after installing the mods" width="2247" height="1685" loading="lazy" decoding="async" data-zoom="zoom-board-after" data-fallback>
           <div class="img-placeholder" hidden>assets/img/board-after.webp</div>
           <figcaption>
-            <span class="lang-ru">Установлены первые два элемента: синий резистор 510 кОм поверх R29 и оранжевый конденсатор 0,01 мкФ (0.01 K 100) поверх C44. Поскольку монтаж выполнен методом «этажерки», восстановление на 100% обратимо за пару минут.</span>
-            <span class="lang-en">First two parts installed: blue 510 kOhm / 0.25 W metal-film resistor across R29 and orange 0.01 uF / 100 V (0.01 K 100) film cap across C44. Since we use the "piggyback" mounting method, restoration is 100% reversible in a couple of minutes.</span>
+            <span class="lang-ru">На фото — состояние после первых двух правок: синий резистор 510 кОм поверх R29 и оранжевый конденсатор 0,01 мкФ (0.01 K 100) поверх C44. Позже к R29 добавили ещё резистор 1 МОм — итоговый вариант описан в Моде 1. Поскольку монтаж выполнен методом «этажерки», восстановление на 100% обратимо за пару минут.</span>
+            <span class="lang-en">The photo shows the state after the first two parts: blue 510 kOhm / 0.25 W metal-film resistor across R29 and orange 0.01 uF / 100 V (0.01 K 100) film cap across C44. An extra 1 MΩ resistor was added to R29 later — see Mod 1 for the final combination. Since we use the "piggyback" mounting method, restoration is 100% reversible in a couple of minutes.</span>
           </figcaption>
         </figure>
         <dialog id="zoom-board-after" class="lightbox" aria-label="Board after installing the mods">
@@ -457,8 +481,8 @@
             <span class="lang-en"><strong>Cleaner spring reverb.</strong> Because the reverb driver (left) sits post-preamp, cutting sub-bass at R29 stops low-end rumble from overloading the springs, yielding a crystal-clear reverb tail.</span>
           </li>
           <li>
-            <span class="lang-ru"><strong>Меньше шумов.</strong> Снижение R29 с 220 кОм до ~153,7 кОм уменьшает импеданс сетки, снижая термический шип и фон до усиления. Можно попробовать резисторы с регулируемым значением в пределах ±25%, чтобы подстроить звук по вкусу, но лично я в этом особой необходимости не вижу.</span>
-            <span class="lang-en"><strong>Lower noise floor.</strong> Dropping R29 from 220 kOhm to ~153.7 kOhm lowers grid impedance, reducing thermal hiss and hum before amplification. You can try variable resistors with ±25% range to fine-tune the sound to taste, but personally I don't see much need for it.</span>
+            <span class="lang-ru"><strong>Меньше шумов.</strong> Снижение R29 с 220 кОм до ~133 кОм уменьшает импеданс сетки, снижая термический шип и фон до усиления. Можно попробовать резисторы с регулируемым значением в пределах ±25%, чтобы подстроить звук по вкусу, но лично я в этом особой необходимости не вижу.</span>
+            <span class="lang-en"><strong>Lower noise floor.</strong> Dropping R29 from 220 kOhm to ~133 kOhm lowers grid impedance, reducing thermal hiss and hum before amplification. You can try variable resistors with ±25% range to fine-tune the sound to taste, but personally I don't see much need for it.</span>
           </li>
         </ol>
       </div>
@@ -488,8 +512,8 @@
             <img src="assets/img/macro-r29.webp" alt="Macro shot of the R29 solder point" width="1911" height="1259" loading="lazy" decoding="async" data-zoom="zoom-r29" data-fallback>
             <div class="img-placeholder" hidden>assets/img/macro-r29.webp — Mod 1, R29 close-up</div>
             <figcaption>
-              <span class="lang-ru"><strong>R29 (вертикальный резистор)</strong> находится сразу слева от оранжевого конденсатора 402. Припаяйте резистор 510 кОм / 0,25 Вт металлоплёнкой параллельно его выводам.</span>
-              <span class="lang-en"><strong>R29 (vertical resistor):</strong> located immediately to the left of the orange 402 cap. Solder the 510 kOhm / 0.25 W metal-film resistor piggyback across its leads.</span>
+              <span class="lang-ru"><strong>R29 (вертикальный резистор)</strong> находится сразу слева от оранжевого конденсатора 402. Припаяйте параллельно его выводам один резистор 330–360 кОм / 0,25 Вт металлоплёнкой — это эквивалент связки 510 кОм + 1 МОм (см. Мод 1).</span>
+              <span class="lang-en"><strong>R29 (vertical resistor):</strong> located immediately to the left of the orange 402 cap. Solder a single 330–360 kOhm / 0.25 W metal-film resistor across its leads — equivalent to the 510 kOhm + 1 MOhm pair (see Mod 1).</span>
             </figcaption>
           </figure>
           <dialog id="zoom-r29" class="lightbox" aria-label="Macro shot of the R29 solder point">
@@ -500,8 +524,8 @@
             <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
           </dialog>
           <p class="mod-summary">
-            <span class="lang-ru"><strong>Эффект:</strong> срез ФВЧ с ~36 Гц до ~52 Гц (с делителем R31: ~53 → ~69 Гц) — подтягивается palm-mute. Падает и импеданс сетки (220 кОм → ~153,7 кОм), а значит и шум, и гул в пружинах реверба.</span>
-            <span class="lang-en"><strong>Effect:</strong> shifts HPF cutoff from ~36 Hz to ~52 Hz (with R31 divider in circuit: ~53 → ~69 Hz), tightening palm-mute response. Also lowers grid impedance (220 kΩ → ~153.7 kΩ), reducing noise floor, and cleans up spring reverb.</span>
+            <span class="lang-ru"><strong>Эффект:</strong> срез ФВЧ с ~36 Гц до ~60 Гц (с делителем R31: ~53 → ~77 Гц) — подтягивается palm-mute. Падает и импеданс сетки (220 кОм → ~133 кОм), а значит и шум, и гул в пружинах реверба. На слух низ становится собраннее, а эквалайзер — внятнее, особенно на басах при включённом Contour.</span>
+            <span class="lang-en"><strong>Effect:</strong> shifts HPF cutoff from ~36 Hz to ~60 Hz (with R31 divider in circuit: ~53 → ~77 Hz), tightening palm-mute response. Also lowers grid impedance (220 kΩ → ~133 kΩ), reducing noise floor, and cleans up spring reverb. By ear the low end gets tighter and the EQ more articulate, especially in the bass with Contour engaged.</span>
           </p>
         </div>
 
@@ -560,18 +584,19 @@
               </td>
               <td>
                 <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>+ 510 кОм</strong>
-                <span class="lang-ru"> (итог ~153,7 кОм, 0,25 Вт металлоплёнка; fc ≈ 52 Гц, с делителем R31 ~69 Гц)</span>
-                <span class="lang-en"> (total ~153.7 kΩ, 0.25 W metal film; fc ≈ 52 Hz, with R31 divider ~69 Hz)</span><br>
-                <span class="lang-ru">Золотая середина для 12" V30.</span>
-                <span class="lang-en">Goldilocks for 12" V30.</span>
+                <strong>+ 330–360 кОм</strong>
+                <span class="lang-ru"> (итог ~132–137 кОм, 0,25 Вт металлоплёнка; fc ≈ 60 Гц, с делителем R31 ~77 Гц)</span>
+                <span class="lang-en"> (total ~132–137 kΩ, 0.25 W metal film; fc ≈ 60 Hz, with R31 divider ~77 Hz)</span><br>
+                <span class="lang-ru">Авторский вариант: 510 кОм + 1 МОм параллельно = ~338 кОм, то есть ровно один резистор 330–360 кОм. Низ собраннее, эквалайзер внятнее — особенно на басах при включённом Contour.</span>
+                <span class="lang-en">Author's build: 510 kΩ + 1 MΩ in parallel = ~338 kΩ, which is exactly one 330–360 kΩ resistor. Tighter low end, more articulate EQ — especially in the bass with Contour engaged.</span>
               </td>
               <td>
                 <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
                 <ul>
-                  <li><strong>+ 1 МОм (~180 кОм):</strong> <span class="lang-ru">мягкий срез, fc ≈ 44 Гц — сохраняет больше густого «жира» в нижней середине.</span><span class="lang-en">gentle sub-bass trim, fc ≈ 44 Hz; keeps more low-mid fat.</span></li>
+                  <li><strong>+ 360 кОм (~136,6 кОм):</strong> <span class="lang-ru">близок к рекомендованному варианту, fc ≈ 60 Гц.</span><span class="lang-en">close to the recommended value, fc ≈ 60 Hz.</span></li>
+                  <li><strong>+ 510 кОм (~153,7 кОм):</strong> <span class="lang-ru">промежуточный вариант (fc ≈ 52 Гц) — с ним было рыхлее, чем с добавленным 1 МОм.</span><span class="lang-en">intermediate step (fc ≈ 52 Hz) — flabbier than with the extra 1 MΩ added.</span></li>
                   <li><strong>+ 470 кОм (~150 кОм):</strong> <span class="lang-ru">почти идентично 510 кОм (fc ≈ 53 Гц).</span><span class="lang-en">nearly identical to 510 kΩ (fc ≈ 53 Hz).</span></li>
-                  <li><strong>+ 360 кОм (~136,6 кОм):</strong> <span class="lang-ru">максимально жёсткий, сухой и быстрый низ (fc ≈ 58 Гц) для экстремального джента/трэша.</span><span class="lang-en">tightest, dry fast low-end (fc ≈ 58 Hz) for extreme djent/thrash.</span></li>
+                  <li><strong>+ 1 МОм (~180 кОм):</strong> <span class="lang-ru">мягкий срез, fc ≈ 44 Гц — сохраняет больше густого «жира» в нижней середине.</span><span class="lang-en">gentle sub-bass trim, fc ≈ 44 Hz; keeps more low-mid fat.</span></li>
                 </ul>
               </td>
             </tr>
@@ -608,16 +633,16 @@
               </td>
               <td>
                 <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>+ 180 пФ (~8,8 кГц) или 240 пФ (~6,6 кГц)</strong><br>
-                <span class="lang-ru">Слюда K31-11-2Г (500 В+). Реальная fc с учётом r_a 12AX7 ≈ 62 кОм: ~13–17 кГц.</span>
-                <span class="lang-en">Silver Mica K31-11-2G (500 V+). Actual fc with 12AX7 r_a ≈ 62 kΩ: ~13–17 kHz.</span>
+                <strong>+ 240 пФ / 500 В (~6,6 кГц)</strong><br>
+                <span class="lang-ru">Слюда K31-11-2Г (500 В+). Реальная fc с учётом r_a 12AX7 ≈ 62 кОм: ~13–17 кГц. Выбор автора: 240 пФ — результат очень понравился; 180 пФ не доехал, и ставить его больше нет желания.</span>
+                <span class="lang-en">Silver Mica K31-11-2G (500 V+). Actual fc with 12AX7 r_a ≈ 62 kΩ: ~13–17 kHz. Author's choice: 240 pF — the result was very much liked; the 180 pF has not arrived and there is no desire to install it anymore.</span>
               </td>
               <td>
                 <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
                 <ul>
                   <li><strong>100–120 пФ (500 В+):</strong> <span class="lang-ru">убирает только ультразвуковое шипение, остаётся максимум «стекла» и агрессии.</span><span class="lang-en">ultra-subtle; removes ultrasonic hiss, keeps max bite.</span></li>
-                  <li><strong>180 пФ:</strong> <span class="lang-ru">баланс: чистит высокогейновый шип, сохраняя атаку медиатора.</span><span class="lang-en">balanced; cleans high-gain fizz, keeps pick attack.</span></li>
-                  <li><strong>240 пФ:</strong> <span class="lang-ru">на ~25% глубже срез — текучий, кремовый сустейн Mark IIC+/IV.</span><span class="lang-en">~25% deeper roll-off; liquid creamy Mark IIC+/IV sustain.</span></li>
+                  <li><strong>180 пФ:</strong> <span class="lang-ru">баланс: чистит высокогейновый шип, сохраняя атаку медиатора. У автора пока не доехал, и ставить его уже не планируется.</span><span class="lang-en">balanced; cleans high-gain fizz, keeps pick attack. Has not arrived for the author yet, and is not planned to be installed.</span></li>
+                  <li><strong>240 пФ:</strong> <span class="lang-ru">на ~25% глубже срез — текучий, кремовый сустейн Mark IIC+/IV. Выбор автора.</span><span class="lang-en">~25% deeper roll-off; liquid creamy Mark IIC+/IV sustain. The author's choice.</span></li>
                   <li><strong>330–390 пФ (500 В+):</strong> <span class="lang-ru">тёмный, максимально гладкий винтажный лид-тон (в духе ранних Mark I/II).</span><span class="lang-en">dark, warm vintage lead voicing (early Mark I/II).</span></li>
                 </ul>
               </td>
@@ -642,6 +667,10 @@
         <p>
           <span class="lang-ru">На заводской схеме 100 кОм анодный резистор V3A — это <strong>R28</strong>. Расположение: средний горизонтальный резистор в группе из трёх над конденсатором 402. Проверка: один вывод на анод V3A (1-й вывод, 3-я панелька справа), второй — на шину B+ C.</span>
           <span class="lang-en">On the factory schematic the 100 kΩ anode resistor of V3A is <strong>R28</strong>. Physical location: the middle horizontal resistor of the group of three above the 402 cap. Verification: one lead to the V3A plate (pin 1, 3rd socket from right), the other to the B+ bus C.</span>
+        </p>
+        <p>
+          <span class="lang-ru"><strong>Установлен конденсатор 240 пФ / 500 В</strong> — результат очень понравился. Конденсатор на 180 пФ пока не доехал, и ставить его уже нет желания.</span>
+          <span class="lang-en"><strong>A 240 pF / 500 V capacitor is installed</strong> — the result was very much liked. The 180 pF cap has not arrived yet, and there is no desire to install it anymore.</span>
         </p>
       </div>
 
@@ -682,8 +711,8 @@
           <img src="assets/img/macro-r30.webp" alt="Extreme macro of the R28 solder point" width="3024" height="4032" loading="lazy" decoding="async" data-zoom="zoom-macro-r28" data-fallback>
           <div class="img-placeholder" hidden>assets/img/macro-r30.webp</div>
           <figcaption>
-            <span class="lang-ru"><strong>Экстремальное макро:</strong> припаяйте слюдяной конденсатор 500 В+ параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм, — ~13–17 кГц.</span>
-            <span class="lang-en"><strong>Extreme macro:</strong> solder a 500 V+ Silver Mica cap across R28's left and right leads, keeping a 1–2 mm air gap from neighboring parts. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with r_a ≈ 62 kΩ: ~13–17 kHz.</span>
+            <span class="lang-ru"><strong>Экстремальное макро:</strong> припаяйте слюдяной конденсатор 500 В+ параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм, — ~13–17 кГц. У автора стоит 240 пФ / 500 В.</span>
+            <span class="lang-en"><strong>Extreme macro:</strong> solder a 500 V+ Silver Mica cap across R28's left and right leads, keeping a 1–2 mm air gap from neighboring parts. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with r_a ≈ 62 kΩ: ~13–17 kHz. The author has 240 pF / 500 V fitted.</span>
           </figcaption>
         </figure>
         <dialog id="zoom-macro-r28" class="lightbox" aria-label="Extreme macro of the R28 solder point">
@@ -808,53 +837,153 @@
       <h3><span class="lang-ru">Собственные аудиозаписи</span><span class="lang-en">Own audio recordings</span></h3>
       <div class="prose">
         <p>
-          <span class="lang-ru">Зарезервированные слоты для собственных записей автора до и после мода. Файлы будут размещены по путям ниже.</span>
-          <span class="lang-en">Reserved slots for the author's own before/after recordings of the modded amp. Files will be placed at the paths below.</span>
+          <span class="lang-ru">Записи сделаны в три этапа: стоковый усилитель, затем только моды 1 и 2, и наконец все три мода вместе с апдейтом R29. Во всех записях положение регуляторов на обоих каналах одинаковое и соответствует проверенным настройкам, описанным в разделе «Мод 3», а положение микрофона тоже не менялось. Отличается только набор установленных модов.</span>
+          <span class="lang-en">The recordings were made in three stages: the stock amp, then mods 1 and 2 only, and finally all three mods together with the R29 update. In every recording the knob positions on both channels are the same and match the verified settings described in the "Mod 3" section, and the microphone placement did not change either. Only the set of installed mods differs.</span>
         </p>
       </div>
 
-      <div class="grid-2">
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">До — чистый канал</span><span class="lang-en">Before — clean channel</span></strong>
-            <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
-          </div>
-          <div class="audio-placeholder">
-            <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-            assets/audio/before-clean.mp3
-          </div>
-        </div>
+      <div class="audio-stages">
+        <section class="audio-stage">
+          <h4><span class="stage-num">01</span><span class="lang-ru">До модификаций — стоковый усилитель</span><span class="lang-en">Before modifications — stock amp</span></h4>
+          <div class="grid-2">
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+                <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/01-before-clean.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
 
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">До — хай-гейн</span><span class="lang-en">Before — high gain</span></strong>
-            <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+                <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/01-before-highgain.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
           </div>
-          <div class="audio-placeholder">
-            <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-            assets/audio/before-highgain.mp3
-          </div>
-        </div>
+        </section>
 
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">После — чистый канал</span><span class="lang-en">After — clean channel</span></strong>
-            <span class="tag tag-2 tag-inline"><span class="lang-ru">Мод</span><span class="lang-en">Modded</span></span>
-          </div>
-          <div class="audio-placeholder">
-            <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-            assets/audio/after-clean.mp3
-          </div>
-        </div>
+        <section class="audio-stage">
+          <h4><span class="stage-num">02</span><span class="lang-ru">После модов 1 и 2 — R29 + C44</span><span class="lang-en">After mods 1 and 2 — R29 + C44</span></h4>
+          <div class="grid-2">
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+                <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/02-mods12-clean.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
 
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">После — хай-гейн</span><span class="lang-en">After — high gain</span></strong>
-            <span class="tag tag-2 tag-inline"><span class="lang-ru">Мод</span><span class="lang-en">Modded</span></span>
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+                <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/02-mods12-highgain.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
           </div>
-          <div class="audio-placeholder">
-            <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-            assets/audio/after-highgain.mp3
+        </section>
+
+        <section class="audio-stage">
+          <h4><span class="stage-num">03</span><span class="lang-ru">После всех трёх модов с апдейтом R29 и конденсатором 240 пФ на R28</span><span class="lang-en">After all three mods with the R29 update and the 240 pF cap on R28</span></h4>
+          <div class="grid-2">
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+                <span class="tag tag-amber tag-inline"><span class="lang-ru">Все моды</span><span class="lang-en">All mods</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/03-mods123-clean.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
+
+            <div class="demo-slot">
+              <div class="demo-header">
+                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+                <span class="tag tag-amber tag-inline"><span class="lang-ru">Все моды</span><span class="lang-en">All mods</span></span>
+              </div>
+              <div class="audio-placeholder">
+                <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+                <span class="audio-file">assets/audio/03-mods123-highgain.mp3</span>
+                <span class="audio-state"><span class="lang-ru">файл ещё не загружен</span><span class="lang-en">file not uploaded yet</span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <h3><span class="lang-ru">Условия записи</span><span class="lang-en">Recording setup</span></h3>
+      <div class="card prose">
+        <p>
+          <span class="lang-ru">Все шесть записей сделаны в одном сетапе, поэтому разница между ними — только в установленных модах.</span>
+          <span class="lang-en">All six recordings were made with the same setup, so the only difference between them is the set of installed mods.</span>
+        </p>
+        <div class="spec-list">
+          <div>
+            <dt><span class="lang-ru">Микрофон</span><span class="lang-en">Microphone</span></dt>
+            <dd>RØDE NT1</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Звуковая карта</span><span class="lang-en">Audio interface</span></dt>
+            <dd>Audient iD4 MKII</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Микрофонный кабель</span><span class="lang-en">Microphone cable</span></dt>
+            <dd>Klotz MC2000</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Гитарный кабель</span><span class="lang-en">Guitar cable</span></dt>
+            <dd>D'Addario American Stage</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Расположение микрофона</span><span class="lang-en">Microphone placement</span></dt>
+            <dd>
+              <span class="lang-ru">Очень близко к решётке динамика, примерно на границе между диффузором и его внешним краем — зона перехода «пылезаглушка → конус».</span>
+              <span class="lang-en">Very close to the speaker grille, approximately at the boundary between the speaker cone and its outer edge — the dust cap-to-cone transition area.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Усилитель</span><span class="lang-en">Amplifier</span></dt>
+            <dd><span class="lang-ru">Mesa/Boogie Express 5:25 (первое поколение)</span><span class="lang-en">Mesa/Boogie Express 5:25 (First Generation)</span></dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Режим работы</span><span class="lang-en">Operating mode</span></dt>
+            <dd><span class="lang-ru">5 Вт, класс A</span><span class="lang-en">5 watts, Class A</span></dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Гитара</span><span class="lang-en">Guitar</span></dt>
+            <dd>Fender Custom Shop '62 Heavy Relic Stratocaster</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Звукосниматель</span><span class="lang-en">Pickup</span></dt>
+            <dd>Neck / Bridge</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Струны</span><span class="lang-en">Strings</span></dt>
+            <dd>D'Addario XSE, .009–.042 Mint</dd>
+          </div>
+          <div>
+            <dt><span class="lang-ru">Медиатор</span><span class="lang-en">Guitar pick</span></dt>
+            <dd><span class="lang-ru">Gravity Picks, 1,5 мм</span><span class="lang-en">Gravity Picks, 1.5 mm</span></dd>
           </div>
         </div>
       </div>

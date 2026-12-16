@@ -544,6 +544,14 @@ h3 {
 
 .mod-summary { margin: 0; color: var(--ink-soft); font-size: .98rem; }
 
+/* обновление внутри карточки мода */
+.mod-update {
+  margin: 1rem 0 0;
+  padding: .85rem 1rem;
+  font-size: .95rem;
+}
+.mod-update .callout-label { margin-bottom: .35rem; color: var(--amber); }
+
 /* технические метки */
 .tag {
   display: inline-flex;
@@ -803,6 +811,84 @@ dialog.lightbox img {
   margin-bottom: .3rem;
 }
 
+.audio-placeholder .audio-file {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: .76rem;
+  color: var(--ink-soft);
+  word-break: break-all;
+}
+
+.audio-placeholder .audio-state {
+  display: block;
+  margin-top: .3rem;
+  font-family: var(--font-ui);
+  font-size: .7rem;
+  letter-spacing: .04em;
+  color: var(--ink-faint);
+  opacity: .8;
+}
+
+/* этапы аудиозаписей */
+.audio-stages { margin: 1.75rem 0 2rem; }
+
+.audio-stage { margin-bottom: 1.75rem; }
+.audio-stage:last-child { margin-bottom: 0; }
+
+.audio-stage h4 {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  flex-wrap: wrap;
+  margin: 0 0 .8rem;
+  padding-bottom: .5rem;
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--font-ui);
+  font-size: .86rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+  color: var(--ink-soft);
+}
+
+.audio-stage .stage-num {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .12em;
+  color: var(--amber);
+}
+
+/* условия записи */
+.spec-list {
+  margin: 1.1rem 0 0;
+  border-top: 1px solid var(--line-soft);
+}
+.card.prose > .spec-list { max-width: var(--measure); }
+
+.spec-list > div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 15rem) 1fr;
+  gap: .3rem 1.5rem;
+  padding: .6rem 0;
+  border-bottom: 1px dashed var(--line-soft);
+}
+
+.spec-list dt {
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  padding-top: .15rem;
+}
+
+.spec-list dd {
+  margin: 0;
+  color: var(--ink);
+  font-size: .98rem;
+  line-height: 1.55;
+}
+
 /* --------------------------------------------------------------------------
    12. Послесловие и подвал
    -------------------------------------------------------------------------- */
@@ -923,6 +1009,9 @@ footer a { color: var(--amber); }
     color: var(--ink-faint);
   }
   td ul { margin-top: .4rem; }
+
+  .spec-list > div { grid-template-columns: 1fr; }
+  .spec-list dt { padding-top: 0; }
 }
 
 @media (max-width: 520px) {
