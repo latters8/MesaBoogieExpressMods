@@ -1025,6 +1025,11 @@ footer a { color: var(--amber); }
     border: 0;
     padding: 0;
   }
+  /* карточный режим: таблица одноколоночная, ширины столбцов сбрасываем */
+  .table-wrap th:first-child,
+  .table-wrap td:first-child,
+  .table-wrap th:last-child,
+  .table-wrap td:last-child { width: auto; }
   td + td {
     margin-top: .8rem;
     padding-top: .8rem;
