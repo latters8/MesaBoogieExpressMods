@@ -46,6 +46,7 @@
   --mod-1:       #d0553f;
   --mod-2:       #8baa6a;
   --mod-3:       #6d9ac4;
+  --mod-4:       #d8a25e;
 
   /* типографика */
   --font-body: Georgia, Cambria, "Times New Roman", serif;
@@ -531,6 +532,7 @@ h3 {
 .mod-card.mod-1::before { background: var(--mod-1); }
 .mod-card.mod-2::before { background: var(--mod-2); }
 .mod-card.mod-3::before { background: var(--mod-3); }
+.mod-card.mod-4::before { background: var(--mod-4); }
 
 .mod-card h3 {
   display: flex;
@@ -577,6 +579,7 @@ h3 {
 .tag-1 { color: var(--mod-1); }
 .tag-2 { color: var(--mod-2); }
 .tag-3 { color: var(--mod-3); }
+.tag-4 { color: var(--mod-4); }
 .tag-amber { color: var(--amber); }
 .tag-quiet { color: var(--ink-faint); }
 
