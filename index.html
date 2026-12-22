@@ -92,7 +92,7 @@
 <li><a href="#mods"><span class="lang-ru">Моды</span><span class="lang-en">Mods</span></a></li>
 <li><a href="#safety"><span class="lang-ru">Безопасность</span><span class="lang-en">Safety</span></a></li>
 <li><a href="#board-map"><span class="lang-ru">Плата</span><span class="lang-en">Board</span></a></li>
-<li><a href="#mod-macro"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></a></li>
+<li><a href="#mod-macro"><span class="lang-ru">Мод 1+2</span><span class="lang-en">Mods 1+2</span></a></li>
 <li><a href="#components"><span class="lang-ru">Номиналы</span><span class="lang-en">Values</span></a></li>
 <li><a href="#r28-settings"><span class="lang-ru">Мод 3</span><span class="lang-en">Mod 3</span></a></li>
 <li><a href="#r31-settings"><span class="lang-ru">Мод 4</span><span class="lang-en">Mod 4</span></a></li>
@@ -265,24 +265,28 @@
 <rect fill="#d0553f" height="9" width="9" x="138" y="131"></rect>
 <rect fill="#8baa6a" height="9" width="9" x="398" y="149"></rect>
 <rect fill="#6d9ac4" height="9" width="9" x="748" y="113"></rect>
-<rect fill="#d8a25e" height="9" width="9" x="824" y="72"></rect>
+<rect fill="#d8a25e" height="9" width="9" x="540" y="166"></rect>
+<rect fill="#7faeaa" height="9" width="9" x="824" y="72"></rect>
 <text fill="#d0553f" font-family="Consolas, monospace" font-size="12.5" x="70" y="36">1 · R29 + 1 MΩ → 36→44 Hz</text>
 <text fill="#8baa6a" font-family="Consolas, monospace" font-size="12.5" x="332" y="36">2 · C44 + 0.01 µF → 876→768 Hz</text>
 <text fill="#6d9ac4" font-family="Consolas, monospace" font-size="12.5" x="648" y="36">3 · R28 + 240 pF</text>
-<text fill="#d8a25e" font-family="Consolas, monospace" font-size="12" x="760" y="58">4 · Presence</text>
+<path d="M 485 157 C 510 157, 520 174, 540 174 C 560 174, 575 158, 600 151" fill="none" stroke="#d8a25e" stroke-dasharray="5 4" stroke-linecap="round" stroke-width="2.5"></path>
+<text fill="#d8a25e" font-family="Consolas, monospace" font-size="12" x="448" y="58">4 · R31 optional mid trim</text>
+<text fill="#7faeaa" font-family="Consolas, monospace" font-size="12" x="760" y="58">5 · Presence</text>
 <text fill="#837868" font-family="Consolas, monospace" font-size="12" x="60" y="240">60 Hz</text>
 <text fill="#d0553f" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="142" y="240">~60 Hz</text>
 <text fill="#8baa6a" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="402" y="240">~768 Hz</text>
 <text fill="#6d9ac4" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="752" y="240">~13–17 kHz</text>
-<text fill="#d8a25e" font-family="Consolas, monospace" font-size="11" text-anchor="middle" x="828" y="90">air</text>
+<text fill="#d8a25e" font-family="Consolas, monospace" font-size="11" text-anchor="middle" x="540" y="194">1.5–2.2 kHz*</text>
+<text fill="#7faeaa" font-family="Consolas, monospace" font-size="11" text-anchor="middle" x="828" y="90">air</text>
 <line stroke="#837868" stroke-dasharray="5 4" stroke-width="2.5" x1="560" x2="590" y1="248" y2="248"></line>
 <text fill="#837868" font-family="Consolas, monospace" font-size="12" x="596" y="252">Stock</text>
 <line stroke="#e08b3c" stroke-width="2.5" x1="680" x2="710" y1="248" y2="248"></line>
 <text fill="#e08b3c" font-family="Consolas, monospace" font-size="12" x="716" y="252">Modded</text>
 </svg>
 <figcaption>
-<span class="lang-ru">Схематическая амплитудно-частотная характеристика: иллюстрация характера, а не инструментальное измерение.</span>
-<span class="lang-en">Schematic frequency response — an illustration of the character, not an instrumented measurement.</span>
+<span class="lang-ru">Схематическая АЧХ — иллюстрация характера, не измерение. *Зона R31 показана условно: 180 пФ — мягче, 240 пФ — сильнее; фактическая полоса и глубина зависят от схемы и измерений.</span>
+<span class="lang-en">Schematic frequency response — illustrative, not measured. *The R31 region is indicative only: 180 pF is gentler, 240 pF stronger; actual bandwidth and depth depend on the circuit and measurement.</span>
 </figcaption>
 </figure>
 </section>
@@ -362,7 +366,7 @@
 </p>
 </div>
 <div class="callout callout-warning">
-<span class="callout-label"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></span>
+<span class="callout-label"><span class="lang-ru">Мод 1+2</span><span class="lang-en">Mods 1+2</span></span>
 <p>
 <span class="lang-ru"><strong>Запрещена паяльная кислота.</strong> Используйте только нейтральный флюс (ЛТИ-120, RMA-223, канифоль): кислота разъедает медные дорожки и проводит ток. После пайки промойте ножки 90%+ спиртом.</span>
 <span class="lang-en"><strong>No acid soldering flux.</strong> Use neutral rosin/no-clean flux only (Kester 951, RMA-223). Acid flux corrodes PCB traces and conducts high voltage. Clean joints with 90%+ isopropyl alcohol.</span>
@@ -1085,8 +1089,8 @@
 <div class="section-head">
 <p class="eyebrow"><span class="num">13</span><span class="lang-ru">Послесловие</span><span class="lang-en">Epilogue</span></p>
 <h2>
-<span class="lang-ru">Компромисс — это всегда уступки</span>
-<span class="lang-en">A compromise is always concessions</span>
+<span class="lang-ru">Компромисс — это всегда уступки...</span>
+<span class="lang-en">A compromise is always concessions...</span>
 </h2>
 </div>
 <div class="epilogue prose">
