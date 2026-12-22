@@ -1084,3 +1084,10 @@ footer a { color: var(--amber); }
   .card, .callout, .mod-card, .epilogue, figure, .table-wrap { break-inside: avoid; border-color: #bbb; }
   a { color: #111; }
 }
+
+/* --------------------------------------------------------------------------
+   Mod 5 — R75 Presence. Mod 4 (R31) keeps the amber marker above.
+   -------------------------------------------------------------------------- */
+:root { --mod-5: #7faeaa; }
+.mod-card.mod-5::before { background: var(--mod-5); }
+.tag-5 { color: var(--mod-5); }

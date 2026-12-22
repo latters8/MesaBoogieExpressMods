@@ -1,55 +1,52 @@
 <!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV</title>
-  <meta name="description" content="Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: четыре обратимых мода (R29, C44, R28 и цепь Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты и настройки.">
-  <meta name="author" content="latters8">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#14110f">
-  <meta name="color-scheme" content="dark">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV">
-  <meta property="og:description" content="Четыре обратимых мода (R29, C44, R28 и Presence): схемы, точки пайки, расчёты и настройки.">
-  <meta property="og:url" content="https://latters8.github.io/MesaBoogieExpressMods/">
-  <meta property="og:site_name" content="Express 5:25 Mod Guide">
-  <meta property="og:image" content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mesa/Boogie Mark 5:25 на тёмном фоне — инженерный гайд по модификации усилителя Express 5:25 Rev 1">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV">
-  <meta name="twitter:description" content="Четыре обратимых мода (R29, C44, R28 и Presence): схемы, точки пайки, расчёты и настройки.">
-  <meta name="twitter:image" content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png">
-
-  <link rel="canonical" href="https://latters8.github.io/MesaBoogieExpressMods/">
-  <link rel="alternate" hreflang="ru" href="https://latters8.github.io/MesaBoogieExpressMods/?lang=ru">
-  <link rel="alternate" hreflang="en" href="https://latters8.github.io/MesaBoogieExpressMods/?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://latters8.github.io/MesaBoogieExpressMods/">
-  <link rel="sitemap" type="application/xml" href="sitemap.xml">
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/android-chrome-192x192.png">
-  <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest.json">
-  <link rel="stylesheet" href="css.css">
-
-  <link rel="preconnect" href="https://www.youtube-nocookie.com">
-  <link rel="preconnect" href="https://www.tone3000.com">
-
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Mesa/Boogie Express 5:25 Rev 1 — five reversible tone mods</title>
+<meta content="Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: пять обратимых модов (R29, C44, R28, R31 и R75 / Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты и настройки." name="description"/>
+<meta content="latters8" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="#14110f" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="website" property="og:type"/>
+<meta content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV" property="og:title"/>
+<meta content="Пять обратимых модов (R29, C44, R28, R31 и R75 / Presence): схемы, точки пайки, расчёты и настройки." property="og:description"/>
+<meta content="https://latters8.github.io/MesaBoogieExpressMods/" property="og:url"/>
+<meta content="Express 5:25 Mod Guide" property="og:site_name"/>
+<meta content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Mesa/Boogie Mark 5:25 на тёмном фоне — инженерный гайд по модификации усилителя Express 5:25 Rev 1" property="og:image:alt"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV" name="twitter:title"/>
+<meta content="Пять обратимых модов (R29, C44, R28, R31 и Presence): схемы, точки пайки, расчёты и настройки." name="twitter:description"/>
+<meta content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png" name="twitter:image"/>
+<link href="https://latters8.github.io/MesaBoogieExpressMods/" rel="canonical"/>
+<link href="https://latters8.github.io/MesaBoogieExpressMods/?lang=ru" hreflang="ru" rel="alternate"/>
+<link href="https://latters8.github.io/MesaBoogieExpressMods/?lang=en" hreflang="en" rel="alternate"/>
+<link href="https://latters8.github.io/MesaBoogieExpressMods/" hreflang="x-default" rel="alternate"/>
+<link href="sitemap.xml" rel="sitemap" type="application/xml"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
+<link href="assets/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/img/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/img/favicon.webp" rel="icon" type="image/webp"/>
+<link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="site.webmanifest.json" rel="manifest"/>
+<link href="css.css" rel="stylesheet"/>
+<link href="https://www.youtube-nocookie.com" rel="preconnect"/>
+<link href="https://www.tone3000.com" rel="preconnect"/>
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "name": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
     "headline": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
-    "description": "Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: четыре обратимых мода (R29, C44, R28 и цепь Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты, настройки и записи усилителя.",
+    "description": "Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: пять обратимых модов (R29, C44, R28 и цепь Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты, настройки и записи усилителя.",
     "inLanguage": ["ru", "en"],
     "url": "https://latters8.github.io/MesaBoogieExpressMods/",
     "image": "https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png",
@@ -74,1147 +71,1049 @@
   }
   </script>
 </head>
-
 <body data-lang="ru">
-  <a class="skip-link" href="#main">
-    <span class="lang-ru">К содержанию</span><span class="lang-en">Skip to content</span>
-  </a>
-
-  <header class="site-header">
-    <div class="topbar">
-      <a class="brand" href="#overview">
-        <img class="brand-logo" src="assets/img/logo.webp" alt="" width="1536" height="1024">
-        <span class="brand-text">
-          <span class="brand-title">Express 5:25</span>
-          <span class="brand-sub">Rev 1 · Mark IV</span>
-        </span>
-      </a>
-
-      <nav class="section-nav" aria-label="Разделы гайда / Guide sections">
-        <ul>
-          <li><a href="#overview"><span class="lang-ru">Обзор</span><span class="lang-en">Overview</span></a></li>
-          <li><a href="#chassis"><span class="lang-ru">Разборка</span><span class="lang-en">Chassis</span></a></li>
-          <li><a href="#philosophy"><span class="lang-ru">Подход</span><span class="lang-en">Approach</span></a></li>
-          <li><a href="#mods"><span class="lang-ru">Моды</span><span class="lang-en">Mods</span></a></li>
-          <li><a href="#safety"><span class="lang-ru">Безопасность</span><span class="lang-en">Safety</span></a></li>
-          <li><a href="#board-map"><span class="lang-ru">Плата</span><span class="lang-en">Board</span></a></li>
-          <li><a href="#mod-macro"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></a></li>
-          <li><a href="#components"><span class="lang-ru">Номиналы</span><span class="lang-en">Values</span></a></li>
-          <li><a href="#r28-settings"><span class="lang-ru">Мод 3</span><span class="lang-en">Mod 3</span></a></li>
-          <li><a href="#presence-settings"><span class="lang-ru">Мод 4</span><span class="lang-en">Mod 4</span></a></li>
-          <li><a href="#demo"><span class="lang-ru">Демо</span><span class="lang-en">Demo</span></a></li>
-          <li><a href="#tone3000"><span class="lang-en">NAM A2</span><span class="lang-ru">NAM A2</span></a></li>
-        </ul>
-      </nav>
-
-      <div class="topbar-actions">
-        <div class="lang-switch" role="group" aria-label="Язык / Language">
-          <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
-          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-        </div>
-        <a class="gh-link" href="https://github.com/latters8/MesaBoogieExpressMods" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- ===================== ОБЗОР ===================== -->
-    <section id="overview" class="section hero">
-      <p class="kicker">
-        <span class="lang-ru">Инженерный гайд · модификация усилителя</span>
-        <span class="lang-en">Engineering notes · amp modification</span>
-      </p>
-
-      <h1>
-        <span class="lang-ru">Express 5:25 Rev 1 — путь к характеру Mark IIC+ / IV</span>
-        <span class="lang-en">Express 5:25 Rev 1 — the road to Mark IIC+ / IV voicing</span>
-      </h1>
-
-      <div class="lead">
-        <p>
-          <span class="lang-ru">Ура! Свершилось! Наконец-то добрался до исправления перегруза своего усилителя, про который немало сказано в сети. И сказано мало приятного: от Месы все ждут современного хай-гейна, плотных риффов и певучего соло — особенно в серии Mark.</span>
-          <span class="lang-en">Hooray! It has finally happened. I finally got around to fixing the overdrive of my amp, about which much has been said online — and little of it pleasant. Everyone expects modern high-gain, tight riffs and singing leads from a Mesa, especially from the Mark series.</span>
-        </p>
-        <p>
-          <span class="lang-ru">Сам усилитель изначально весьма хорош: чистый канал более естественный и винтажный, чем у последующих Экспрессов. А вот перегруз: с завода звучит скорее как у Сантаны, а хочется — как у Петруччи.</span>
-          <span class="lang-en">The amp itself is initially quite good: the clean channel is more natural and vintage than in later Express versions. But the overdrive out of the box sounds more like Santana, whereas I want Petrucci.</span>
-        </p>
-        <p>
-          <span class="lang-ru">Долго думал, как сделать такую модификацию с минимальными усилиями и без переделки платы — чтобы её можно было легко сравнить со стоком или вернуть к исходному состоянию. После анализа и сравнения <a href="assets/express-525-550-schematic-en.pdf" target="_blank" rel="noopener noreferrer">схем</a> и отзывов решение нашлось: на всю доработку со сборкой ушло около часа. Низковольтные детали, кстати, пригодились из замолчавшей когда-то педали Deep Blue Delay.</span>
-          <span class="lang-en">I thought for a long time about how to make such a modification with minimal effort and without touching the PCB, so it could be easily compared or reverted to stock. After analyzing and comparing <a href="assets/express-525-550-schematic-en.pdf" target="_blank" rel="noopener noreferrer">schematics</a> and reviews, the solution was found: the whole modification including assembly took about an hour. The low-voltage parts, conveniently, came from a long-silent Deep Blue Delay pedal.</span>
-        </p>
-        <p>
-          <span class="lang-ru">Делюсь, чтобы у всех владельцев этого замечательного усилителя было желание играть на нём, а не выставлять на продажу.</span>
-          <span class="lang-en">I want to share this so that all owners of this wonderful amp have the desire to play it rather than list it for sale.</span>
-        </p>
-      </div>
-
-      <dl class="hero-meta">
-        <div>
-          <dt><span class="lang-ru">Платформа</span><span class="lang-en">Platform</span></dt>
-          <dd>Mesa Express 5:25, ревизия 1</dd>
-        </div>
-        <div>
-          <dt><span class="lang-ru">Правок</span><span class="lang-en">Mods</span></dt>
-          <dd>4 элемента, ~$5</dd>
-        </div>
-        <div>
-          <dt><span class="lang-ru">Обратимость</span><span class="lang-en">Reversibility</span></dt>
-          <dd>100%</dd>
-        </div>
-        <div>
-          <dt><span class="lang-ru">Цель</span><span class="lang-en">Target</span></dt>
-          <dd>Mark IIC+ / Mark IV</dd>
-        </div>
-      </dl>
-
-      <div class="grid-2" style="margin-top:2.5rem">
-        <figure>
-          <img src="assets/img/front-panel.webp" alt="Front Panel Rev 1" width="2576" height="2248" decoding="async" fetchpriority="high" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/front-panel.webp — front panel (Rev 1)</div>
-          <figcaption>
-            <span class="lang-ru">Лицевая панель (1-я ревизия): классическая эргономика с ручками Contour и прямым ламповым трактом без лишних буферов EQ.</span>
-            <span class="lang-en">Front Panel (Rev 1): pure, direct tube signal path with rotary Contour knobs and zero EQ buffer stages.</span>
-          </figcaption>
-        </figure>
-        <figure>
-          <img src="assets/img/rear-panel.webp" alt="Rear Panel" width="1375" height="1200" decoding="async" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/rear-panel.webp — rear panel</div>
-          <figcaption>
-            <span class="lang-ru">Задняя панель: 12" Celestion Vintage 30, разъёмы петли и кабели, идущие к пружинам ревербератора.</span>
-            <span class="lang-en">Rear Panel: 12" Celestion Vintage 30 speaker, FX Loop jacks, and cables leading to the spring reverb tank.</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ===================== РАЗБОРКА ===================== -->
-    <section id="chassis" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">01</span><span class="lang-ru">Разборка</span><span class="lang-en">Chassis</span></p>
-        <h2>
-          <span class="lang-ru">Как безопасно снять шасси комбоусилителя</span>
-          <span class="lang-en">Safe chassis removal procedure</span>
-        </h2>
-      </div>
-
-      <div class="card prose">
-        <ol>
-          <li>
-            <span class="lang-ru">Выключите тумблеры Power / Standby и выдерните сетевой кабель 220 В, затем <strong>включите тумблеры Power / Standby снова</strong> — это поможет разрядить высоковольтные конденсаторы.</span>
-            <span class="lang-en">Switch off <em>Power / Standby</em> and unplug the AC mains power cord — then <strong>switch the Power / Standby toggles back ON</strong> to help discharge the high-voltage capacitors.</span>
-          </li>
-          <li>
-            <span class="lang-ru">Предварительно снизу и сзади отключите все подключённые кабели: штекер динамика Speaker, кабели к пружинам ревербератора (RCA-тюльпаны), футсвитч и провода из петли FX Loop.</span>
-            <span class="lang-en">Disconnect all cables underneath and at the rear first: unplug the <em>Speaker</em> jack, the cables leading to the spring reverb tank (RCA plugs), footswitch, and <em>FX Loop</em> leads.</span>
-          </li>
-          <li>
-            <span class="lang-ru">Придерживая блок снизу, открутите 4 крепёжных болта сверху комбо.</span>
-            <span class="lang-en">Supporting the chassis from below with one hand, unscrew the 4 mounting bolts on top of the cabinet.</span>
-          </li>
-          <li>
-            <span class="lang-ru">Плавно потяните металлическое шасси на себя и уложите его на стол платой вверх. <strong>Можно частично выдвинуть шасси из корпуса — оно хорошо держится на продуманных опорах, открывая доступ к нужным деталям.</strong></span>
-            <span class="lang-en">Smoothly pull the metal chassis toward you and place it upside-down on your workbench. <strong>You can also partially slide the chassis out of the cabinet — it rests securely on the thoughtfully designed supports, giving access to the parts you need.</strong></span>
-          </li>
-        </ol>
-      </div>
-
-      <figure>
-        <img src="assets/img/chassis-partial.webp" alt="Chassis partially pulled out of the cabinet — full board view" width="2247" height="1685" loading="lazy" decoding="async" data-fallback>
-        <div class="img-placeholder" hidden>assets/img/chassis-partial.webp — chassis partially pulled out, full board view</div>
-        <figcaption>
-          <span class="lang-ru">Шасси, выдвинутое из корпуса: доступ ко всей плате без её съёма.</span>
-          <span class="lang-en">Chassis partially pulled out of the cabinet: full access to the board without removing it.</span>
-        </figcaption>
-      </figure>
-    </section>
-
-    <!-- ===================== ПОДХОД ===================== -->
-    <section id="philosophy" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">02</span><span class="lang-ru">Подход</span><span class="lang-en">Approach</span></p>
-        <h2>
-          <span class="lang-ru">Убрать муть и получить подтянутый звук, ДНК которого уже заложено внутри</span>
-          <span class="lang-en">Clear the mud and get the tight sound of an amp whose DNA is already inside</span>
-        </h2>
-      </div>
-
-      <div class="card prose">
-        <p>
-          <span class="lang-ru">Первая ревизия Express 5:25 обладает коротким, прямым ламповым трактом: в ней нет множества реле, оптронов и буферов 5-полосного эквалайзера более поздней версии Plus, благодаря чему усилитель звучит живее и органичнее. Точный расчёт RC-цепей позволил всего четырьмя деталями (и это всё стоит порядка $5) устранить заводские компромиссы и поднять звучание до уровня легендарных Mesa/Boogie Mark IIC+ / Mark IV. По опыту — ближе к характеру серии IV (ну или Mark 5:25, если учитывать выходные лампы). Мод 4 добавляет дозированный Presence в петлю отрицательной обратной связи оконечника: после сглаживания верхней середины в преампе (Мод 3) он возвращает ощущение воздуха, открытости и живой динамики.</span>
-          <span class="lang-en">The first revision of the <strong>Express 5:25</strong> has a short, direct all-tube signal path — no multiple relays, optocouplers and 5-band EQ buffers of the later <em>Plus</em> version, which makes the amp sound livelier and more organic. Precise calculation of the RC networks allowed just four components (and it turned out this all costs around $5) to eliminate the factory compromises and raise the sound to the level of the legendary <strong>Mesa/Boogie Mark IIC+ / Mark IV</strong> — in my experience, closer to the character of the IV series (or, well, Mark 5:25, given the output tubes). Mod 4 adds a controlled Presence response in the power amp negative-feedback loop: after Mod 3 smooths the preamp top end, it restores a sense of air, openness and responsive dynamics.</span>
-        </p>
-
-        <div class="callout callout-warning">
-          <span class="callout-label"><span class="lang-ru">Рекомендация</span><span class="lang-en">Recommendation</span></span>
-          <p>
-            <span class="lang-ru">Найдите время протестировать эти моды как <strong>все вместе</strong>, так и <strong>по отдельности</strong> — так вы услышите, что именно делает каждый из них со звуком. Каждый мод независим и на 100% обратим, но только сравнив сток с каждым шагом, вы поймёте, какое изменение вам действительно нравится. Это самый быстрый способ подобрать <em>свой</em> звук. Заметки "мой выбор" - характеризуют мое предпочтение выбранных элементов для финальной комбинации из четырёх модов. Мод 1 будет отличной отправной точкой, и, скорее всего, достаточен самостоятельно.</span>
-            <span class="lang-en">Find time to test these mods both <strong>all together</strong> and <strong>individually</strong> (one at a time), so you can hear exactly what each one does to the tone. Each mod is independent and 100% reversible — but only by comparing the stock amp against each step will you understand which change you actually like. This is the fastest way to dial in <em>your</em> sound. The "my choice" notes describe my preference for the selected components in the final four-mod combination. Mod 1 is an excellent starting point and is likely sufficient on its own.</span>
-          </p>
-        </div>
-
-        <ul>
-          <li>
-            <span class="lang-ru"><strong>Кривая V и синергия с V30:</strong> сдвиг резонанса LC-контура Contour (C44 + L1 = 1 Гн) с ~876 Гц до ~768 Гц — почти идеальное попадание в классический слайдер 750 Гц серии Mark — вырезает «коробочную» середину. Отсечка субниза (R29), сглаживание ВЧ (R28) и дозированный Presence в оконечнике (Mod 4) стыкуются с горбом динамика V30 на 2–3,5 кГц: уходит «коробочность», остаётся сфокусированный рык.</span>
-            <span class="lang-en"><strong>Classic Mark "V-Curve" &amp; Vintage 30 synergy:</strong> shifting the <em>Contour</em> LC resonance (C44 + L1 = 1 H) from ~876 Hz to ~768 Hz — a near-perfect match to the iconic 750 Hz Mark EQ slider — carves out boxy mids, while tightening the sub-bass HPF (R29), taming fizz (R28) and adding controlled power-amp Presence (Mod 4) work together into the <strong>12" Celestion Vintage 30</strong> upper-midrange punch (2–3.5 kHz).</span>
-          </li>
-          <li>
-            <span class="lang-ru"><strong>Чистый канал не тронут:</strong> тракт Clean остаётся 100% стоковым, но при включённом обновлённом Contour чистый канал обретает прозрачный, винтажный объём в духе Fender Deluxe Reverb.</span>
-            <span class="lang-en"><strong>Untouched clean + bonus:</strong> Channel 1 (<em>Clean</em>) stays 100% stock, yet engaging the deepened <em>Contour</em> yields a transparent, scooped vintage <strong>Fender Deluxe Reverb</strong> sparkle.</span>
-          </li>
-        </ul>
-      </div>
-
-      <figure class="figure-panel">
-        <svg viewBox="0 0 900 260" role="img" aria-label="Frequency response: stock versus modded">
-          <g stroke="#241f1a" stroke-width="1">
-            <line x1="60" y1="70" x2="860" y2="70"/>
-            <line x1="60" y1="170" x2="860" y2="170"/>
-            <line x1="60" y1="220" x2="860" y2="220"/>
-            <line x1="60" y1="60" x2="60" y2="220"/>
-            <line x1="195" y1="60" x2="195" y2="220"/>
-            <line x1="440" y1="60" x2="440" y2="220"/>
-            <line x1="720" y1="60" x2="720" y2="220"/>
-            <line x1="860" y1="60" x2="860" y2="220"/>
-          </g>
-          <line x1="60" y1="120" x2="860" y2="120" stroke="#3d352b" stroke-dasharray="4 4" stroke-width="1"/>
-          <text x="16" y="124" fill="#837868" font-size="12" font-family="Consolas, monospace">0 dB</text>
-
-          <path d="M 60 95 C 130 95, 180 98, 260 105 C 340 115, 410 140, 490 140 C 550 140, 590 95, 650 92 C 730 88, 800 88, 860 92"
-                fill="none" stroke="#837868" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
-          <path d="M 60 165 C 110 150, 155 130, 210 122 C 270 112, 330 145, 420 158 C 490 168, 540 155, 575 112 C 600 88, 640 92, 700 102 C 760 112, 810 135, 860 162"
-                fill="none" stroke="#e08b3c" stroke-width="2.5" stroke-linecap="round"/>
-
-          <rect x="138" y="131" width="9" height="9" fill="#d0553f"/>
-          <rect x="398" y="149" width="9" height="9" fill="#8baa6a"/>
-          <rect x="748" y="113" width="9" height="9" fill="#6d9ac4"/>
-          <rect x="824" y="72" width="9" height="9" fill="#d8a25e"/>
-
-          <text x="70" y="36" fill="#d0553f" font-size="12.5" font-family="Consolas, monospace">1 · R29 + 360 kΩ → 36→60 Hz</text>
-          <text x="332" y="36" fill="#8baa6a" font-size="12.5" font-family="Consolas, monospace">2 · C44 + 0.01 µF → 876→768 Hz</text>
-          <text x="648" y="36" fill="#6d9ac4" font-size="12.5" font-family="Consolas, monospace">3 · R28 + 180 pF</text>
-          <text x="760" y="58" fill="#d8a25e" font-size="12" font-family="Consolas, monospace">4 · Presence</text>
-
-          <text x="60" y="240" fill="#837868" font-size="12" font-family="Consolas, monospace">60 Hz</text>
-          <text x="142" y="240" fill="#d0553f" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~60 Hz</text>
-          <text x="402" y="240" fill="#8baa6a" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~768 Hz</text>
-          <text x="752" y="240" fill="#6d9ac4" font-size="12" font-family="Consolas, monospace" text-anchor="middle">~13–17 kHz</text>
-          <text x="828" y="90" fill="#d8a25e" font-size="11" font-family="Consolas, monospace" text-anchor="middle">air</text>
-
-          <line x1="560" y1="248" x2="590" y2="248" stroke="#837868" stroke-width="2.5" stroke-dasharray="5 4"/>
-          <text x="596" y="252" fill="#837868" font-size="12" font-family="Consolas, monospace">Stock</text>
-          <line x1="680" y1="248" x2="710" y2="248" stroke="#e08b3c" stroke-width="2.5"/>
-          <text x="716" y="252" fill="#e08b3c" font-size="12" font-family="Consolas, monospace">Modded</text>
-        </svg>
-        <figcaption>
-          <span class="lang-ru">Схематическая амплитудно-частотная характеристика: иллюстрация характера, а не инструментальное измерение.</span>
-          <span class="lang-en">Schematic frequency response — an illustration of the character, not an instrumented measurement.</span>
-        </figcaption>
-      </figure>
-    </section>
-
-    <!-- ===================== ТРИ МОДА ===================== -->
-    <section id="mods" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">03</span><span class="lang-ru">Четыре мода</span><span class="lang-en">The four mods</span></p>
-        <h2>
-          <span class="lang-ru">Обзор: четыре независимых изменения</span>
-          <span class="lang-en">Overview: four independent modifications</span>
-        </h2>
-      </div>
-
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Принцип</span><span class="lang-en">Principle</span></span>
-        <p>
-          <span class="lang-ru">Каждый мод затрагивает один отдельный компонент: к его выводам параллельно добавляется один резистор или конденсатор. Каждая правка влияет на свою характеристику и <strong>может быть выполнена независимо от других</strong> — по вкусу и предпочтениям.</span>
-          <span class="lang-en">Each mod affects a single separate component by adding one additional resistor or capacitor <strong>in parallel</strong> to its leads. Each modification affects its own characteristic and <strong>can be performed independently of the others</strong> — to taste or preference.</span>
-        </p>
-      </div>
-
-      <div class="mod-card mod-1">
-        <h3><span class="tag tag-1">Mod 1</span><span class="ref">R29</span></h3>
-        <p class="mod-summary">
-          <span class="lang-ru"><strong>Добавляем резистор 360 кОм / 0,25 Вт к R29.</strong> Здесь большие оранжевые конденсаторы пропускают слишком много низа на ранней стадии усиления, что даёт рыхлый и бубнящий перегруз. Сеточная утечка перегруза: срез ФВЧ субниза уходит с ~36 Гц до ~60 Гц (с учётом делителя R31: ~53 → ~77 Гц). Низ подтягивается, низкая струна Ми (~82 Гц) остаётся на месте.</span>
-          <span class="lang-en"><strong>Add a 360 kΩ / 0.25 W resistor to R29.</strong> Here the large orange capacitors pass too much low end at an early amplification stage, resulting in flubby and boomy overdrive. Overdrive grid-leak resistor: shifts the sub-bass HPF cutoff from ~36 Hz to ~60 Hz (with R31 divider: ~53 → ~77 Hz), tightening the low end while keeping the low E string (~82 Hz) intact.</span>
-        </p>
-
-
-        
-      </div>
-
-      <div class="mod-card mod-2">
-        <h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
-        <p class="mod-summary">
-          <span class="lang-ru"><strong>Добавляем конденсатор к C44.</strong> Фильтр Contour углубляет V-вырез: в заводском варианте предустановленная форма эквалайзера слишком мягко срезает середину. С конденсатором вырез становится глубже и классическим — месовским. При L1 = 1 Гн резонанс смещается с ~876 Гц до ~768 Гц.</span>
-          <span class="lang-en"><strong>Add a capacitor to C44.</strong> Contour filter — deepens the V-scoop. In the stock version the preset EQ shape cuts the mids too gently. With the capacitor the scoop becomes deeper and more classic, Mesa-style. With L1 = 1 H, resonance shifts from ~876 Hz to ~768 Hz.</span>
-        </p>
-      </div>
-
-      <div class="mod-card mod-3">
-        <h3><span class="tag tag-3">Mod 3</span><span class="ref">R28</span></h3>
-        <p class="mod-summary">
-          <span class="lang-ru"><strong>Добавляем высоковольтный конденсатор к R28</strong> (анодный резистор 100 кОм лампы V3A). Он сглаживает «песок» в верхней части спектра. Номинальная частота среза: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм у 12AX7, — ~13–17 кГц.</span>
-          <span class="lang-en"><strong>Add a high-voltage capacitor to R28</strong> (100 kΩ anode resistor of V3A). It smooths out the high-frequency fizz. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with 12AX7 r_a ≈ 62 kΩ: ~13–17 kHz.</span>
-        </p>
-
-      </div>
-
-      <div class="mod-card mod-4">
-        <h3><span class="tag tag-4">Mod 4</span><span class="ref">R75 · NFB · 33 kΩ</span></h3>
-        <p class="mod-summary">
-          <span class="lang-ru"><strong>Добавляем последовательную RC-цепочку 0,01 мкФ + 470 Ом</strong> параллельно штатному резистору R75 (33 кОм) в петле отрицательной обратной связи оконечника. Цепочка формирует дозированный Presence: возвращает верхний «воздух», открытость и более живую динамическую отдачу, компенсируя сглаживание Мода 3 без чрезмерной резкости.</span>
-          <span class="lang-en"><strong>Add a 0.01 µF + 470 Ω series RC network</strong> across the stock R75 resistor (33 kΩ) in the power amp negative-feedback loop. This creates a controlled Presence response: restoring high-frequency air, openness and more responsive dynamics while balancing Mod 3 without excessive bite.</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ===================== БЕЗОПАСНОСТЬ ===================== -->
-    <section id="safety" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">04</span><span class="lang-ru">Безопасность</span><span class="lang-en">Safety</span></p>
-        <h2>
-          <span class="lang-ru">Критические предостережения и правила пайки</span>
-          <span class="lang-en">Critical safety and soldering rules</span>
-        </h2>
-      </div>
-
-      <div class="callout callout-danger">
-        <span class="callout-label"><span class="lang-ru">Опасно · высокое напряжение</span><span class="lang-en">Danger · high voltage</span></span>
-        <p>
-          <span class="lang-ru"><strong>380–400 В DC.</strong> Выждите 5 минут после отключения сети и проверьте мультиметром 0 В на двух больших синих конденсаторах блока питания слева.</span>
-          <span class="lang-en"><strong>Lethal high voltage (380–400 V DC).</strong> Wait 5 minutes after unplugging and verify 0 V DC across the two large blue filter caps on the left side of the board with a multimeter.</span>
-        </p>
-      </div>
-
-      <div class="callout callout-warning">
-        <span class="callout-label"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></span>
-        <p>
-          <span class="lang-ru"><strong>Запрещена паяльная кислота.</strong> Используйте только нейтральный флюс (ЛТИ-120, RMA-223, канифоль): кислота разъедает медные дорожки и проводит ток. После пайки промойте ножки 90%+ спиртом.</span>
-          <span class="lang-en"><strong>No acid soldering flux.</strong> Use neutral rosin/no-clean flux only (Kester 951, RMA-223). Acid flux corrodes PCB traces and conducts high voltage. Clean joints with 90%+ isopropyl alcohol.</span>
-        </p>
-      </div>
-
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Вольтаж деталей</span><span class="lang-en">Voltage ratings</span></span>
-        <p>
-          <span class="lang-ru">Моды 1 и 2 относятся к низковольтным цепям; для них в этой конфигурации указаны детали 0,25 Вт и 100 В. Мод 3 (R28) находится в анодной цепи V3A, поэтому конденсатор должен иметь номинал 500 В или выше. Мод 4 выполняется на резисторе R75 (33 кОм) в цепи NFB: не считайте этот узел автоматически цепью с 0 В DC — до выбора рабочего напряжения компонентов проверьте мультиметром постоянное напряжение на обоих выводах R75 относительно шасси и между выводами, при полностью разряженном усилителе. Применяйте детали 0,25 Вт и 100 В только после подтверждения фактического напряжения и допустимой мощности.</span>
-          <span class="lang-en">Mods 1 &amp; 2 are in low-voltage control/grid paths; the specified parts are 0.25 W and 100 V. <strong>Mod 3 (R28)</strong> is in the V3A plate circuit, so its capacitor must be rated <strong>500 V or higher</strong>. Mod 4 is installed across R75 (33 kΩ) in the NFB circuit: do not automatically assume this node is at 0 V DC. With the amp fully discharged, measure DC voltage from both R75 leads to chassis and across the resistor before selecting component voltage and power ratings. Use 0.25 W / 100 V parts only after confirming the actual voltage and dissipation.</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ===================== КАРТА ПЛАТЫ ===================== -->
-    <section id="board-map" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">05</span><span class="lang-ru">Карта платы</span><span class="lang-en">Board map</span></p>
-        <h2>
-          <span class="lang-ru">Где искать элементы</span>
-          <span class="lang-en">Where to find the elements</span>
-        </h2>
-      </div>
-
-      <div class="prose">
-        <p>
-          <span class="lang-ru">Общие виды шасси со всеми тремя целевыми зонами. Крупные макро-фото каждой точки пайки — в следующих разделах.</span>
-          <span class="lang-en">General views of the chassis with all four target zones marked. For close-up macro photos of each solder point, see the next two sections.</span>
-        </p>
-      </div>
-
-      <div class="card prose">
-        <h3>
-          <span class="lang-ru">Навигация по узлам</span>
-          <span class="lang-en">Zone navigation</span>
-        </h3>
-        <p>
-          <span class="lang-ru">Ориентиры: конденсатор Orange Drop MESA USA 402, между 2-й и 3-й панельками ламп 12AX7 слева и справа; крупные оранжевые конденсаторы MESA USA 411 + 447 сверху, большой синий электролит снизу.</span>
-          <span class="lang-en">Landmarks: the Orange Drop MESA USA 402 cap, between the 2nd and 3rd 12AX7 sockets left and right; large orange MESA USA 411 + 447 caps above and the large blue electrolytic below.</span>
-        </p>
-        <ul>
-          <li>
-            <strong>R29</strong> —
-            <span class="lang-ru">вертикальный кремовый резистор сразу слева от оранжевого конденсатора MESA USA 402. Маркировка полосами: красная-красная-чёрная-оранжевая-коричневая (220 кОм).</span>
-            <span class="lang-en">vertical cream-colored resistor immediately left of the orange MESA USA 402 cap. Color code: red-red-black-orange-brown (220 kΩ).</span>
-          </li>
-          <li>
-            <strong>C44</strong> —
-            <span class="lang-ru">два бордовых конденсатора Contour, соединённых клеем (нужен правый, ближе к конденсатору MESA USA 402). Проверьте реальный номинал на плате — по схеме 0,033 мкФ.</span>
-            <span class="lang-en">two maroon Contour capacitors glued together (we need the right one, closer to the orange MESA USA 402 cap). Verify the actual value on the board — schematic shows 0.033 µF.</span>
-          </li>
-          <li>
-            <strong>R28</strong> —
-            <span class="lang-ru">средний горизонтальный резистор прямо над 402, в группе из трёх (верхний и нижний — по 15 кОм, средний — 100 кОм, полосы: коричневая-чёрная-жёлтая-золотая). Анодный резистор V3A. Проверка: один вывод звонится на анод V3A (1-й вывод, 3-я панелька справа), второй — на шину B+ C.</span>
-            <span class="lang-en">middle horizontal resistor right above 402, in a group of three (top and bottom are 15 kΩ, middle is 100 kΩ, brown-black-yellow-gold). Anode resistor of V3A. Verification: one lead goes to the V3A plate (pin 1, 3rd socket from right), the other to the B+ bus C.</span>
-          </li>
-          <li>
-            <strong>Mod 4 · R75 · NFB 33 kΩ</strong> —
-            <span class="lang-ru">резистор R75 (33 кОм) — нижний правый элемент в ряду из трёх, под крайней правой ламповой панелькой фазоинвертора V4; непосредственно слева от оранжевого диска с маркировкой 005. Цветовые полосы по описанию: оранжевая-оранжевая-красная-красная-коричневая. Перед пайкой подтвердите номинал и электрические соединения мультиметром.</span>
-            <span class="lang-en">resistor R75 (33 kΩ), the lower-right element in the row of three, below the far-right V4 phase-inverter tube socket and immediately left of the orange disc marked 005. Reported color bands: orange-orange-red-red-brown. Confirm its value and electrical connections with a meter before soldering.</span>
-          </li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h3><span class="tag tag-quiet tag-inline">Before</span></h3>
-        <figure>
-          <img src="assets/img/board-before.webp" alt="Factory board before modifications" width="4032" height="3024" loading="lazy" decoding="async" data-zoom="zoom-board-before" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/board-before.webp</div>
-          <figcaption>
-            <span class="lang-ru">Слева два синих электролита БП (точка проверки 0 В), по центру 5 ламповых панелей BELTON. Все четыре элемента монтируются «этажеркой» вокруг 2-й и 3-й ламповых панелей справа, без снятия главной платы и выпаивания штатных элементов.</span>
-            <span class="lang-en">On the left sit the two large blue high-voltage filter caps (mandatory 0 V test point); along the center sit five BELTON tube sockets. All four components solder "piggyback" style around the <strong>2nd and 3rd sockets from the right</strong> without removing the main PCB.</span>
-          </figcaption>
-        </figure>
-        <dialog id="zoom-board-before" class="lightbox" aria-label="Factory board before modifications">
-          <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-          <figure>
-            <img src="assets/img/board-before.webp" alt="Factory board before modifications — enlarged" width="4032" height="3024">
-          </figure>
-          <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-        </dialog>
-      </div>
-
-      <div class="card">
-        <h3><span class="tag tag-quiet tag-inline">Target zones</span></h3>
-        <figure>
-          <img src="assets/img/board-targets.webp" alt="Three modification zones marked on the board" width="1625" height="1219" loading="lazy" decoding="async" data-zoom="zoom-board-targets" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/board-targets.webp</div>
-          <figcaption>
-            <span class="lang-ru">На этом исходном фото отмечены три точки: <span class="tag tag-1 tag-inline">красная</span> R29 · <span class="tag tag-2 tag-inline">зелёная</span> C44 · <span class="tag tag-3 tag-inline">синяя</span> R28.</span>
-            <span class="lang-en">This existing photo marks three of the four modification points: <span class="tag tag-1 tag-inline">red</span> R29 · <span class="tag tag-2 tag-inline">green</span> C44 · <span class="tag tag-3 tag-inline">blue</span> R28.</span>
-          </figcaption>
-        </figure>
-        <dialog id="zoom-board-targets" class="lightbox" aria-label="Three modification zones">
-          <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-          <figure>
-            <img src="assets/img/board-targets.webp" alt="Three modification zones — enlarged" width="1625" height="1219">
-          </figure>
-          <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-        </dialog>
-        <ul>
-          <li><span class="tag tag-1 tag-inline">R29</span> <span class="lang-ru">сеточная утечка перегруза — убирает рыхлый субниз.</span><span class="lang-en">overdrive grid-leak resistor — tightens flubby sub-bass.</span></li>
-          <li><span class="tag tag-2 tag-inline">C44</span> <span class="lang-ru">фильтр Contour — углубляет V-вырез.</span><span class="lang-en">Contour filter cap — deepens the mid-scoop.</span></li>
-          <li><span class="tag tag-3 tag-inline">R28</span> <span class="lang-ru">анодный резистор перегруза — сглаживает «песок» ВЧ.</span><span class="lang-en">plate load resistor — smooths upper-treble fizz.</span></li>
-          <li><span class="tag tag-4 tag-inline">R75 · 33 kΩ</span> <span class="lang-ru">нижний резистор петли NFB — узел Presence (см. раздел «Мод 4»).</span><span class="lang-en">lower NFB resistor — Presence node (see “Mod 4”).</span></li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h3><span class="tag tag-amber tag-inline">After</span></h3>
-        <figure>
-          <img src="assets/img/board-after.webp" alt="Board after installing the mods" width="2247" height="1685" loading="lazy" decoding="async" data-zoom="zoom-board-after" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/board-after.webp</div>
-          <figcaption>
-            <span class="lang-ru">После замены файла board-after.webp на актуальное фото финальной платы: Mod 1 — один резистор 360 кОм поверх R29; Mod 2 — конденсатор 0,01 мкФ на C44; Mod 3 — слюдяной конденсатор 180 пФ / 500 В на R28; Mod 4 — последовательная цепочка 0,01 мкФ + 470 Ом параллельно резистору R75 (33 кОм) в цепи NFB. Монтаж piggyback остаётся обратимым.</span>
-            <span class="lang-en">After replacing board-after.webp with the current final-board photo: Mod 1 — one 360 kΩ resistor across R29; Mod 2 — 0.01 µF capacitor across C44; Mod 3 — 180 pF / 500 V silver-mica capacitor across R28; Mod 4 — a 0.01 µF + 470 Ω series network across R75 (33 kΩ) in the NFB circuit. The piggyback installation remains reversible.</span>
-          </figcaption>
-        </figure>
-        <dialog id="zoom-board-after" class="lightbox" aria-label="Board after installing the mods">
-          <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-          <figure>
-            <img src="assets/img/board-after.webp" alt="Board after installing the mods — enlarged" width="2247" height="1685">
-          </figure>
-          <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-        </dialog>
-      </div>
-
-      <div class="callout callout-note callout-update">
-        <span class="callout-label">UPD</span>
-        <p>
-          <span class="lang-ru">Поскольку низких частот всё ещё было слишком много, параллельно с существующей связкой резисторов 220 кОм + 510 кОм был установлен дополнительный резистор 1 МОм. В результате звук стал более интересным, чистым и сбалансированным, а эквалайзер стал работать адекватнее — особенно это заметно на басах, даже при включённом Contour. В сочетании с третьим модом удалось получить достаточно ровное звучание.</span>
-          <span class="lang-en">Since there was still too much low end, an additional 1 MΩ resistor was installed in parallel with the existing 220 kΩ + 510 kΩ combination. As a result the sound became more interesting, cleaner and more balanced, and the EQ started working properly — especially noticeable in the bass, even with Contour engaged. Combined with the third mod, a fairly even overall voicing was achieved.</span>
-        </p>
-      </div>
-
-
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Примечание</span><span class="lang-en">Note</span></span>
-        <p>
-          <span class="lang-ru">В комбинации 220 кОм + 510 кОм + 1 МОм можно использовать один дополнительный резистор. Связка 510 кОм + 1 МОм, которая получилась у меня, имеет эквивалентное сопротивление около 338 кОм — поэтому для финальной конфигурации выбран один резистор 360 кОм (итог 220 кОм || 360 кОм ≈ 136,6 кОм).</span>
-          <span class="lang-en">In the 220 kΩ + 510 kΩ + 1 MΩ combination a single additional resistor is enough. The 510 kΩ + 1 MΩ pair I ended up with has an equivalent resistance of about 338 kΩ — so the final configuration uses one 360 kΩ resistor (220 kΩ || 360 kΩ ≈ 136.6 kΩ).</span>
-        </p>
-      </div>
-
+<a class="skip-link" href="#main">
+<span class="lang-ru">К содержанию</span><span class="lang-en">Skip to content</span>
+</a>
+<header class="site-header">
+<div class="topbar">
+<a class="brand" href="#overview">
+<img alt="" class="brand-logo" height="1024" src="assets/img/logo.webp" width="1536"/>
+<span class="brand-text">
+<span class="brand-title">Express 5:25</span>
+<span class="brand-sub">Rev 1 · Mark IV</span>
+</span>
+</a>
+<nav aria-label="Разделы гайда / Guide sections" class="section-nav">
+<ul>
+<li><a href="#overview"><span class="lang-ru">Обзор</span><span class="lang-en">Overview</span></a></li>
+<li><a href="#chassis"><span class="lang-ru">Разборка</span><span class="lang-en">Chassis</span></a></li>
+<li><a href="#philosophy"><span class="lang-ru">Подход</span><span class="lang-en">Approach</span></a></li>
+<li><a href="#mods"><span class="lang-ru">Моды</span><span class="lang-en">Mods</span></a></li>
+<li><a href="#safety"><span class="lang-ru">Безопасность</span><span class="lang-en">Safety</span></a></li>
+<li><a href="#board-map"><span class="lang-ru">Плата</span><span class="lang-en">Board</span></a></li>
+<li><a href="#mod-macro"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></a></li>
+<li><a href="#components"><span class="lang-ru">Номиналы</span><span class="lang-en">Values</span></a></li>
+<li><a href="#r28-settings"><span class="lang-ru">Мод 3</span><span class="lang-en">Mod 3</span></a></li>
+<li><a href="#r31-settings"><span class="lang-ru">Мод 4</span><span class="lang-en">Mod 4</span></a></li>
+<li><a href="#presence-settings"><span class="lang-ru">Мод 5</span><span class="lang-en">Mod 5</span></a></li>
+<li><a href="#demo"><span class="lang-ru">Демо</span><span class="lang-en">Demo</span></a></li>
+<li><a href="#tone3000"><span class="lang-en">NAM A2</span><span class="lang-ru">NAM A2</span></a></li>
+</ul>
+</nav>
+<div class="topbar-actions">
+<div aria-label="Язык / Language" class="lang-switch" role="group">
+<button aria-pressed="true" data-lang-btn="ru" type="button">RU</button>
+<button aria-pressed="false" data-lang-btn="en" type="button">EN</button>
+</div>
+<a class="gh-link" href="https://github.com/latters8/MesaBoogieExpressMods" rel="noopener noreferrer" target="_blank">GitHub</a>
+</div>
+</div>
+</header>
+<main id="main">
+<!-- ===================== ОБЗОР ===================== -->
+<section class="section hero" id="overview">
+<p class="kicker">
+<span class="lang-ru">Инженерный гайд · модификация усилителя</span>
+<span class="lang-en">Engineering notes · amp modification</span>
+</p>
+<h1>
+<span class="lang-ru">Express 5:25 Rev 1 — путь к характеру Mark IIC+ / IV</span>
+<span class="lang-en">Express 5:25 Rev 1 — the road to Mark IIC+ / IV voicing</span>
+</h1>
+<div class="lead">
+<p>
+<span class="lang-ru">Ура! Свершилось! Наконец-то добрался до исправления перегруза своего усилителя, про который немало сказано в сети. И сказано мало приятного: от Месы все ждут современного хай-гейна, плотных риффов и певучего соло — особенно в серии Mark.</span>
+<span class="lang-en">Hooray! It has finally happened. I finally got around to fixing the overdrive of my amp, about which much has been said online — and little of it pleasant. Everyone expects modern high-gain, tight riffs and singing leads from a Mesa, especially from the Mark series.</span>
+</p>
+<p>
+<span class="lang-ru">Сам усилитель изначально весьма хорош: чистый канал более естественный и винтажный, чем у последующих Экспрессов. А вот перегруз: с завода звучит скорее как у Сантаны, а хочется — как у Петруччи.</span>
+<span class="lang-en">The amp itself is initially quite good: the clean channel is more natural and vintage than in later Express versions. But the overdrive out of the box sounds more like Santana, whereas I want Petrucci.</span>
+</p>
+<p>
+<span class="lang-ru">Долго думал, как сделать такую модификацию с минимальными усилиями и без переделки платы — чтобы её можно было легко сравнить со стоком или вернуть к исходному состоянию. После анализа и сравнения <a href="assets/express-525-550-schematic-en.pdf" rel="noopener noreferrer" target="_blank">схем</a> и отзывов решение нашлось: на всю доработку со сборкой ушло около часа. Низковольтные детали, кстати, пригодились из замолчавшей когда-то педали Deep Blue Delay.</span>
+<span class="lang-en">I thought for a long time about how to make such a modification with minimal effort and without touching the PCB, so it could be easily compared or reverted to stock. After analyzing and comparing <a href="assets/express-525-550-schematic-en.pdf" rel="noopener noreferrer" target="_blank">schematics</a> and reviews, the solution was found: the whole modification including assembly took about an hour. The low-voltage parts, conveniently, came from a long-silent Deep Blue Delay pedal.</span>
+</p>
+<p>
+<span class="lang-ru">Делюсь, чтобы у всех владельцев этого замечательного усилителя было желание играть на нём, а не выставлять на продажу.</span>
+<span class="lang-en">I want to share this so that all owners of this wonderful amp have the desire to play it rather than list it for sale.</span>
+</p>
+</div>
+<dl class="hero-meta">
+<div>
+<dt><span class="lang-ru">Платформа</span><span class="lang-en">Platform</span></dt>
+<dd>Mesa Express 5:25, ревизия 1</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Правок</span><span class="lang-en">Mods</span></dt>
+<dd>5 модов, ~$5</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Обратимость</span><span class="lang-en">Reversibility</span></dt>
+<dd>100%</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Цель</span><span class="lang-en">Target</span></dt>
+<dd>Mark IIC+ / Mark IV</dd>
+</div>
+</dl>
+<div class="grid-2" style="margin-top:2.5rem">
+<figure>
+<img alt="Front Panel Rev 1" data-fallback="" decoding="async" fetchpriority="high" height="2248" src="assets/img/front-panel.webp" width="2576"/>
+<div class="img-placeholder" hidden="">assets/img/front-panel.webp — front panel (Rev 1)</div>
+<figcaption>
+<span class="lang-ru">Лицевая панель (1-я ревизия): классическая эргономика с ручками Contour и прямым ламповым трактом без лишних буферов EQ.</span>
+<span class="lang-en">Front Panel (Rev 1): pure, direct tube signal path with rotary Contour knobs and zero EQ buffer stages.</span>
+</figcaption>
+</figure>
+<figure>
+<img alt="Rear Panel" data-fallback="" decoding="async" height="1200" src="assets/img/rear-panel.webp" width="1375"/>
+<div class="img-placeholder" hidden="">assets/img/rear-panel.webp — rear panel</div>
+<figcaption>
+<span class="lang-ru">Задняя панель: 12" Celestion Vintage 30, разъёмы петли и кабели, идущие к пружинам ревербератора.</span>
+<span class="lang-en">Rear Panel: 12" Celestion Vintage 30 speaker, FX Loop jacks, and cables leading to the spring reverb tank.</span>
+</figcaption>
+</figure>
+</div>
+</section>
+<!-- ===================== РАЗБОРКА ===================== -->
+<section class="section" id="chassis">
+<div class="section-head">
+<p class="eyebrow"><span class="num">01</span><span class="lang-ru">Разборка</span><span class="lang-en">Chassis</span></p>
+<h2>
+<span class="lang-ru">Как безопасно снять шасси комбоусилителя</span>
+<span class="lang-en">Safe chassis removal procedure</span>
+</h2>
+</div>
+<div class="card prose">
+<ol>
+<li>
+<span class="lang-ru">Выключите тумблеры Power / Standby и выдерните сетевой кабель 220 В, затем <strong>включите тумблеры Power / Standby снова</strong> — это поможет разрядить высоковольтные конденсаторы.</span>
+<span class="lang-en">Switch off <em>Power / Standby</em> and unplug the AC mains power cord — then <strong>switch the Power / Standby toggles back ON</strong> to help discharge the high-voltage capacitors.</span>
+</li>
+<li>
+<span class="lang-ru">Предварительно снизу и сзади отключите все подключённые кабели: штекер динамика Speaker, кабели к пружинам ревербератора (RCA-тюльпаны), футсвитч и провода из петли FX Loop.</span>
+<span class="lang-en">Disconnect all cables underneath and at the rear first: unplug the <em>Speaker</em> jack, the cables leading to the spring reverb tank (RCA plugs), footswitch, and <em>FX Loop</em> leads.</span>
+</li>
+<li>
+<span class="lang-ru">Придерживая блок снизу, открутите 4 крепёжных болта сверху комбо.</span>
+<span class="lang-en">Supporting the chassis from below with one hand, unscrew the 4 mounting bolts on top of the cabinet.</span>
+</li>
+<li>
+<span class="lang-ru">Плавно потяните металлическое шасси на себя и уложите его на стол платой вверх. <strong>Можно частично выдвинуть шасси из корпуса — оно хорошо держится на продуманных опорах, открывая доступ к нужным деталям.</strong></span>
+<span class="lang-en">Smoothly pull the metal chassis toward you and place it upside-down on your workbench. <strong>You can also partially slide the chassis out of the cabinet — it rests securely on the thoughtfully designed supports, giving access to the parts you need.</strong></span>
+</li>
+</ol>
+</div>
+<figure>
+<img alt="Chassis partially pulled out of the cabinet — full board view" data-fallback="" decoding="async" height="1685" loading="lazy" src="assets/img/chassis-partial.webp" width="2247"/>
+<div class="img-placeholder" hidden="">assets/img/chassis-partial.webp — chassis partially pulled out, full board view</div>
+<figcaption>
+<span class="lang-ru">Шасси, выдвинутое из корпуса: доступ ко всей плате без её съёма.</span>
+<span class="lang-en">Chassis partially pulled out of the cabinet: full access to the board without removing it.</span>
+</figcaption>
+</figure>
+</section>
+<!-- ===================== ПОДХОД ===================== -->
+<section class="section" id="philosophy">
+<div class="section-head">
+<p class="eyebrow"><span class="num">02</span><span class="lang-ru">Подход</span><span class="lang-en">Approach</span></p>
+<h2>
+<span class="lang-ru">Убрать муть и получить подтянутый звук, ДНК которого уже заложено внутри</span>
+<span class="lang-en">Clear the mud and get the tight sound of an amp whose DNA is already inside</span>
+</h2>
+</div>
+<div class="card prose">
+<p>
+<span class="lang-ru">Первая ревизия Express 5:25 обладает коротким, прямым ламповым трактом: в ней нет множества реле, оптронов и буферов 5-полосного эквалайзера более поздней версии Plus, благодаря чему усилитель звучит живее и органичнее. Точный расчёт RC-цепей позволил всего пятью модификациями (и это всё стоит порядка $5) устранить заводские компромиссы и поднять звучание до уровня легендарных Mesa/Boogie Mark IIC+ / Mark IV. По опыту — ближе к характеру серии IV (ну или Mark 5:25, если учитывать выходные лампы). Мод 5 добавляет дозированный Presence в петлю отрицательной обратной связи оконечника: после сглаживания верхней середины в преампе (Мод 3) он возвращает ощущение воздуха, открытости и живой динамики.</span>
+<span class="lang-en">The first revision of the Express 5:25 has a short, direct all-tube signal path — no multiple relays, optocouplers and 5-band EQ buffers of the later Plus version, which makes the amp sound livelier and more organic. Precise calculation of the RC networks allowed five targeted component changes (and it turned out this all costs around $5) to eliminate the factory compromises and raise the sound to the level of the legendary Mesa/Boogie Mark IIC+ / Mark IV — in my experience, closer to the character of the IV series (or, well, Mark 5:25, given the output tubes). Mod 5 adds a controlled Presence response in the power amp negative-feedback loop: after Mod 3 smooths the preamp top end, it restores a sense of air, openness and responsive dynamics.</span>
+</p>
+<div class="callout callout-warning">
+<span class="callout-label"><span class="lang-ru">Рекомендация</span><span class="lang-en">Recommendation</span></span>
+<p>
+<span class="lang-ru">Найдите время протестировать эти моды как <strong>все вместе</strong>, так и <strong>по отдельности</strong> — так вы услышите, что именно делает каждый из них со звуком. Каждый мод независим и на 100% обратим, но только сравнив сток с каждым шагом, вы поймёте, какое изменение вам действительно нравится. Это самый быстрый способ подобрать <em>свой</em> звук. Заметки «мой выбор» описывают проверенные предпочтения и варианты настройки; не все пять модов обязательно должны оставаться включёнными одновременно. Мод 1 будет отличной отправной точкой, и, скорее всего, достаточен самостоятельно.</span>
+<span class="lang-en">Find time to test these mods both all together and individually (one at a time), so you can hear exactly what each one does to the tone. Each mod is independent and 100% reversible — but only by comparing the stock amp against each step will you understand which change you actually like. This is the fastest way to dial in your sound. The "my choice" notes describe tested preferences and voicing options; all five mods do not have to remain engaged at the same time. Mod 1 is an excellent starting point and is likely sufficient on its own.</span>
+</p>
+</div>
+<ul>
+<li>
+<span class="lang-ru"><strong>Кривая V и синергия с V30:</strong> сдвиг резонанса LC-контура Contour (C44 + L1 = 1 Гн) с ~876 Гц до ~768 Гц — почти идеальное попадание в классический слайдер 750 Гц серии Mark — вырезает «коробочную» середину. Отсечка субниза (R29), сглаживание ВЧ (R28) и дозированный Presence в оконечнике (Mod 5) стыкуются с горбом динамика V30 на 2–3,5 кГц: уходит «коробочность», остаётся сфокусированный рык.</span>
+<span class="lang-en">Classic Mark "V-Curve" &amp; Vintage 30 synergy: shifting the Contour LC resonance (C44 + L1 = 1 H) from ~876 Hz to ~768 Hz — a near-perfect match to the iconic 750 Hz Mark EQ slider — carves out boxy mids, while tightening the sub-bass HPF (R29), taming fizz (R28) and adding controlled power-amp Presence (Mod 5) work together into the 12" Celestion Vintage 30 upper-midrange punch (2–3.5 kHz).</span>
+</li>
+<li>
+<span class="lang-ru"><strong>Чистый канал не тронут:</strong> тракт Clean остаётся 100% стоковым, но при включённом обновлённом Contour чистый канал обретает прозрачный, винтажный объём в духе Fender Deluxe Reverb.</span>
+<span class="lang-en">Untouched clean + bonus: Channel 1 ( Clean ) stays 100% stock, yet engaging the deepened Contour yields a transparent, scooped vintage Fender Deluxe Reverb sparkle.</span>
+</li>
+</ul>
+</div>
+<figure class="figure-panel">
+<svg aria-label="Frequency response: stock versus modded" role="img" viewbox="0 0 900 260">
+<g stroke="#241f1a" stroke-width="1">
+<line x1="60" x2="860" y1="70" y2="70"></line>
+<line x1="60" x2="860" y1="170" y2="170"></line>
+<line x1="60" x2="860" y1="220" y2="220"></line>
+<line x1="60" x2="60" y1="60" y2="220"></line>
+<line x1="195" x2="195" y1="60" y2="220"></line>
+<line x1="440" x2="440" y1="60" y2="220"></line>
+<line x1="720" x2="720" y1="60" y2="220"></line>
+<line x1="860" x2="860" y1="60" y2="220"></line>
+</g>
+<line stroke="#3d352b" stroke-dasharray="4 4" stroke-width="1" x1="60" x2="860" y1="120" y2="120"></line>
+<text fill="#837868" font-family="Consolas, monospace" font-size="12" x="16" y="124">0 dB</text>
+<path d="M 60 95 C 130 95, 180 98, 260 105 C 340 115, 410 140, 490 140 C 550 140, 590 95, 650 92 C 730 88, 800 88, 860 92" fill="none" stroke="#837868" stroke-dasharray="7 6" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M 60 165 C 110 150, 155 130, 210 122 C 270 112, 330 145, 420 158 C 490 168, 540 155, 575 112 C 600 88, 640 92, 700 102 C 760 112, 810 135, 860 162" fill="none" stroke="#e08b3c" stroke-linecap="round" stroke-width="2.5"></path>
+<rect fill="#d0553f" height="9" width="9" x="138" y="131"></rect>
+<rect fill="#8baa6a" height="9" width="9" x="398" y="149"></rect>
+<rect fill="#6d9ac4" height="9" width="9" x="748" y="113"></rect>
+<rect fill="#d8a25e" height="9" width="9" x="824" y="72"></rect>
+<text fill="#d0553f" font-family="Consolas, monospace" font-size="12.5" x="70" y="36">1 · R29 + 1 MΩ → 36→44 Hz</text>
+<text fill="#8baa6a" font-family="Consolas, monospace" font-size="12.5" x="332" y="36">2 · C44 + 0.01 µF → 876→768 Hz</text>
+<text fill="#6d9ac4" font-family="Consolas, monospace" font-size="12.5" x="648" y="36">3 · R28 + 240 pF</text>
+<text fill="#d8a25e" font-family="Consolas, monospace" font-size="12" x="760" y="58">4 · Presence</text>
+<text fill="#837868" font-family="Consolas, monospace" font-size="12" x="60" y="240">60 Hz</text>
+<text fill="#d0553f" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="142" y="240">~60 Hz</text>
+<text fill="#8baa6a" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="402" y="240">~768 Hz</text>
+<text fill="#6d9ac4" font-family="Consolas, monospace" font-size="12" text-anchor="middle" x="752" y="240">~13–17 kHz</text>
+<text fill="#d8a25e" font-family="Consolas, monospace" font-size="11" text-anchor="middle" x="828" y="90">air</text>
+<line stroke="#837868" stroke-dasharray="5 4" stroke-width="2.5" x1="560" x2="590" y1="248" y2="248"></line>
+<text fill="#837868" font-family="Consolas, monospace" font-size="12" x="596" y="252">Stock</text>
+<line stroke="#e08b3c" stroke-width="2.5" x1="680" x2="710" y1="248" y2="248"></line>
+<text fill="#e08b3c" font-family="Consolas, monospace" font-size="12" x="716" y="252">Modded</text>
+</svg>
+<figcaption>
+<span class="lang-ru">Схематическая амплитудно-частотная характеристика: иллюстрация характера, а не инструментальное измерение.</span>
+<span class="lang-en">Schematic frequency response — an illustration of the character, not an instrumented measurement.</span>
+</figcaption>
+</figure>
+</section>
+<!-- ===================== ТРИ МОДА ===================== -->
+<section class="section" id="mods">
+<div class="section-head">
+<p class="eyebrow"><span class="num">03</span><span class="lang-ru">Пять модов</span><span class="lang-en">The five mods</span></p>
+<h2>
+<span class="lang-ru">Обзор: пять независимых изменений</span>
+<span class="lang-en">Overview: five independent modifications</span>
+</h2>
+</div>
 <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Бонусные акустические плюсы</span><span class="lang-en">Bonus acoustic benefits</span></span>
-        <ol>
-          <li>
-            <span class="lang-ru"><strong>Чище пружинный ревербератор.</strong> Драйвер реверба (слева) стоит после преампа, поэтому отсечка субниза на R29 не даёт низкочастотному гулу перегружать пружины — хвост реверба становится кристально чистым.</span>
-            <span class="lang-en"><strong>Cleaner spring reverb.</strong> Because the reverb driver (left) sits post-preamp, cutting sub-bass at R29 stops low-end rumble from overloading the springs, yielding a crystal-clear reverb tail.</span>
-          </li>
-          <li>
-            <span class="lang-ru"><strong>Меньше шумов.</strong> Снижение R29 с 220 кОм до ~133 кОм уменьшает импеданс сетки, снижая термический шип и фон до усиления. Можно попробовать резисторы с регулируемым значением в пределах ±25%, чтобы подстроить звук по вкусу, но лично я в этом особой необходимости не вижу.</span>
-            <span class="lang-en"><strong>Lower noise floor.</strong> Dropping R29 from 220 kOhm to ~133 kOhm lowers grid impedance, reducing thermal hiss and hum before amplification. You can try variable resistors with ±25% range to fine-tune the sound to taste, but personally I don't see much need for it.</span>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===================== МОДЫ 1–2 ===================== -->
-    <section id="mod-macro" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">06</span><span class="lang-ru">Моды 1 и 2</span><span class="lang-en">Mods 1 &amp; 2</span></p>
-        <h2>
-          <span class="lang-ru">Макро-фото и точки пайки</span>
-          <span class="lang-en">Macro photos and solder points</span>
-        </h2>
-      </div>
-
-      <div class="prose">
-        <p>
-          <span class="lang-ru">Крупные макро-виды точек пайки двух низковольтных модов (R29 и C44). Здесь подходят детали 0,25 Вт / 100 В. Мод 3 (R28, ~380 В на аноде) — в отдельном разделе ниже. Кликните по картинке, чтобы увеличить.</span>
-          <span class="lang-en">Close-up macro views of the exact solder points for the two low-voltage mods (R29 and C44). All joints here are safe with 0.25 W / 100 V parts. For Mod 3 (R28, ~380 V plate voltage), see the later section. Click any image to enlarge.</span>
-        </p>
-      </div>
-
-      <div class="grid-2">
-        <div class="mod-card mod-1">
-          <h3><span class="tag tag-1">Mod 1</span><span class="ref">R29</span></h3>
-          <figure>
-            <img src="assets/img/macro-r29.webp" alt="Macro shot of the R29 solder point" width="1911" height="1259" loading="lazy" decoding="async" data-zoom="zoom-r29" data-fallback>
-            <div class="img-placeholder" hidden>assets/img/macro-r29.webp — Mod 1, R29 close-up</div>
-            <figcaption>
-              <span class="lang-ru"><strong>R29 (вертикальный резистор)</strong> находится сразу слева от оранжевого конденсатора 402. Припаяйте параллельно его выводам один резистор 360 кОм / 0,25 Вт металлоплёнкой — это эквивалент связки 510 кОм + 1 МОм (см. UPD в разделе «Карта платы»).</span>
-              <span class="lang-en"><strong>R29 (vertical resistor):</strong> located immediately to the left of the orange 402 cap. Solder a single 360 kOhm / 0.25 W metal-film resistor across its leads — equivalent to the 510 kOhm + 1 MOhm pair (see the UPD note in the Board map section).</span>
-            </figcaption>
-          </figure>
-          <dialog id="zoom-r29" class="lightbox" aria-label="Macro shot of the R29 solder point">
-            <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-            <figure>
-              <img src="assets/img/macro-r29.webp" alt="Macro shot of the R29 solder point — enlarged" width="1911" height="1259">
-            </figure>
-            <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-          </dialog>
-          <p class="mod-summary">
-            <span class="lang-ru"><strong>Эффект:</strong> срез ФВЧ с ~36 Гц до ~60 Гц (с делителем R31: ~53 → ~77 Гц) — подтягивается palm-mute. Падает и импеданс сетки (220 кОм → ~136,6 кОм), а значит и шум, и гул в пружинах реверба. На слух низ становится собраннее, а эквалайзер — внятнее, особенно на басах при включённом Contour.</span>
-            <span class="lang-en"><strong>Effect:</strong> shifts HPF cutoff from ~36 Hz to ~60 Hz (with R31 divider in circuit: ~53 → ~77 Hz), tightening palm-mute response. Also lowers grid impedance (220 kΩ → ~136.6 kΩ), reducing noise floor, and cleans up spring reverb. By ear the low end gets tighter and the EQ more articulate, especially in the bass with Contour engaged.</span>
-          </p>
-        </div>
-
-        <div class="mod-card mod-2">
-          <h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
-          <figure>
-            <img src="assets/img/macro-c44.webp" alt="Macro shot of the C44 solder point" width="2128" height="1427" loading="lazy" decoding="async" data-zoom="zoom-c44" data-fallback>
-            <div class="img-placeholder" hidden>assets/img/macro-c44.webp — Mod 2, C44 close-up</div>
-            <figcaption>
-              <span class="lang-ru"><strong>C44 (правый, в сдвоенной паре, бордовый конденсатор Contour, ближе к ламповой панели):</strong> припаяйте плёночный конденсатор 0,01 мкФ / 100 В (0.01 K 100) параллельно его выводам. <strong>Проверьте реальный стоковый номинал</strong> — по схеме 0,033 мкФ, но сверьтесь с маркировкой на детали.</span>
-              <span class="lang-en"><strong>C44 (right in maroon pair Contour cap, closer to the tube socket):</strong> solder the 0.01 µF / 100 V film capacitor (0.01 K 100) piggyback across its leads. <strong>Verify your board's stock value first</strong> — the schematic shows 0.033 µF, but check the actual part marking.</span>
-            </figcaption>
-          </figure>
-          <dialog id="zoom-c44" class="lightbox" aria-label="Macro shot of the C44 solder point">
-            <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-            <figure>
-              <img src="assets/img/macro-c44.webp" alt="Macro shot of the C44 solder point — enlarged" width="2128" height="1427">
-            </figure>
-            <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-          </dialog>
-          <p class="mod-summary">
-            <span class="lang-ru"><strong>Эффект:</strong> V-вырез Contour углубляется с заводских 0,033 мкФ до ~0,043 мкФ. При L1 = 1 Гн резонанс смещается с ~876 Гц до ~768 Гц — почти идеальное попадание в классический слайдер 750 Гц серии Mark. На выходе классическая месовская V-кривая: срезанная середина, плотный низ, сохранённая атака. <strong>Учтите:</strong> при более глубоком срезе середины верхние частоты и бас начинают звучать острее — это естественное следствие того, что середина «проваливается». Но если нужно сделать мягче - сглаживается Модом №3.</span>
-            <span class="lang-en"><strong>Effect:</strong> deepens the Contour V-scoop from stock 0.033 µF to ~0.043 µF. With L1 = 1 H, resonance shifts from ~876 Hz to ~768 Hz — a near-perfect match to the classic 750 Hz Mark slider. Result: classic Mesa V-curve, scooped mids, tight lows, preserved attack. <strong>Note:</strong> since we cut the mids deeper, the highs and bass will start to feel sharper and more pronounced — a natural consequence of carving out the middle. But Mod 3 can fix it if needed.</span>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== КОМПОНЕНТЫ ===================== -->
-    <section id="components" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">07</span><span class="lang-ru">Компоненты</span><span class="lang-en">Components</span></p>
-        <h2>
-          <span class="lang-ru">Номиналы, расчёты и альтернативы</span>
-          <span class="lang-en">Values, calculations and alternatives</span>
-        </h2>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th><span class="lang-ru">Узел схемы</span><span class="lang-en">Circuit node</span></th>
-              <th><span class="lang-ru">Рекомендуемый (эталонный) выбор</span><span class="lang-en">Recommended (reference)</span></th>
-              <th><span class="lang-ru">Альтернативы и их акустический эффект</span><span class="lang-en">Alternatives &amp; acoustic effect</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <strong>1. R29 (220 кОм)</strong><br>
-                <span class="lang-ru">ФВЧ субниза с C20 = 0,02 мкФ</span>
-                <span class="lang-en">Sub-bass HPF with C20 = 0.02 µF</span><br>
-                <span class="lang-ru">Стоковая fc ≈ 36 Гц</span>
-                <span class="lang-en">Stock fc ≈ 36 Hz</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>+ 360 кОм</strong>
-                <span class="lang-ru"> (итог ~136,6 кОм, 0,25 Вт металлоплёнка; fc ≈ 60 Гц, с делителем R31 ~77 Гц)</span>
-                <span class="lang-en"> (total ~136.6 kΩ, 0.25 W metal film; fc ≈ 60 Hz, with R31 divider ~77 Hz)</span><br>
-                <span class="lang-ru">Мой вариант: 510 кОм + 1 МОм параллельно = ~338 кОм, поэтому финальный выбор — один резистор 360 кОм. Низ собраннее, эквалайзер внятнее — особенно на басах при включённом Contour.</span>
-                <span class="lang-en">My build: 510 kΩ + 1 MΩ in parallel = ~338 kΩ, so the final reference choice is a single 360 kΩ resistor. Tighter low end, more articulate EQ — especially in the bass with Contour engaged.</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
-                <ul>
-                  <li><strong>+ 330 кОм (~132,5 кОм):</strong> <span class="lang-ru">чуть более сильная подтяжка низа, чем с 360 кОм.</span><span class="lang-en">slightly stronger low-end tightening than with 360 kΩ.</span></li>
-                  <li><strong>+ 510 кОм (~153,7 кОм):</strong> <span class="lang-ru">промежуточный вариант (fc ≈ 52 Гц) — с ним было рыхлее (больше баса), чем с добавленным 1 МОм.</span><span class="lang-en">intermediate step (fc ≈ 52 Hz) — flabbier than with the extra 1 MΩ added.</span></li>
-                  <li><strong>+ 470 кОм (~150 кОм):</strong> <span class="lang-ru">почти идентично 510 кОм (fc ≈ 53 Гц).</span><span class="lang-en">nearly identical to 510 kΩ (fc ≈ 53 Hz).</span></li>
-                  <li><strong>+ 1 МОм (~180 кОм):</strong> <span class="lang-ru">мягкий срез, fc ≈ 44 Гц — сохраняет больше густого «жира» в нижней середине.</span><span class="lang-en">gentle sub-bass trim, fc ≈ 44 Hz; keeps more low-mid fat.</span></li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <strong>2. C44 (0,033 мкФ)</strong><br>
-                <span class="lang-ru">Резонанс LC-контура Contour с L1 = 1 Гн</span>
-                <span class="lang-en">Contour LC resonance with L1 = 1 H</span><br>
-                <span class="lang-ru">Стоковая f₀ ≈ 876 Гц</span>
-                <span class="lang-en">Stock f₀ ≈ 876 Hz</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>+ 0,01 мкФ / 100 В</strong>
-                <span class="lang-ru"> (итог 0,043 мкФ, плёночный 0.01 K 100; f₀ ≈ 768 Гц)</span>
-                <span class="lang-en"> (total 0.043 µF, film cap 0.01 K 100; f₀ ≈ 768 Hz)</span><br>
-                <span class="lang-ru">Почти идеальное попадание в классический провал Mark ~750 Гц.</span>
-                <span class="lang-en">Near-perfect match to the classic ~750 Hz Mark scoop.</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
-                <ul>
-                  <li><strong>+ 0,0047 мкФ / 100 В (~0,0377 мкФ):</strong> <span class="lang-ru">лёгкий сдвиг, f₀ ≈ 820 Гц.</span><span class="lang-en">subtle shift, f₀ ≈ 820 Hz.</span></li>
-                  <li><strong>+ 0,022 мкФ / 100 В (~0,055 мкФ):</strong> <span class="lang-ru">глубокий агрессивный «металлический» провал, f₀ ≈ 678 Гц (в духе ранней Metallica).</span><span class="lang-en">deep, aggressive metal mid-scoop, f₀ ≈ 678 Hz (early Metallica vibe).</span></li>
-                  <li><strong>+ 0,033 мкФ / 100 В (~0,066 мкФ):</strong> <span class="lang-ru">сверхглубокий, f₀ ≈ 619 Гц.</span><span class="lang-en">ultra-deep, f₀ ≈ 619 Hz.</span></li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <strong>3. R28 (100 кОм)</strong><br>
-                <span class="lang-ru">Срез верхнего «песка» (анодный резистор V3A)</span>
-                <span class="lang-en">Upper fizz roll-off (anode resistor of V3A)</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>+ 180 пФ / 500 В (~8,8 кГц)</strong><br>
-                <span class="lang-ru">Слюда K31-11-2Г (500 В+). Реальная fc с учётом r_a 12AX7 ≈ 62 кОм: ~13–17 кГц. Эталонный выбор: 180 пФ — сохраняет больше яркости и атаки.</span>
-                <span class="lang-en">Silver Mica K31-11-2G (500 V+). Actual fc with 12AX7 r_a ≈ 62 kΩ: ~13–17 kHz. Reference choice: 180 pF — retains more brightness and pick attack.</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
-                <ul>
-                  <li><strong>100–120 пФ (500 В+):</strong> <span class="lang-ru">убирает только ультразвуковое шипение, остаётся максимум «стекла» и агрессии.</span><span class="lang-en">ultra-subtle; removes ultrasonic hiss, keeps max bite.</span></li>
-                  <li><strong>240 пФ / 500 В:</strong> <span class="lang-ru">более тёмный и сглаженный вариант, чем 180 пФ.</span><span class="lang-en">darker and smoother than 180 pF.</span></li>
-                  <li><strong>240 пФ / 500 В:</strong> <span class="lang-ru">более тёмный и сглаженный вариант, чем 180 пФ.</span><span class="lang-en">darker and smoother than 180 pF.</span></li>
-                  <li><strong>330–390 пФ (500 В+):</strong> <span class="lang-ru">тёмный, максимально гладкий винтажный лид-тон (в духе ранних Mark I/II).</span><span class="lang-en">dark, warm vintage lead voicing (early Mark I/II).</span></li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <strong>4. R75 · NFB (33 кОм)</strong><br>
-                <span class="lang-ru">Нижний резистор делителя обратной связи оконечника</span>
-                <span class="lang-en">Lower resistor in the power-amp negative-feedback divider</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Рекомендуемый выбор</span><span class="lang-en">Recommended</span></span>
-                <strong>0,01 мкФ / 100 В + 470 Ом</strong>
-                <span class="lang-ru">Последовательно, вся цепочка параллельно 33 кОм. Сбалансированный Presence и мягкая динамика; субъективный ориентир — ручка около 13:00–14:00.</span>
-                <span class="lang-en">In series, with the complete network across 33 kΩ. Balanced Presence and softer dynamics; a subjective reference is a Presence control around 1–2 o’clock.</span>
-              </td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
-                <ul>
-                  <li><strong>0,01 мкФ без резистора:</strong> <span class="lang-ru">максимальный подъём верха и «стекла».</span><span class="lang-en">maximum high-frequency lift and glassy bite.</span></li>
-                  <li><strong>470 Ом без конденсатора:</strong> <span class="lang-ru">ослабление NFB по всему диапазону, более открытый и громкий режим оконечника.</span><span class="lang-en">reduces NFB across the full range for a louder, more open power-amp response.</span></li>
-                </ul>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- ===================== МОД 3 ===================== -->
-    <section id="r28-settings" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">08</span><span class="lang-ru">Мод 3</span><span class="lang-en">Mod 3</span></p>
-        <h2>
-          <span class="lang-ru">Срез верхнего «песка» на R28 и настройки ручек</span>
-          <span class="lang-en">Taming upper fizz at R28 and verified dial settings</span>
-        </h2>
-      </div>
-
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Обозначение по схеме</span><span class="lang-en">Schematic designation</span></span>
-        <p>
-          <span class="lang-ru">На заводской схеме 100 кОм анодный резистор V3A — это <strong>R28</strong>. Расположение: средний горизонтальный резистор в группе из трёх над конденсатором 402. Проверка: один вывод на анод V3A (1-й вывод, 3-я панелька справа), второй — на шину B+ C.</span>
-          <span class="lang-en">On the factory schematic the 100 kΩ anode resistor of V3A is <strong>R28</strong>. Physical location: the middle horizontal resistor of the group of three above the 402 cap. Verification: one lead to the V3A plate (pin 1, 3rd socket from right), the other to the B+ bus C.</span>
-        </p>
-        <p>
-          <span class="lang-ru"><strong>Установлен конденсатор 180 пФ / 500 В</strong> — результат понравился.</span>
-          <span class="lang-en"><strong>A 180 pF / 500 V capacitor is installed</strong> — the result was liked.</span>
-        </p>
-      </div>
-
-      <figure>
-        <img src="assets/img/macro-stock.webp" alt="Macro shot of the stock resistor group" width="4032" height="3024" loading="lazy" decoding="async" data-zoom="zoom-macro-stock" data-fallback>
-        <div class="img-placeholder" hidden>assets/img/macro-stock.webp</div>
-        <figcaption>
-          <span class="lang-ru"><strong>Макро (сток):</strong> справа от верхнего края оранжевого MESA USA 402 стоят три горизонтальных резистора. Нужен только средний (R28, 100 кОм).</span>
-          <span class="lang-en"><strong>Macro stock:</strong> just right of the top edge of the orange MESA USA 402 cap sit three horizontal resistors. Target the middle one only (R28, 100 kΩ).</span>
-        </figcaption>
-      </figure>
-      <dialog id="zoom-macro-stock" class="lightbox" aria-label="Macro shot of the stock resistor group">
-        <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-        <figure>
-          <img src="assets/img/macro-stock.webp" alt="Macro shot of the stock resistor group — enlarged" width="4032" height="3024">
-        </figure>
-        <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-      </dialog>
-
-      <div class="grid-2">
-        <figure>
-          <img src="assets/img/macro-outlines.webp" alt="Macro shot with the R28 resistor circled" width="769" height="1024" loading="lazy" decoding="async" data-zoom="zoom-macro-outlines" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/macro-outlines.webp</div>
-          <figcaption>
-            <span class="lang-ru"><strong>Синий овал (R28):</strong> средний горизонтальный резистор 100 кОм (коричневый-чёрный-жёлтый-золотой). Верхний и нижний (15 кОм) не трогать.</span>
-            <span class="lang-en"><strong>Blue oval (R28):</strong> middle horizontal 100 kOhm resistor (brown-black-yellow-gold). Leave the top and bottom (15 kOhm) resistors untouched.</span>
-          </figcaption>
-        </figure>
-        <dialog id="zoom-macro-outlines" class="lightbox" aria-label="Macro shot with the R28 resistor circled">
-          <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-          <figure>
-            <img src="assets/img/macro-outlines.webp" alt="Macro shot with the R28 resistor circled — enlarged" width="769" height="1024">
-          </figure>
-          <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-        </dialog>
-
-        <figure class="figure-tall">
-          <img src="assets/img/macro-r30-annotated.webp" alt="Annotated board macro with the modified parts marked by red arrows" width="1952" height="3024" loading="lazy" decoding="async" data-zoom="zoom-macro-r28" data-fallback>
-          <div class="img-placeholder" hidden>assets/img/macro-r30-annotated.webp</div>
-          <figcaption>
-            <span class="lang-ru"><strong>Макро платы после пайки:</strong> припаяйте слюдяной конденсатор 500 В+ параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc: 8,8 кГц (180 пФ) / 6,6 кГц (240 пФ); реально, с учётом r_a ≈ 62 кОм, — ~13–17 кГц. Эталонный вариант — 180 пФ / 500 В. На фото смонтированные детали отмечены красными стрелками.</span>
-            <span class="lang-en"><strong>Board macro after soldering:</strong> solder a 500 V+ Silver Mica cap across R28's left and right leads, keeping a 1–2 mm air gap from neighboring parts. Nominal fc: 8.8 kHz (180 pF) / 6.6 kHz (240 pF); actual with r_a ≈ 62 kΩ: ~13–17 kHz. The reference build uses 180 pF / 500 V. The installed parts are marked with red arrows.</span>
-          </figcaption>
-        </figure>
-        <dialog id="zoom-macro-r28" class="lightbox" aria-label="Extreme macro of the R28 solder point">
-          <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-          <figure>
-            <img src="assets/img/macro-r30-annotated.webp" alt="Annotated board macro with the modified parts marked by red arrows — enlarged" width="1952" height="3024">
-          </figure>
-          <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-        </dialog>
-      </div>
-    </section>
-
-    <!-- ===================== МОД 4 — PRESENCE ===================== -->
-    <section id="presence-settings" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">09</span><span class="lang-ru">Мод 4</span><span class="lang-en">Mod 4</span></p>
-        <h2>
-          <span class="lang-ru">Presence в петле обратной связи оконечника</span>
-          <span class="lang-en">Power-amp Presence in the negative-feedback loop</span>
-        </h2>
-      </div>
-
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Узел и подключение</span><span class="lang-en">Target and connection</span></span>
-        <p>
-          <span class="lang-ru">Целевой элемент — штатный резистор R75 номиналом 33 кОм, нижний резистор делителя NFB и правый из трёх резисторов в правом нижнем углу платы. Конденсатор 0,01 мкФ / 100 В и резистор 470 Ом / 0,25–1 Вт сначала спаиваются последовательно друг с другом. Затем два свободных конца получившейся цепочки припаиваются параллельно двум выводам штатного резистора R75 (33 кОм).</span>
-          <span class="lang-en">The target is the stock R75 resistor (33 kΩ), the lower resistor in the NFB divider and the rightmost of three resistors in the lower-right corner of the board. First solder the 0.01 µF / 100 V film capacitor and the 470 Ω / 0.25–1 W resistor in series. Then connect the two free ends of this series network across the two leads of the stock R75 (33 kΩ) resistor.</span>
-        </p>
-        <p>
-          <span class="lang-ru"><strong>Проверка до пайки:</strong> на полностью отключённом от сети и безопасно разряженном усилителе подтвердите мультиметром, что один вывод R75 (33 кОм) звонится на корпус-землю, а второй — на соседний оранжевый диск 005. Это проверка идентификации узла, а не замена проверки напряжения: отдельно измерьте DC на обоих выводах относительно шасси и между ними.</span>
-          <span class="lang-en"><strong>Before soldering:</strong> with the amp unplugged and safely discharged, use a multimeter to confirm that one R75 (33 kΩ) lead has continuity to chassis ground and the other to the adjacent orange disc marked 005. This identifies the node; it does not replace a voltage check. Separately measure DC at both leads relative to chassis and across the resistor.</span>
-        </p>
-      </div>
-
-      <figure>
-        <img src="assets/img/macro-r75-stock.webp" alt="Stock macro view of resistor R75 (33 kΩ) in the lower-right board corner" loading="lazy" decoding="async" data-zoom="zoom-macro-r75-stock" data-fallback>
-        <div class="img-placeholder" hidden>assets/img/macro-r75-stock.webp</div>
-        <figcaption>
-          <span class="lang-ru"><strong>Установленнвй Мод4 на R75 (33 кОм):</strong> крупный план правого нижнего угла платы. Ищите правый резистор из трёх, слева от оранжевого диска 005.</span>
-          <span class="lang-en"><strong>Installed Mod4 over R75 (33 kΩ) node:</strong> zoomed overview of the lower-right board corner. Locate the rightmost resistor in the group of three, immediately left of the orange 005 disc.</span>
-        </figcaption>
-      </figure>
-      <dialog id="zoom-macro-r75-stock" class="lightbox" aria-label="Stock macro view of resistor R75 (33 kΩ)">
-        <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-        <figure>
-          <img src="assets/img/macro-r75-stock.webp" alt="Stock R75 (33 kΩ) NFB resistor — enlarged">
-        </figure>
-        <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-      </dialog>
-
-      <figure>
-        <img src="assets/img/macro-r75-annotated.webp" alt="Annotated R75 (33 kΩ) NFB resistor location, marked with an outline and arrow" loading="lazy" decoding="async" data-zoom="zoom-macro-r75-annotated" data-fallback>
-        <div class="img-placeholder" hidden>assets/img/macro-r75-annotated.webp</div>
-        <figcaption>
-          <span class="lang-ru"><strong>Все 4 модификации:</strong> R75 - нижний правый элемент ряда, вплотную слева от оранжевого диска 005. Расположен рядом с конденсаторами Контура. На фото все 4 модификации на данный момент. Перед монтажом ещё раз сверьте номинал и прозвонку по схеме.</span>
-          <span class="lang-en"><strong>All 4 Mods:</strong> R75 - the lower-right resistor in the row, immediately left of the orange 005 disc. Placed close to Contour caps. All 4 Mods installed at this time. Recheck its value and circuit continuity against the schematic before installation.</span>
-        </figcaption>
-      </figure>
-      <dialog id="zoom-macro-r75-annotated" class="lightbox" aria-label="Annotated R75 (33 kΩ) NFB resistor location">
-        <button class="lightbox-close" type="button" data-close aria-label="Close">✕</button>
-        <figure>
-          <img src="assets/img/macro-r75-annotated.webp" alt="Annotated R75 (33 kΩ) NFB resistor location — enlarged">
-        </figure>
-        <p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
-      </dialog>
-
-      <div class="callout callout-warning">
-        <span class="callout-label"><span class="lang-ru">Важно</span><span class="lang-en">Important</span></span>
-        <p>
-          <span class="lang-ru">Не выполняйте пайку по одному только визуальному ориентиру. Сначала подтвердите резистор R75 (33 кОм), его соединения и фактические напряжения мультиметром. Не касайтесь платы до проверки разряда высоковольтных конденсаторов.</span>
-          <span class="lang-en">Do not solder based on visual location alone. First verify resistor R75 (33 kΩ), its connections and actual voltages with a meter. Do not touch the board until the high-voltage capacitors have been verified discharged.</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ===================== ДЕМО ===================== -->
-    <section id="demo" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">10</span><span class="lang-ru">Демо</span><span class="lang-en">Demo</span></p>
-        <h2>
-          <span class="lang-ru">Звук и видео</span>
-          <span class="lang-en">Sound and video</span>
-        </h2>
-      </div>
-
-      <h3><span class="lang-ru">Эталонные видео — другие музыканты</span><span class="lang-en">Reference videos — other players</span></h3>
-      <div class="callout callout-note">
-        <span class="callout-label"><span class="lang-ru">Важно</span><span class="lang-en">Note</span></span>
-        <p>
-          <span class="lang-ru">Это <strong>эталонные демонстрации</strong> от других музыкантов: звук стокового Express 5:25 и целевые тона (Mark IV, Mark iic+). Это <strong>не записи модифицированного усилителя</strong>, а тот звук, к которому удалось приблизиться.</span>
-          <span class="lang-en">These are <strong>reference demonstrations</strong> from other players — stock Express 5:25 sound and target tones (Mark IV, Mark iic+). They are <strong>not recordings of this modded amp</strong>, but the sound that was successfully approached.</span>
-        </p>
-      </div>
-
-      <div class="grid-2">
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">Стоковый Express 5:25</span><span class="lang-en">Stock Express 5:25</span></strong>
-            <span class="tag tag-amber tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
-          </div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/b9VQOfe3t-o?start=6"
-                    title="Stock Mesa Express 5:25 — reference"
-                    loading="lazy"
-                    sandbox="allow-scripts allow-same-origin allow-presentation allow-popups"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">Стоковый Express 5:25</span><span class="lang-en">Stock Express 5:25</span></strong>
-            <span class="tag tag-amber tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
-          </div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/-2P-KmC0LDg"
-                    title="Stock Mesa Express 5:25 — reference"
-                    loading="lazy"
-                    sandbox="allow-scripts allow-same-origin allow-presentation allow-popups"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">Целевой Mark IIc+</span><span class="lang-en">Mark IIс+ — target</span></strong>
-            <span class="tag tag-3 tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
-          </div>
-          <div class="video-embed">
-            <iframe src="https://youtube.com/embed/l7IB39wehzE?si=yUOpny47BEPfm_BD"
-                    title="Mesa Mark IIc+ — reference target tone"
-                    loading="lazy"
-                    sandbox="allow-scripts allow-same-origin allow-presentation allow-popups"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen></iframe>
-          </div>
-        </div>
-
-        <div class="demo-slot">
-          <div class="demo-header">
-            <strong><span class="lang-ru">Целевой Mark IV</span><span class="lang-en">Mark IV — target</span></strong>
-            <span class="tag tag-3 tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
-          </div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/0vrzt45mVYo?si=BvTySMhqHIKCyk0A"
-                    title="Mesa Mark IV — reference target tone"
-                    loading="lazy"
-                    sandbox="allow-scripts allow-same-origin allow-presentation allow-popups"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-
-      <h3><span class="lang-ru">Собственные аудиозаписи</span><span class="lang-en">Own audio recordings</span></h3>
-      <div class="prose">
-        <p>
-          <span class="lang-ru">Записи сделаны до добавления Мода 4: стоковый усилитель, затем только моды 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ, — и финальная на тот момент запись после трёх модов с апдейтом R29 и конденсатором 180 пФ на R28. Во всех записях положение регуляторов на обоих каналах одинаковое и соответствует проверенным настройкам, описанным в разделе «Мод 3», а положение микрофона тоже не менялось. Отличается только набор установленных модов.</span>
-          <span class="lang-en">These recordings predate Mod 4: the stock amp, then mods 1 and 2 only — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF — and the final recording at that stage after three mods, with the R29 update and 180 pF on R28. In every recording the knob positions on both channels are the same and match the verified settings described in the "Mod 3" section, and the microphone placement did not change either. Only the set of installed mods differs.</span>
-        </p>
-      </div>
-
-      <div class="audio-stages">
-        <section class="audio-stage">
-          <h4><span class="stage-num">01</span><span class="lang-ru">До модификаций — стоковый усилитель</span><span class="lang-en">Before modifications — stock amp</span></h4>
-          <div class="grid-2">
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
-                <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/01-before-clean.mp3" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|clean,чистый,чистая">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/01-before-clean.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded </span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
-                <span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/01-before-highgain.mp3" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/01-before-highgain.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="audio-stage">
-          <h4><span class="stage-num">02</span><span class="lang-ru">После модов 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ (Contour)</span><span class="lang-en">After mods 1 and 2 — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF (Contour)</span></h4>
-          <div class="grid-2">
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
-                <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/02-mods12-clean.mp3" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|clean,чистый,чистая">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/02-mods12-clean.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
-                <span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/02-mods12-highgain.mp3" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/02-mods12-highgain.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="audio-stage">
-          <h4><span class="stage-num">03</span><span class="lang-ru">Историческая запись после трёх модов, до добавления Presence; R29 обновлён, на R28 установлен 180 пФ</span><span class="lang-en">Historical three-mod recording, before the Presence addition; R29 update and 180 pF cap on R28</span></h4>
-          <div class="grid-2">
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
-                <span class="tag tag-amber tag-inline"><span class="lang-ru">Три мода · до Presence</span><span class="lang-en">Three mods · pre-Presence</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/03-mods123-clean.mp3" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,три мода,03,stage3,all|clean,чистый,чистая">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/03-mods123-clean.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-
-            <div class="demo-slot">
-              <div class="demo-header">
-                <strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
-                <span class="tag tag-amber tag-inline"><span class="lang-ru">Три мода · до Presence</span><span class="lang-en">Three mods · pre-Presence</span></span>
-              </div>
-              <div class="audio-slot" data-audio-src="assets/audio/03-mods123-highgain.mp3" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,три мода,03,stage3,all|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай">
-                <div class="audio-placeholder">
-                  <strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
-                  <span class="audio-file">assets/audio/03-mods123-highgain.mp3</span>
-                  <span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
-                </div>
-                <audio class="audio-player" controls preload="metadata" hidden></audio>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <h3><span class="lang-ru">Условия записи</span><span class="lang-en">Recording setup</span></h3>
-      <div class="card prose">
-        <p>
-          <span class="lang-ru">Все шесть записей сделаны в одном сетапе, поэтому разница между ними — только в установленных модах.</span>
-          <span class="lang-en">All six recordings were made with the same setup, so the only difference between them is the set of installed mods.</span>
-        </p>
-        <div class="spec-list">
-          <div>
-            <dt><span class="lang-ru">Микрофон</span><span class="lang-en">Microphone</span></dt>
-            <dd>RØDE NT1</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Звуковая карта</span><span class="lang-en">Audio interface</span></dt>
-            <dd>Audient iD4 MKII</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Микрофонный кабель</span><span class="lang-en">Microphone cable</span></dt>
-            <dd>Klotz MC2000</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Гитарный кабель</span><span class="lang-en">Guitar cable</span></dt>
-            <dd>D'Addario American Stage</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Расположение микрофона</span><span class="lang-en">Microphone placement</span></dt>
-            <dd>
-              <span class="lang-ru">Очень близко к решётке динамика, примерно на границе между диффузором и его внешним краем — зона перехода «пылезаглушка → конус».</span>
-              <span class="lang-en">Very close to the speaker grille, approximately at the boundary between the speaker cone and its outer edge — the dust cap-to-cone transition area.</span>
-            </dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Усилитель</span><span class="lang-en">Amplifier</span></dt>
-            <dd><span class="lang-ru">Mesa/Boogie Express 5:25 (первое поколение)</span><span class="lang-en">Mesa/Boogie Express 5:25 (First Generation)</span></dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Режим работы</span><span class="lang-en">Operating mode</span></dt>
-            <dd><span class="lang-ru">5 Вт, класс A</span><span class="lang-en">5 watts, Class A</span></dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Гитара</span><span class="lang-en">Guitar</span></dt>
-            <dd>Fender Custom Shop '62 Heavy Relic Stratocaster</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Звукосниматель</span><span class="lang-en">Pickup</span></dt>
-            <dd>Neck - Cleans (Stock - 60 STRAT REL PL 10) / Bridge - High-Gains (DiMarzio Chopper rail)</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Струны</span><span class="lang-en">Strings</span></dt>
-            <dd>D'Addario XSE, .009–.042 Mint</dd>
-          </div>
-          <div>
-            <dt><span class="lang-ru">Медиатор</span><span class="lang-en">Guitar pick</span></dt>
-            <dd><span class="lang-ru">Gravity Picks, 1,5 мм</span><span class="lang-en">Gravity Picks, 1.5 mm</span></dd>
-          </div>
-        </div>
-      </div>
-    
-    
-          <h3><span class="lang-ru">Положение ручек при записи</span><span class="lang-en">Knobs settings while recordings</span></h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th><span class="lang-ru">Канал</span><span class="lang-en">Channel</span></th>
-              <th><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>CH1 (Clean)</strong></td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></span>
+<span class="callout-label"><span class="lang-ru">Принцип</span><span class="lang-en">Principle</span></span>
+<p>
+<span class="lang-ru">Каждый мод добавляет компонент в свой узел схемы. Для R29, C44, R28 и R31 дополнительный элемент подключается параллельно штатному; для R75 сначала собирается последовательная RC-цепочка, затем она подключается параллельно R75. Каждый мод обратим и может оцениваться отдельно.</span>
+<span class="lang-en">Each mod adds a component at its designated circuit node; the R75 Presence network is a series RC branch connected across R75. Each modification affects its own characteristic and <strong>can be performed independently of the others</strong> — to taste or preference.</span>
+</p>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Текущая конфигурация для прослушивания</span><span class="lang-en">Current listening setup</span></span>
+<p>
+<span class="lang-ru">На момент этого обновления установлены: Mod 1 — 1 МОм на R29; Mod 3 — 240 пФ на R28; Mod 5 — последовательная цепочка 0,01 мкФ + 470 Ом в Presence. Mod 2 — добавочный 0,01 мкФ на Contour — сейчас отключён; Mod 4 — конденсатор на R31 — также отключён после теста 240 пФ. Следующий тест Mod 4 — 180 пФ. Это зафиксированное текущее состояние эксперимента, а не обязательная финальная комбинация для каждого пользователя.</span>
+<span class="lang-en">At the time of this update, the installed changes are: Mod 1 — 1 MΩ at R29; Mod 3 — 240 pF at R28; and Mod 5 — the 0.01 µF + 470 Ω series Presence network. Mod 2 — the additional 0.01 µF Contour capacitor — is currently disconnected; Mod 4 — the capacitor at R31 — is also disconnected after the 240 pF test. The next Mod 4 trial is 180 pF. This records the current listening setup; it is not a mandatory final combination for every player.</span>
+</p>
+</div>
+<div class="mod-card mod-1">
+<h3><span class="tag tag-1">Mod 1</span><span class="ref">R29</span></h3>
+<p class="mod-summary">
+<span class="lang-ru"><strong>Добавляем один металлоплёночный резистор 1 МОм / 0,25 Вт параллельно штатному R29 (220 кОм).</strong> Итоговое сопротивление — около 180,3 кОм; частота среза ФВЧ сдвигается примерно с 36 до 44 Гц, а с учётом делителя R31 — с ~53 до ~61 Гц. Это мягкая фильтрация инфраниза: убирает гул и избыточную нагрузку на пружинный ревербератор, сохраняя плотный бас и фундамент риффов.</span>
+<span class="lang-en"><strong>Add one 1 MΩ / 0.25 W metal-film resistor in parallel with the stock 220 kΩ R29.</strong> The resulting resistance is about 180.3 kΩ; the HPF cutoff shifts from approximately 36 to 44 Hz, or from ~53 to ~61 Hz when the R31 divider is included. This gently removes infrasonic rumble while preserving a full bass foundation.</span>
+</p>
+</div>
+<div class="mod-card mod-2">
+<h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
+<p class="mod-summary">
+<span class="lang-ru"><strong>Опционально добавляем плёночный конденсатор 0,01 мкФ / 100 В параллельно штатному C44 (0,033 мкФ).</strong> Итоговая ёмкость — 0,043 мкФ; при L1 = 1 Гн резонанс LC-контура Contour смещается примерно с 876 до 768 Гц. Вырез становится глубже и агрессивнее, середина отступает. Это полезно для более плотного ритм-звука, но не обязательно для универсальной настройки: если важны певучесть и выраженная середина, штатный C44 можно оставить без добавочного конденсатора. При включённом Contour изменение влияет и на окраску чистого CH1.</span>
+<span class="lang-en"><strong>Optionally add a 0.01 µF / 100 V film capacitor in parallel with the stock 0.033 µF C44.</strong> Total capacitance becomes 0.043 µF; with L1 = 1 H, the Contour LC resonance shifts from approximately 876 to 768 Hz. The scoop becomes deeper and more aggressive, pushing the mids back. This can suit a tighter rhythm voicing, but it is not mandatory for an all-round setup: if vocal mids and note character matter, leave the stock C44 without the extra capacitor. When Contour is engaged, the change also affects the clean CH1 voicing.</span>
+</p>
+</div>
+<div class="mod-card mod-3">
+<h3><span class="tag tag-3">Mod 3</span><span class="ref">R28</span></h3>
+<p class="mod-summary">
+<span class="lang-ru"><strong>Добавляем высоковольтный конденсатор к R28</strong> (анодный резистор 100 кОм лампы V3A). Он сглаживает «песок» в верхней части спектра. Для 240 пФ номинальная fc — около 6,6 кГц; расчётная частота в схеме с учётом r_a ≈ 62 кОм лампы 12AX7 — около 17,3 кГц.</span>
+<span class="lang-en"><strong>Add a high-voltage capacitor to R28</strong> (100 kΩ anode resistor of V3A). It smooths out the high-frequency fizz. For 240 pF, nominal fc is ~6.6 kHz; the estimated in-circuit pole with 12AX7 r_a ≈ 62 kΩ is ~17.3 kHz.</span>
+</p>
+</div>
+<div class="mod-card mod-4">
+<h3><span class="tag tag-4">Mod 4</span><span class="ref">R31 · 475 kΩ</span></h3>
+<p class="mod-summary">
+<span class="lang-ru"><strong>Мой текущий подход — подбирать ёмкость по вкусу, а не считать 240 пФ обязательным номиналом.</strong> В этой области середины есть и полезная певучесть, поэтому коррекция R31 нужна не каждому. 180 пФ — более мягкий первый вариант: он должен лишь приглушить носовой оттенок, сохранив больше середины и выразительности нот. 240 пФ — более сильная коррекция; если хочется более острого, менее носового звука и плотных риффов в направлении Rectifier, можно попробовать именно его. В моём прослушивании 240 пФ убрал часть полезной середины, поэтому сейчас конденсатор снят; следующий эксперимент — 180 пФ. Это варианты настройки, а не гарантия конкретного фирменного звучания. Перед монтажом идентифицируйте оба вывода R31 только на полностью отключённом и безопасно разряженном усилителе и отдельно проверьте отсутствие опасного DC.</span>
+<span class="lang-en"><strong>My current approach is to choose the capacitance by ear rather than treat 240 pF as mandatory.</strong> This part of the midrange also contributes useful vocal character and sustain, so not every player will want to reduce it. 180 pF is the gentler first option: it should trim some nasal coloration while retaining more midrange presence and note character. 240 pF applies a stronger correction; if you want a sharper, less nasal sound and tighter heavy riffs in a Rectifier-like direction, try that value. In my listening test, 240 pF removed some useful mids, so it is currently disconnected; the next experiment is 180 pF. These are voicing options, not a promise of an exact brand sound. Identify both R31 leads only with the amp unplugged and safely discharged, then separately verify that no hazardous DC remains.</span>
+</p>
+</div>
+<div class="mod-card mod-5">
+<h3><span class="tag tag-5">Mod 5</span><span class="ref">R75 · NFB · 33 kΩ</span></h3>
+<p class="mod-summary">
+<span class="lang-ru"><strong>Добавляем последовательную RC-цепочку 0,01 мкФ + 470 Ом</strong> параллельно штатному резистору R75 (33 кОм) в петле отрицательной обратной связи оконечника. Цепочка формирует дозированный Presence: возвращает верхний «воздух», открытость и более живую динамическую отдачу, компенсируя сглаживание Мода 3 без чрезмерной резкости.</span>
+<span class="lang-en"><strong>Add a 0.01 µF + 470 Ω series RC network</strong> across the stock R75 resistor (33 kΩ) in the power amp negative-feedback loop. This creates a controlled Presence response: restoring high-frequency air, openness and more responsive dynamics while balancing Mod 3 without excessive bite.</span>
+</p>
+</div>
+</section>
+<!-- ===================== БЕЗОПАСНОСТЬ ===================== -->
+<section class="section" id="safety">
+<div class="section-head">
+<p class="eyebrow"><span class="num">04</span><span class="lang-ru">Безопасность</span><span class="lang-en">Safety</span></p>
+<h2>
+<span class="lang-ru">Критические предостережения и правила пайки</span>
+<span class="lang-en">Critical safety and soldering rules</span>
+</h2>
+</div>
+<div class="callout callout-danger">
+<span class="callout-label"><span class="lang-ru">Опасно · высокое напряжение</span><span class="lang-en">Danger · high voltage</span></span>
+<p>
+<span class="lang-ru"><strong>380–400 В DC.</strong> Выждите 5 минут после отключения сети и проверьте мультиметром 0 В на двух больших синих конденсаторах блока питания слева.</span>
+<span class="lang-en"><strong>Lethal high voltage (380–400 V DC).</strong> Wait 5 minutes after unplugging and verify 0 V DC across the two large blue filter caps on the left side of the board with a multimeter.</span>
+</p>
+</div>
+<div class="callout callout-warning">
+<span class="callout-label"><span class="lang-ru">Пайка</span><span class="lang-en">Soldering</span></span>
+<p>
+<span class="lang-ru"><strong>Запрещена паяльная кислота.</strong> Используйте только нейтральный флюс (ЛТИ-120, RMA-223, канифоль): кислота разъедает медные дорожки и проводит ток. После пайки промойте ножки 90%+ спиртом.</span>
+<span class="lang-en"><strong>No acid soldering flux.</strong> Use neutral rosin/no-clean flux only (Kester 951, RMA-223). Acid flux corrodes PCB traces and conducts high voltage. Clean joints with 90%+ isopropyl alcohol.</span>
+</p>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Вольтаж деталей</span><span class="lang-en">Voltage ratings</span></span>
+<p>
+<span class="lang-ru">Моды 1 и 2 относятся к низковольтным цепям; для них в этой конфигурации указаны детали 0,25 Вт и 100 В. Мод 3 (R28) находится в анодной цепи V3A, поэтому конденсатор должен иметь номинал 500 В или выше. Мод 5 выполняется на резисторе R75 (33 кОм) в цепи NFB: не считайте этот узел автоматически цепью с 0 В DC — до выбора рабочего напряжения компонентов проверьте мультиметром постоянное напряжение на обоих выводах R75 относительно шасси и между выводами, при полностью разряженном усилителе. Применяйте детали 0,25 Вт и 100 В только после подтверждения фактического напряжения и допустимой мощности.</span>
+<span class="lang-en">Mods 1 &amp; 2 are in low-voltage control/grid paths; the specified parts are 0.25 W and 100 V. <strong>Mod 3 (R28)</strong> is in the V3A plate circuit, so its capacitor must be rated <strong>500 V or higher</strong>. Mod 5 is installed across R75 (33 kΩ) in the NFB circuit: do not automatically assume this node is at 0 V DC. With the amp fully discharged, measure DC voltage from both R75 leads to chassis and across the resistor before selecting component voltage and power ratings. Use 0.25 W / 100 V parts only after confirming the actual voltage and dissipation.</span>
+</p>
+</div>
+</section>
+<!-- ===================== КАРТА ПЛАТЫ ===================== -->
+<section class="section" id="board-map">
+<div class="section-head">
+<p class="eyebrow"><span class="num">05</span><span class="lang-ru">Карта платы</span><span class="lang-en">Board map</span></p>
+<h2>
+<span class="lang-ru">Где искать элементы</span>
+<span class="lang-en">Where to find the elements</span>
+</h2>
+</div>
+<div class="prose">
+<p>
+<span class="lang-ru">Общие виды шасси и отдельные ориентиры для всех пяти модов. Крупные макро-фото каждой точки пайки — в следующих разделах.</span>
+<span class="lang-en">General views of the chassis with the five target zones documented across the board overview and close-ups. For close-up macro photos of each solder point, see the next two sections.</span>
+</p>
+</div>
+<div class="card prose">
+<h3>
+<span class="lang-ru">Навигация по узлам</span>
+<span class="lang-en">Zone navigation</span>
+</h3>
+<p>
+<span class="lang-ru">Ориентиры: конденсатор Orange Drop MESA USA 402, между 2-й и 3-й панельками ламп 12AX7 слева и справа; крупные оранжевые конденсаторы MESA USA 411 + 447 сверху, большой синий электролит снизу.</span>
+<span class="lang-en">Landmarks: the Orange Drop MESA USA 402 cap, between the 2nd and 3rd 12AX7 sockets left and right; large orange MESA USA 411 + 447 caps above and the large blue electrolytic below.</span>
+</p>
+<ul>
+<li>
+<strong>R29</strong> —
+            <span class="lang-ru">вертикальный кремовый резистор сразу слева от оранжевого конденсатора MESA USA 402. Маркировка полосами: красная-красная-чёрная-оранжевая-коричневая (220 кОм).</span>
+<span class="lang-en">vertical cream-colored resistor immediately left of the orange MESA USA 402 cap. Color code: red-red-black-orange-brown (220 kΩ).</span>
+</li>
+<li>
+<strong>C44</strong> —
+            <span class="lang-ru">два бордовых конденсатора Contour, соединённых клеем (нужен правый, ближе к конденсатору MESA USA 402). Проверьте реальный номинал на плате — по схеме 0,033 мкФ.</span>
+<span class="lang-en">two maroon Contour capacitors glued together (we need the right one, closer to the orange MESA USA 402 cap). Verify the actual value on the board — schematic shows 0.033 µF.</span>
+</li>
+<li>
+<strong>R28</strong> —
+            <span class="lang-ru">средний горизонтальный резистор прямо над 402, в группе из трёх (верхний и нижний — по 15 кОм, средний — 100 кОм, полосы: коричневая-чёрная-жёлтая-золотая). Анодный резистор V3A. Проверка: один вывод звонится на анод V3A (1-й вывод, 3-я панелька справа), второй — на шину B+ C.</span>
+<span class="lang-en">middle horizontal resistor right above 402, in a group of three (top and bottom are 15 kΩ, middle is 100 kΩ, brown-black-yellow-gold). Anode resistor of V3A. Verification: one lead goes to the V3A plate (pin 1, 3rd socket from right), the other to the B+ bus C.</span>
+</li>
+<li><strong>R31 · 475 kΩ</strong> — <span class="lang-ru">нижний резистор делителя в перегруженном тракте. Его фактическое расположение отмечено красной стрелкой на отдельном общем фото платы в разделе «Мод 4». Прежний ориентир рядом с MESA USA 402 был ошибочным.</span><span class="lang-en">the lower divider resistor in the overdrive path. Its actual location is marked by the red arrow in the separate board overview in “Mod 4”. The earlier landmark near the MESA USA 402 capacitor was incorrect.</span></li><li>
+<strong>Mod 5 · R75 · NFB 33 kΩ</strong> —
+            <span class="lang-ru">резистор R75 (33 кОм) — нижний правый элемент в ряду из трёх, под крайней правой ламповой панелькой фазоинвертора V4; непосредственно слева от оранжевого диска с маркировкой 005. Цветовые полосы по описанию: оранжевая-оранжевая-красная-красная-коричневая. Перед пайкой подтвердите номинал и электрические соединения мультиметром.</span>
+<span class="lang-en">resistor R75 (33 kΩ), the lower-right element in the row of three, below the far-right V4 phase-inverter tube socket and immediately left of the orange disc marked 005. Reported color bands: orange-orange-red-red-brown. Confirm its value and electrical connections with a meter before soldering.</span>
+</li>
+</ul>
+</div>
+<div class="card">
+<h3><span class="tag tag-quiet tag-inline">Before</span></h3>
+<figure>
+<img alt="Factory board before modifications" data-fallback="" data-zoom="zoom-board-before" decoding="async" height="3024" loading="lazy" src="assets/img/board-before.webp" width="4032"/>
+<div class="img-placeholder" hidden="">assets/img/board-before.webp</div>
+<figcaption>
+<span class="lang-ru">Слева два синих электролита БП (точка проверки 0 В), по центру 5 ламповых панелей BELTON. Пять модов распределены по разным узлам платы; конкретные точки показаны в соответствующих макро-разделах, без снятия главной платы и выпаивания штатных элементов.</span>
+<span class="lang-en">On the left sit the two large blue high-voltage filter caps (mandatory 0 V test point); along the center sit five BELTON tube sockets. The five mods are distributed across separate board nodes; see the corresponding close-up sections for each target.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Factory board before modifications" class="lightbox" id="zoom-board-before">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Factory board before modifications — enlarged" height="3024" src="assets/img/board-before.webp" width="4032"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+</div>
+<div class="card">
+<h3><span class="tag tag-quiet tag-inline">Target zones</span></h3>
+<figure>
+<img alt="Three modification zones marked on the board" data-fallback="" data-zoom="zoom-board-targets" decoding="async" height="1219" loading="lazy" src="assets/img/board-targets.webp" width="1625"/>
+<div class="img-placeholder" hidden="">assets/img/board-targets.webp</div>
+<figcaption>
+<span class="lang-ru">На исходном фото отмечены три из пяти точек: красная R29 · зелёная C44 · синяя R28.</span>
+<span class="lang-en">This existing photo marks three of the five modification points: red R29 · green C44 · blue R28.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Three modification zones" class="lightbox" id="zoom-board-targets">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Three modification zones — enlarged" height="1219" src="assets/img/board-targets.webp" width="1625"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<ul>
+<li><span class="tag tag-1 tag-inline">R29</span> <span class="lang-ru">сеточная утечка перегруза — убирает рыхлый субниз.</span><span class="lang-en">overdrive grid-leak resistor — tightens flubby sub-bass.</span></li>
+<li><span class="tag tag-2 tag-inline">C44</span> <span class="lang-ru">фильтр Contour — углубляет V-вырез.</span><span class="lang-en">Contour filter cap — deepens the mid-scoop.</span></li>
+<li><span class="tag tag-3 tag-inline">R28</span> <span class="lang-ru">анодный резистор перегруза — сглаживает «песок» ВЧ.</span><span class="lang-en">plate load resistor — smooths upper-treble fizz.</span></li>
+<li><span class="tag tag-4 tag-inline">R75 · 33 kΩ</span> <span class="lang-ru">нижний резистор петли NFB — узел Presence (см. раздел «Мод 5»).</span><span class="lang-en">lower NFB resistor — Presence node (see “Mod 5”).</span></li>
+</ul>
+</div>
+<div class="card">
+<h3><span class="tag tag-amber tag-inline">After</span></h3>
+<figure>
+<img alt="Board after installing the mods" data-fallback="" data-zoom="zoom-board-after" decoding="async" height="1685" loading="lazy" src="assets/img/board-after.webp" width="2247"/>
+<div class="img-placeholder" hidden="">assets/img/board-after.webp</div>
+<figcaption>
+<span class="lang-ru">На актуальном фото финальной платы должны быть показаны все пять модов: Mod 1 — 1 МОм параллельно R29; Mod 2 — 0,01 мкФ на C44; Mod 3 — 240 пФ / 500 В на R28; Mod 4 — 240 пФ на R31; Mod 5 — последовательная цепочка 0,01 мкФ + 470 Ом параллельно R75 (33 кОм).</span>
+<span class="lang-en">The final board photo should show all five mods: Mod 1 — 1 MΩ across R29; Mod 2 — 0.01 µF across C44; Mod 3 — 240 pF / 500 V across R28; Mod 4 — 240 pF across R31; Mod 5 — 0.01 µF + 470 Ω series network across R75 (33 kΩ).</span>
+</figcaption>
+</figure>
+<dialog aria-label="Board after installing the mods" class="lightbox" id="zoom-board-after">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Board after installing the mods — enlarged" height="1685" src="assets/img/board-after.webp" width="2247"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+</div>
+<div class="callout callout-note callout-update">
+<span class="callout-label">UPD</span>
+<p>
+<span class="lang-ru">В ходе подбора сравнивались несколько значений параллельного резистора R29. Вариант 360 кОм чрезмерно сушил низ. Эталонный выбор для текущей версии — один резистор 1 МОм параллельно штатному R29 220 кОм: итог около 180,3 кОм, без чрезмерной потери басового фундамента.</span>
+<span class="lang-en">Several parallel resistor values were compared during tuning. The 360 kΩ option dried out the low end too much. The reference choice for this version is one 1 MΩ resistor across the stock 220 kΩ R29, giving about 180.3 kΩ while retaining the bass foundation.</span>
+</p>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Примечание</span><span class="lang-en">Note</span></span>
+<p>
+<span class="lang-ru">Ранее сравнивались разные номиналы; 360 кОм давал слишком сухой низ. В актуальной версии выбран один дополнительный резистор 1 МОм параллельно штатному R29 220 кОм. Это текущая отправная точка, которую можно сравнивать со стоком.</span>
+<span class="lang-en">Several values were compared earlier; 360 kΩ made the low end too dry. The current reference is one additional 1 MΩ resistor in parallel with the stock 220 kΩ R29. Treat this as the present starting point and compare it with stock.</span>
+</p>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Бонусные акустические плюсы</span><span class="lang-en">Bonus acoustic benefits</span></span>
+<ol>
+<li>
+<span class="lang-ru"><strong>Чище пружинный ревербератор.</strong> Драйвер реверба (слева) стоит после преампа, поэтому отсечка субниза на R29 не даёт низкочастотному гулу перегружать пружины — хвост реверба становится кристально чистым.</span>
+<span class="lang-en"><strong>Cleaner spring reverb.</strong> Because the reverb driver (left) sits post-preamp, cutting sub-bass at R29 stops low-end rumble from overloading the springs, yielding a crystal-clear reverb tail.</span>
+</li>
+<li>
+<span class="lang-ru"><strong>Меньше шумов.</strong> Снижение R29 с 220 кОм до ~133 кОм уменьшает импеданс сетки, снижая термический шип и фон до усиления. Можно попробовать резисторы с регулируемым значением в пределах ±25%, чтобы подстроить звук по вкусу, но лично я в этом особой необходимости не вижу.</span>
+<span class="lang-en"><strong>Lower noise floor.</strong> Dropping R29 from 220 kOhm to ~133 kOhm lowers grid impedance, reducing thermal hiss and hum before amplification. You can try variable resistors with ±25% range to fine-tune the sound to taste, but personally I don't see much need for it.</span>
+</li>
+</ol>
+</div>
+</section>
+<!-- ===================== МОДЫ 1–2 ===================== -->
+<section class="section" id="mod-macro">
+<div class="section-head">
+<p class="eyebrow"><span class="num">06</span><span class="lang-ru">Моды 1 и 2</span><span class="lang-en">Mods 1 &amp; 2</span></p>
+<h2>
+<span class="lang-ru">Макро-фото и точки пайки</span>
+<span class="lang-en">Macro photos and solder points</span>
+</h2>
+</div>
+<div class="prose">
+<p>
+<span class="lang-ru">Крупные макро-виды точек пайки двух низковольтных модов (R29 и C44). Здесь подходят детали 0,25 Вт / 100 В. Мод 3 (R28, ~380 В на аноде) — в отдельном разделе ниже. Кликните по картинке, чтобы увеличить.</span>
+<span class="lang-en">Close-up macro views of the exact solder points for the two low-voltage mods (R29 and C44). All joints here are safe with 0.25 W / 100 V parts. For Mod 3 (R28, ~380 V plate voltage), see the later section. Click any image to enlarge.</span>
+</p>
+</div>
+<div class="grid-2">
+<div class="mod-card mod-1">
+<h3><span class="tag tag-1">Mod 1</span><span class="ref">R29</span></h3>
+<figure>
+<img alt="Macro shot of the R29 solder point" data-fallback="" data-zoom="zoom-r29" decoding="async" height="1259" loading="lazy" src="assets/img/macro-r29.webp" width="1911"/>
+<div class="img-placeholder" hidden="">assets/img/macro-r29.webp — Mod 1, R29 close-up</div>
+<figcaption>
+<span class="lang-ru">R29 (вертикальный резистор) находится сразу слева от оранжевого конденсатора 402. Припаяйте параллельно его выводам один металлоплёночный резистор 1 МОм / 0,25 Вт. Это актуальный эталонный вариант Mod 1.</span>
+<span class="lang-en">R29 (vertical resistor): located immediately to the left of the orange 402 cap. Solder one 1 MΩ / 0.25 W metal-film resistor in parallel across its leads. This is the current reference choice for Mod 1.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Macro shot of the R29 solder point" class="lightbox" id="zoom-r29">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Macro shot of the R29 solder point — enlarged" height="1259" src="assets/img/macro-r29.webp" width="1911"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<p class="mod-summary">
+<span class="lang-ru">Эффект: срез ФВЧ с ~36 Гц до ~44 Гц (с делителем R31: ~53 → ~61 Гц) — подтягивается palm-mute. Падает и импеданс сетки (220 кОм → ~180,3 кОм), а значит и шум, и гул в пружинах реверба. На слух низ становится собраннее, а эквалайзер — внятнее, особенно на басах при включённом Contour.</span>
+<span class="lang-en">Effect: shifts HPF cutoff from ~36 Hz to ~44 Hz (with R31 divider in circuit: ~53 → ~61 Hz), tightening palm-mute response. Also lowers grid impedance (220 kΩ → ~180.3 kΩ), reducing noise floor, and cleans up spring reverb. By ear the low end gets tighter and the EQ more articulate, especially in the bass with Contour engaged.</span>
+</p>
+</div>
+<div class="mod-card mod-2">
+<h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
+<figure>
+<img alt="Macro shot of the C44 solder point" data-fallback="" data-zoom="zoom-c44" decoding="async" height="1427" loading="lazy" src="assets/img/macro-c44.webp" width="2128"/>
+<div class="img-placeholder" hidden="">assets/img/macro-c44.webp — Mod 2, C44 close-up</div>
+<figcaption>
+<span class="lang-ru">C44 (правый, в сдвоенной паре, бордовый конденсатор Contour, ближе к ламповой панели): припаяйте плёночный конденсатор 0,01 мкФ / 100 В (0.01 K 100) параллельно его выводам. Проверьте реальный стоковый номинал — по схеме 0,033 мкФ, но сверьтесь с маркировкой на детали.</span>
+<span class="lang-en">C44 (right in maroon pair Contour cap, closer to the tube socket): solder the 0.01 µF / 100 V film capacitor (0.01 K 100) piggyback across its leads. Verify your board's stock value first — the schematic shows 0.033 µF, but check the actual part marking.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Macro shot of the C44 solder point" class="lightbox" id="zoom-c44">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Macro shot of the C44 solder point — enlarged" height="1427" src="assets/img/macro-c44.webp" width="2128"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<p class="mod-summary">
+<span class="lang-ru">Эффект: V-вырез Contour углубляется с заводских 0,033 мкФ до ~0,043 мкФ. При L1 = 1 Гн резонанс смещается с ~876 Гц до ~768 Гц — почти идеальное попадание в классический слайдер 750 Гц серии Mark. На выходе классическая месовская V-кривая: срезанная середина, плотный низ, сохранённая атака. Учтите: при более глубоком срезе середины верхние частоты и бас начинают звучать острее — это естественное следствие того, что середина «проваливается». Но если нужно сделать мягче - сглаживается Модом №3.</span>
+<span class="lang-en">Effect: deepens the Contour V-scoop from stock 0.033 µF to ~0.043 µF. With L1 = 1 H, resonance shifts from ~876 Hz to ~768 Hz — a near-perfect match to the classic 750 Hz Mark slider. Result: classic Mesa V-curve, scooped mids, tight lows, preserved attack. Note: since we cut the mids deeper, the highs and bass will start to feel sharper and more pronounced — a natural consequence of carving out the middle. But Mod 3 can fix it if needed.</span>
+</p>
+</div>
+</div>
+</section>
+<!-- ===================== КОМПОНЕНТЫ ===================== -->
+<section class="section" id="components">
+<div class="section-head">
+<p class="eyebrow"><span class="num">07</span><span class="lang-ru">Компоненты</span><span class="lang-en">Components</span></p>
+<h2>
+<span class="lang-ru">Номиналы, расчёты и альтернативы</span>
+<span class="lang-en">Values, calculations and alternatives</span>
+</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th><span class="lang-ru">Узел схемы</span><span class="lang-en">Circuit node</span></th>
+<th><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></th>
+<th><span class="lang-ru">Альтернативы и их акустический эффект</span><span class="lang-en">Alternatives &amp; acoustic effect</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. R29 (220 кОм)</strong><br/><span class="lang-ru">ФВЧ субниза с C20 = 0,02 мкФ</span><span class="lang-en">Sub-bass HPF with C20 = 0.02 µF</span><br/><span class="lang-ru">Стоковая fc ≈ 36 Гц</span><span class="lang-en">Stock fc ≈ 36 Hz</span></td>
+<td><span class="cell-label"><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></span>
+<strong>+ 1 МОм / 0,25 Вт</strong>
+<span class="lang-ru">(итог ~180,3 кОм; fc ≈ 44 Гц, с делителем R31 ~61 Гц)</span>
+<span class="lang-en">(total ~180.3 kΩ; fc ≈ 44 Hz, with R31 divider ~61 Hz)</span><br/>
+<span class="lang-ru">Мягко убирает инфранизкий гул, сохраняя плотный бас и фундамент риффов. От 360 кОм отказался: он чрезмерно сушил низ и смещал баланс к верхней середине.</span>
+<span class="lang-en">Gently trims infrasonic rumble while retaining solid bass and riff foundation. I moved away from 360 kΩ because it dried out the low end too much and shifted the balance toward the upper mids.</span></td>
+<td><span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
+<ul><li><strong>680–750 кОм:</strong> <span class="lang-ru">чуть более плотный низ, fc ≈ 47–48 Гц.</span><span class="lang-en">slightly fuller low end, fc ≈ 47–48 Hz.</span></li>
+<li><strong>360 кОм:</strong> <span class="lang-ru">сильная фильтрация, fc ≈ 60 Гц; для пониженных строёв и кабинетов 4×12.</span><span class="lang-en">stronger filtering, fc ≈ 60 Hz; for lower tunings and 4×12 cabinets.</span></li></ul></td>
+</tr>
+<tr>
+<td><strong>2. C44 (0,033 мкФ)</strong><br/><span class="lang-ru">Резонанс LC-контура Contour с L1 = 1 Гн</span><span class="lang-en">Contour LC resonance with L1 = 1 H</span><br/><span class="lang-ru">Стоковая f₀ ≈ 876 Гц</span><span class="lang-en">Stock f₀ ≈ 876 Hz</span></td>
+<td><span class="cell-label"><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></span>
+<strong>+ 0,01 мкФ / 100 В</strong><span class="lang-ru">(итог 0,043 мкФ; f₀ ≈ 768 Гц)</span><span class="lang-en">(total 0.043 µF; f₀ ≈ 768 Hz)</span><br/>
+<span class="lang-ru">Опциональный мод для более глубокого V-выреза. Если важнее певучая середина, оставьте штатные 0,033 мкФ без добавочного конденсатора.</span>
+<span class="lang-en">An optional mod for a deeper V-scoop. If vocal mids matter more, keep the stock 0.033 µF without the added capacitor.</span></td>
+<td><span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
+<ul><li><strong>+ 3,3 нФ:</strong> <span class="lang-ru">итог 0,0363 мкФ, f₀ ≈ 835 Гц — мягче.</span><span class="lang-en">total 0.0363 µF, f₀ ≈ 835 Hz — gentler.</span></li><li><strong>Без мода:</strong> <span class="lang-ru">стоковые 0,033 мкФ, f₀ ≈ 876 Гц.</span><span class="lang-en">stock 0.033 µF, f₀ ≈ 876 Hz.</span></li>
+<li><strong>+ 0,022 мкФ:</strong> <span class="lang-ru">итог 0,055 мкФ, f₀ ≈ 678 Гц — очень глубокий провал.</span><span class="lang-en">total 0.055 µF, f₀ ≈ 678 Hz — very deep scoop.</span></li></ul></td>
+</tr>
+<tr>
+<td><strong>3. R28 (100 кОм)</strong><br/><span class="lang-ru">Срез верхнего «песка» (анодный резистор V3A)</span><span class="lang-en">Upper fizz roll-off (V3A anode resistor)</span></td>
+<td><span class="cell-label"><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></span>
+<strong>+ 240 пФ / 500 В</strong><br/>
+<span class="lang-ru">Слюдяной конденсатор. Номинальная fc ≈ 6,6 кГц; расчётная частота в схеме с учётом r_a ≈ 62 кОм лампы 12AX7 — ~17,3 кГц. Убирает транзисторный шип и «песок» на тянущихся нотах.</span>
+<span class="lang-en">Silver-mica capacitor. Nominal fc ≈ 6.6 kHz; estimated in-circuit pole with 12AX7 r_a ≈ 62 kΩ is ~17.3 kHz. Removes transistor-like hiss and fizz on sustained notes.</span></td>
+<td><span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
+<ul><li><strong>180 пФ / 500 В:</strong> <span class="lang-ru">чуть более яркий вариант с большей атакой.</span><span class="lang-en">slightly brighter, with more pick attack.</span></li>
+<li><strong>330 пФ / 500 В:</strong> <span class="lang-ru">максимально гладкий винтажный лид-тон.</span><span class="lang-en">the smoothest vintage lead voicing.</span></li></ul></td>
+</tr>
+<tr>
+<td><strong>4. R31 (475 кОм)</strong><br/><span class="lang-ru">Нижний резистор делителя перегруженного тракта</span><span class="lang-en">Lower divider resistor in the overdrive path</span></td>
+<td><span class="cell-label"><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></span>
+<strong>180 пФ — мягкий старт; 240 пФ — более сильный вариант</strong><br/>
+<span class="lang-ru">Параллельно R31. 180 пФ сохраняет больше певучей середины; 240 пФ заметнее убирает носовой оттенок для более острого ритм-звука. Выбор зависит от желаемого баланса.</span>
+<span class="lang-en">Across R31. 180 pF is the gentler starting point and retains more vocal mids; 240 pF reduces the nasal character more decisively for a sharper rhythm tone. Choose by the desired balance.</span></td>
+<td><span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
+<ul><li><strong>180 пФ:</strong> <span class="lang-ru">более деликатная коррекция.</span><span class="lang-en">more subtle correction.</span></li>
+<li><strong>330–470 пФ:</strong> <span class="lang-ru">более глубокое сглаживание; требует проверки результата на слух и по схеме.</span><span class="lang-en">deeper smoothing; verify against the schematic and by listening.</span></li></ul></td>
+</tr>
+<tr>
+<td><strong>5. R75 · NFB (33 кОм)</strong><br/><span class="lang-ru">Нижний резистор делителя обратной связи оконечника</span><span class="lang-en">Lower resistor in the power-amp negative-feedback divider</span></td>
+<td><span class="cell-label"><span class="lang-ru">Мой выбор / Эталон</span><span class="lang-en">My choice / Reference</span></span>
+<strong>0,01 мкФ / 100 В + 470 Ом</strong>
+<span class="lang-ru">Последовательно, вся цепочка параллельно R75 (33 кОм). Более широкий Presence-подъём; альтернативный 3,3 нФ сдвигает акцент выше 4 кГц.</span>
+<span class="lang-en">In series, with the complete network across R75 (33 kΩ). This gives a broader Presence lift; the 3.3 nF alternative shifts the emphasis above 4 kHz.</span></td>
+<td><span class="cell-label"><span class="lang-ru">Альтернативы</span><span class="lang-en">Alternatives</span></span>
+<ul><li><strong>3,3 нФ + 470 Ом:</strong> <span class="lang-ru">более высокочастотный «воздух» выше 4 кГц.</span><span class="lang-en">higher-frequency air above 4 kHz.</span></li><li><strong>2,2 нФ + 470 Ом:</strong> <span class="lang-ru">подъём самого верхнего воздуха выше ~5,5 кГц.</span><span class="lang-en">adds only the highest air above ~5.5 kHz.</span></li></ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ===================== МОД 3 ===================== -->
+<section class="section" id="r28-settings">
+<div class="section-head">
+<p class="eyebrow"><span class="num">08</span><span class="lang-ru">Мод 3</span><span class="lang-en">Mod 3</span></p>
+<h2>
+<span class="lang-ru">Срез верхнего «песка» на R28 и настройки ручек</span>
+<span class="lang-en">Taming upper fizz at R28 and verified dial settings</span>
+</h2>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Обозначение по схеме</span><span class="lang-en">Schematic designation</span></span>
+<p>
+<span class="lang-ru">На заводской схеме 100 кОм анодный резистор V3A — это R28 . Расположение: средний горизонтальный резистор в группе из трёх над конденсатором 402. Проверка: один вывод на анод V3A (1-й вывод, 3-я панелька справа), второй — на шину B+ C.</span>
+<span class="lang-en">On the factory schematic the 100 kΩ anode resistor of V3A is R28 . Physical location: the middle horizontal resistor of the group of three above the 402 cap. Verification: one lead to the V3A plate (pin 1, 3rd socket from right), the other to the B+ bus C.</span>
+</p>
+<p>
+<span class="lang-ru">Мой выбор — слюдяной конденсатор 240 пФ / 500 В : он наиболее эффективно убирает транзисторный шип и «песок» на тянущихся нотах и согласуется с обновлённым Presence.</span>
+<span class="lang-en">My choice is a 240 pF / 500 V silver-mica capacitor : it most effectively removes transistor-like hiss and fizz on sustained notes and works well with the updated Presence.</span>
+</p>
+</div>
+<figure>
+<img alt="Macro shot of the stock resistor group" data-fallback="" data-zoom="zoom-macro-stock" decoding="async" height="3024" loading="lazy" src="assets/img/macro-stock.webp" width="4032"/>
+<div class="img-placeholder" hidden="">assets/img/macro-stock.webp</div>
+<figcaption>
+<span class="lang-ru"><strong>Макро (сток):</strong> справа от верхнего края оранжевого MESA USA 402 стоят три горизонтальных резистора. Нужен только средний (R28, 100 кОм).</span>
+<span class="lang-en"><strong>Macro stock:</strong> just right of the top edge of the orange MESA USA 402 cap sit three horizontal resistors. Target the middle one only (R28, 100 kΩ).</span>
+</figcaption>
+</figure>
+<dialog aria-label="Macro shot of the stock resistor group" class="lightbox" id="zoom-macro-stock">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Macro shot of the stock resistor group — enlarged" height="3024" src="assets/img/macro-stock.webp" width="4032"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<div class="grid-2">
+<figure>
+<img alt="Macro shot with the R28 resistor circled" data-fallback="" data-zoom="zoom-macro-outlines" decoding="async" height="1024" loading="lazy" src="assets/img/macro-outlines.webp" width="769"/>
+<div class="img-placeholder" hidden="">assets/img/macro-outlines.webp</div>
+<figcaption>
+<span class="lang-ru"><strong>Синий овал (R28):</strong> средний горизонтальный резистор 100 кОм (коричневый-чёрный-жёлтый-золотой). Верхний и нижний (15 кОм) не трогать.</span>
+<span class="lang-en"><strong>Blue oval (R28):</strong> middle horizontal 100 kOhm resistor (brown-black-yellow-gold). Leave the top and bottom (15 kOhm) resistors untouched.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Macro shot with the R28 resistor circled" class="lightbox" id="zoom-macro-outlines">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Macro shot with the R28 resistor circled — enlarged" height="1024" src="assets/img/macro-outlines.webp" width="769"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<figure class="figure-tall">
+<img alt="Annotated board macro with the modified parts marked by red arrows" data-fallback="" data-zoom="zoom-macro-r28" decoding="async" height="3024" loading="lazy" src="assets/img/macro-r30-annotated.webp" width="1952"/>
+<div class="img-placeholder" hidden="">assets/img/macro-r30-annotated.webp</div>
+<figcaption>
+<span class="lang-ru"><strong>Макро платы после пайки:</strong> припаяйте слюдяной конденсатор 240 пФ / 500 В или выше параллельно выводам R28, оставив зазор 1–2 мм до соседних деталей. Номинальная fc — около 6,6 кГц; расчётная частота в схеме с учётом r_a ≈ 62 кОм — около 17,3 кГц. Это финальный эталонный номинал. На фото смонтированные детали отмечены красными стрелками.</span>
+<span class="lang-en"><strong>Board macro after soldering:</strong> solder a 240 pF / 500 V+ Silver Mica capacitor across R28, keeping a 1–2 mm air gap from neighboring parts. Its nominal fc is ~6.6 kHz; the estimated in-circuit pole with 12AX7 r_a ≈ 62 kΩ is ~17.3 kHz. This is the final reference value. The installed parts are marked with red arrows.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Extreme macro of the R28 solder point" class="lightbox" id="zoom-macro-r28">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Annotated board macro with the modified parts marked by red arrows — enlarged" height="3024" src="assets/img/macro-r30-annotated.webp" width="1952"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+</div>
+</section><section class="section" id="r31-settings">
+<div class="section-head">
+<p class="eyebrow"><span class="num">09</span><span class="lang-ru">Мод 4</span><span class="lang-en">Mod 4</span></p>
+<h2>
+<span class="lang-ru">Настройка носовой верхней середины в перегруженном тракте</span>
+<span class="lang-en">Nasal upper-mid voicing in the overdrive path</span>
+</h2>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Узел и подключение</span><span class="lang-en">Target and connection</span></span>
+<p>
+<span class="lang-ru">Целевой элемент — нижний резистор делителя R31 номиналом 475 кОм. Его фактическое расположение отмечено красной стрелкой на общем фото платы ниже. Ранее использованный ориентир возле MESA USA 402 был неверным. Для мягкой коррекции начните со 180 пФ; 240 пФ — более сильный вариант, если требуется заметнее убрать носовую середину ради более острого ритм-звука. В текущем тесте 240 пФ снят, поскольку вместе с носовым оттенком ушла часть полезной певучей середины; следующий шаг — проверить 180 пФ.</span>
+<span class="lang-en">The target is the lower divider resistor R31, rated 475 kΩ. Its actual location is marked by the red arrow in the board overview below. The earlier landmark near the MESA USA 402 capacitor was incorrect. Start with 180 pF for a gentler correction; 240 pF is the stronger option when you want to reduce the nasal mids more decisively for a sharper rhythm tone. In the current test, 240 pF has been removed because it also reduced some useful vocal midrange; the next step is to try 180 pF.</span>
+</p>
+<p>
+<span class="lang-ru">Проверка идентификации: только при отключённом от сети и безопасно разряженном усилителе проверьте мультиметром: один вывод R31 должен иметь непрерывность с металлическим шасси (землёй), второй — с нижним выводом R29. Подтвердите номинал R31 по схеме и измерением; внутрисхемные параллельные цепи могут влиять на показания сопротивления.</span>
+<span class="lang-en">Identification check: only with the amp unplugged and safely discharged, use a meter to verify continuity: one R31 lead should connect to the metal chassis (ground), the other to the lower lead of R29. Confirm R31’s value against the schematic and by measurement; in-circuit parallel paths can affect resistance readings.</span>
+</p>
+<p>
+<span class="lang-ru">Расчётная оговорка: для 475 кОм и 240 пФ простая RC-оценка составляет около 1,4 кГц. Частоту 2,6–3,0 кГц можно указывать как рабочую оценку только после подтверждения эквивалентного сопротивления всего узла по схеме.</span>
+<span class="lang-en">Calculation note: 475 kΩ and 240 pF give a simple RC estimate of about 1.4 kHz. State 2.6–3.0 kHz as the operating estimate only after confirming the full node’s equivalent resistance from the schematic.</span>
+</p>
+</div>
+<figure>
+<img alt="R31 location on the main board, identified by the red arrow in the user-provided overview photo" data-fallback="" data-zoom="zoom-macro-r31-annotated" decoding="async" loading="lazy" src="assets/img/r31-location.webp"/>
+<div class="img-placeholder" hidden="">assets/img/r31-location.webp</div>
+<figcaption>
+<span class="lang-ru">R31 — место, отмеченное красной стрелкой на общем фото платы. Это подтверждённый пользователем ориентир для идентификации нужного элемента.</span>
+<span class="lang-en">R31 — the location marked by the red arrow in the board overview. This is the user-confirmed visual landmark for identifying the target component.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Annotated R31 (475 kΩ) location" class="lightbox" id="zoom-macro-r31-annotated">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure><img alt="R31 location on the main board, identified by the red arrow in the user-provided overview photo" src="assets/img/r31-location.webp"/></figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<div class="callout callout-warning">
+<span class="callout-label"><span class="lang-ru">Важно</span><span class="lang-en">Important</span></span>
+<p>
+<span class="lang-ru">Не паяйте по одному визуальному ориентиру. Сначала подтвердите R31, его номинал, обе точки подключения и отсутствие опасного напряжения. Не выполняйте прозвонку на включённом усилителе.</span>
+<span class="lang-en">Do not solder based on a visual landmark alone. First verify R31, its value, both connection points and the absence of hazardous voltage. Never perform continuity testing on a powered amplifier.</span>
+</p>
+</div>
+</section>
+<!-- ===================== МОД 4 — PRESENCE ===================== -->
+<section class="section" id="presence-settings">
+<div class="section-head">
+<p class="eyebrow"><span class="num">10</span><span class="lang-ru">Мод 5</span><span class="lang-en">Mod 5</span></p>
+<h2>
+<span class="lang-ru">Presence в петле обратной связи оконечника</span>
+<span class="lang-en">Power-amp Presence in the negative-feedback loop</span>
+</h2>
+</div>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Узел и подключение</span><span class="lang-en">Target and connection</span></span>
+<p>
+<span class="lang-ru">Целевой элемент — штатный резистор R75 номиналом 33 кОм, нижний резистор делителя NFB и правый из трёх резисторов в правом нижнем углу платы. Плёночный конденсатор 0,01 мкФ / 100 В и резистор 470 Ом / 0,25–1 Вт сначала спаиваются последовательно друг с другом. Для более высокочастотного Presence можно использовать 3,3 нФ / 100 В с тем же резистором 470 Ом. Затем два свободных конца получившейся цепочки припаиваются параллельно двум выводам штатного резистора R75 (33 кОм).</span>
+<span class="lang-en">The target is the stock R75 resistor (33 kΩ), the lower resistor in the NFB divider and the rightmost of three resistors in the lower-right corner of the board. First solder the 0.01 µF / 100 V film capacitor and the 470 Ω / 0.25–1 W resistor in series. For a higher-frequency Presence response, 3.3 nF / 100 V may be used with the same 470 Ω resistor. Then connect the two free ends of this series network across the two leads of the stock R75 (33 kΩ) resistor.</span>
+</p>
+<p>
+<span class="lang-ru">Проверка до пайки: на полностью отключённом от сети и безопасно разряженном усилителе подтвердите мультиметром, что один вывод R75 (33 кОм) звонится на корпус-землю, а второй — на соседний оранжевый диск 005. Это проверка идентификации узла, а не замена проверки напряжения: отдельно измерьте DC на обоих выводах относительно шасси и между ними.</span>
+<span class="lang-en">Before soldering: with the amp unplugged and safely discharged, use a multimeter to confirm that one R75 (33 kΩ) lead has continuity to chassis ground and the other to the adjacent orange disc marked 005. This identifies the node; it does not replace a voltage check. Separately measure DC at both leads relative to chassis and across the resistor.</span>
+</p>
+</div>
+<figure>
+<img alt="Stock macro view of resistor R75 (33 kΩ) in the lower-right board corner" data-fallback="" data-zoom="zoom-macro-r75-stock" decoding="async" loading="lazy" src="assets/img/macro-r75-stock.webp"/>
+<div class="img-placeholder" hidden="">assets/img/macro-r75-stock.webp</div>
+<figcaption>
+<span class="lang-ru">Мод 5 на R75 (33 кОм): крупный план правого нижнего угла платы. Ищите правый резистор из трёх, слева от оранжевого диска 005.</span>
+<span class="lang-en">Installed Mod5 over R75 (33 kΩ) node: zoomed overview of the lower-right board corner. Locate the rightmost resistor in the group of three, immediately left of the orange 005 disc.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Stock macro view of resistor R75 (33 kΩ)" class="lightbox" id="zoom-macro-r75-stock">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Stock R75 (33 kΩ) NFB resistor — enlarged" src="assets/img/macro-r75-stock.webp"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<figure>
+<img alt="Annotated R75 (33 kΩ) NFB resistor location, marked with an outline and arrow" data-fallback="" data-zoom="zoom-macro-r75-annotated" decoding="async" loading="lazy" src="assets/img/macro-r75-annotated.webp"/>
+<div class="img-placeholder" hidden="">assets/img/macro-r75-annotated.webp</div>
+<figcaption>
+<span class="lang-ru">Все 5 модификаций: R75 - нижний правый элемент ряда, вплотную слева от оранжевого диска 005. Расположен рядом с конденсаторами Контура. На фото показаны ориентиры точек модификаций; R31 отмечен отдельной красной стрелкой в разделе Мода 4. Перед монтажом ещё раз сверьте номинал и прозвонку по схеме.</span>
+<span class="lang-en">All 5 Mods: R75 - the lower-right resistor in the row, immediately left of the orange 005 disc. Placed close to Contour caps. The board overview shows the modification locations; R31 is marked by a separate red arrow in the Mod 4 section. Recheck its value and circuit continuity against the schematic before installation.</span>
+</figcaption>
+</figure>
+<dialog aria-label="Annotated R75 (33 kΩ) NFB resistor location" class="lightbox" id="zoom-macro-r75-annotated">
+<button aria-label="Close" class="lightbox-close" data-close="" type="button">✕</button>
+<figure>
+<img alt="Annotated R75 (33 kΩ) NFB resistor location — enlarged" src="assets/img/macro-r75-annotated.webp"/>
+</figure>
+<p class="lightbox-hint"><span class="lang-ru">Клик по фону или Esc — закрыть</span><span class="lang-en">Click the backdrop or press Esc to close</span></p>
+</dialog>
+<div class="callout callout-warning">
+<span class="callout-label"><span class="lang-ru">Важно</span><span class="lang-en">Important</span></span>
+<p>
+<span class="lang-ru">Не выполняйте пайку по одному только визуальному ориентиру. Сначала подтвердите резистор R75 (33 кОм), его соединения и фактические напряжения мультиметром. Не касайтесь платы до проверки разряда высоковольтных конденсаторов.</span>
+<span class="lang-en">Do not solder based on visual location alone. First verify resistor R75 (33 kΩ), its connections and actual voltages with a meter. Do not touch the board until the high-voltage capacitors have been verified discharged.</span>
+</p>
+</div>
+</section>
+<!-- ===================== ДЕМО ===================== -->
+<section class="section" id="demo">
+<div class="section-head">
+<p class="eyebrow"><span class="num">11</span><span class="lang-ru">Демо</span><span class="lang-en">Demo</span></p>
+<h2>
+<span class="lang-ru">Звук и видео</span>
+<span class="lang-en">Sound and video</span>
+</h2>
+</div>
+<h3><span class="lang-ru">Эталонные видео — другие музыканты</span><span class="lang-en">Reference videos — other players</span></h3>
+<div class="callout callout-note">
+<span class="callout-label"><span class="lang-ru">Важно</span><span class="lang-en">Note</span></span>
+<p>
+<span class="lang-ru">Это <strong>эталонные демонстрации</strong> от других музыкантов: звук стокового Express 5:25 и целевые тона (Mark IV, Mark iic+). Это <strong>не записи модифицированного усилителя</strong>, а тот звук, к которому удалось приблизиться.</span>
+<span class="lang-en">These are <strong>reference demonstrations</strong> from other players — stock Express 5:25 sound and target tones (Mark IV, Mark iic+). They are <strong>not recordings of this modded amp</strong>, but the sound that was successfully approached.</span>
+</p>
+</div>
+<div class="grid-2">
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Стоковый Express 5:25</span><span class="lang-en">Stock Express 5:25</span></strong>
+<span class="tag tag-amber tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
+</div>
+<div class="video-embed">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" src="https://www.youtube.com/embed/b9VQOfe3t-o?start=6" title="Stock Mesa Express 5:25 — reference"></iframe>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Стоковый Express 5:25</span><span class="lang-en">Stock Express 5:25</span></strong>
+<span class="tag tag-amber tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
+</div>
+<div class="video-embed">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" src="https://www.youtube.com/embed/-2P-KmC0LDg" title="Stock Mesa Express 5:25 — reference"></iframe>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Целевой Mark IIc+</span><span class="lang-en">Mark IIс+ — target</span></strong>
+<span class="tag tag-3 tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
+</div>
+<div class="video-embed">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" src="https://youtube.com/embed/l7IB39wehzE?si=yUOpny47BEPfm_BD" title="Mesa Mark IIc+ — reference target tone"></iframe>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Целевой Mark IV</span><span class="lang-en">Mark IV — target</span></strong>
+<span class="tag tag-3 tag-inline"><span class="lang-ru">Эталон</span><span class="lang-en">Reference</span></span>
+</div>
+<div class="video-embed">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" src="https://www.youtube.com/embed/0vrzt45mVYo?si=BvTySMhqHIKCyk0A" title="Mesa Mark IV — reference target tone"></iframe>
+</div>
+</div>
+</div>
+<h3><span class="lang-ru">Собственные аудиозаписи</span><span class="lang-en">Own audio recordings</span></h3>
+<div class="prose">
+<p>
+<span class="lang-ru">Записи сделаны до добавления Мода 4: стоковый усилитель, затем только моды 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ, — и финальная на тот момент запись после трёх модов с апдейтом R29 и конденсатором 180 пФ на R28. Во всех записях положение регуляторов на обоих каналах одинаковое и соответствует проверенным настройкам, описанным в разделе «Мод 3», а положение микрофона тоже не менялось. Отличается только набор установленных модов.</span>
+<span class="lang-en">These recordings predate Mod 4: the stock amp, then mods 1 and 2 only — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF — and the final recording at that stage after three mods, with the R29 update and 180 pF on R28. In every recording the knob positions on both channels are the same and match the verified settings described in the "Mod 3" section, and the microphone placement did not change either. Only the set of installed mods differs.</span>
+</p>
+</div>
+<div class="audio-stages">
+<section class="audio-stage">
+<h4><span class="stage-num">01</span><span class="lang-ru">До модификаций — стоковый усилитель</span><span class="lang-en">Before modifications — stock amp</span></h4>
+<div class="grid-2">
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+<span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
+</div>
+<div class="audio-slot" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|clean,чистый,чистая" data-audio-src="assets/audio/01-before-clean.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/01-before-clean.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded </span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+<span class="tag tag-quiet tag-inline"><span class="lang-ru">Сток</span><span class="lang-en">Stock</span></span>
+</div>
+<div class="audio-slot" data-audio-match="before,stock,сток,01,stage1,исходный,до мод,до модификаций,без мод|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай" data-audio-src="assets/audio/01-before-highgain.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/01-before-highgain.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+</div>
+</section>
+<section class="audio-stage">
+<h4><span class="stage-num">02</span><span class="lang-ru">После модов 1 и 2 — R29 + 510 кОм (ещё без 1 МОм) и C44 + 0,01 мкФ (Contour)</span><span class="lang-en">After mods 1 and 2 — R29 + 510 kΩ (no 1 MΩ yet) and C44 + 0.01 µF (Contour)</span></h4>
+<div class="grid-2">
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+<span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
+</div>
+<div class="audio-slot" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|clean,чистый,чистая" data-audio-src="assets/audio/02-mods12-clean.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/02-mods12-clean.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+<span class="tag tag-2 tag-inline"><span class="lang-ru">Моды 1–2</span><span class="lang-en">Mods 1–2</span></span>
+</div>
+<div class="audio-slot" data-audio-match="mods12,mods 1 2,mod 1 2,моды 1 2,мод 1 2,02,stage2|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай" data-audio-src="assets/audio/02-mods12-highgain.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/02-mods12-highgain.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+</div>
+</section>
+<section class="audio-stage">
+<h4><span class="stage-num">03</span><span class="lang-ru">Историческая запись после трёх модов, до добавления Presence; R29 обновлён, на R28 установлен 180 пФ</span><span class="lang-en">Historical three-mod recording, before the Presence addition; R29 update and 180 pF cap on R28</span></h4>
+<div class="grid-2">
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Чистый канал</span><span class="lang-en">Clean channel</span></strong>
+<span class="tag tag-amber tag-inline"><span class="lang-ru">Три мода · до Presence</span><span class="lang-en">Three mods · pre-Presence</span></span>
+</div>
+<div class="audio-slot" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,три мода,03,stage3,all|clean,чистый,чистая" data-audio-src="assets/audio/03-mods123-clean.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/03-mods123-clean.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+<div class="demo-slot">
+<div class="demo-header">
+<strong><span class="lang-ru">Хай-гейн</span><span class="lang-en">Hi-Gain</span></strong>
+<span class="tag tag-amber tag-inline"><span class="lang-ru">Три мода · до Presence</span><span class="lang-en">Three mods · pre-Presence</span></span>
+</div>
+<div class="audio-slot" data-audio-match="mods123,mods 1 2 3,mod 1 2 3,моды 1 2 3,три мода,03,stage3,all|highgain,high gain,hi gain,hg,high,хай гейн,хайгейн,хай" data-audio-src="assets/audio/03-mods123-highgain.mp3">
+<div class="audio-placeholder">
+<strong><span class="lang-ru">Аудио</span><span class="lang-en">Audio</span></strong>
+<span class="audio-file">assets/audio/03-mods123-highgain.mp3</span>
+<span class="audio-state"><span class="lang-ru">файл загружен</span><span class="lang-en">file uploaded</span></span>
+</div>
+<audio class="audio-player" controls="" hidden="" preload="metadata"></audio>
+</div>
+</div>
+</div>
+</section>
+</div>
+<h3><span class="lang-ru">Условия записи</span><span class="lang-en">Recording setup</span></h3>
+<div class="card prose">
+<p>
+<span class="lang-ru">Все шесть записей сделаны в одном сетапе, поэтому разница между ними — только в установленных модах.</span>
+<span class="lang-en">All six recordings were made with the same setup, so the only difference between them is the set of installed mods.</span>
+</p>
+<div class="spec-list">
+<div>
+<dt><span class="lang-ru">Микрофон</span><span class="lang-en">Microphone</span></dt>
+<dd>RØDE NT1</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Звуковая карта</span><span class="lang-en">Audio interface</span></dt>
+<dd>Audient iD4 MKII</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Микрофонный кабель</span><span class="lang-en">Microphone cable</span></dt>
+<dd>Klotz MC2000</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Гитарный кабель</span><span class="lang-en">Guitar cable</span></dt>
+<dd>D'Addario American Stage</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Расположение микрофона</span><span class="lang-en">Microphone placement</span></dt>
+<dd>
+<span class="lang-ru">Очень близко к решётке динамика, примерно на границе между диффузором и его внешним краем — зона перехода «пылезаглушка → конус».</span>
+<span class="lang-en">Very close to the speaker grille, approximately at the boundary between the speaker cone and its outer edge — the dust cap-to-cone transition area.</span>
+</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Усилитель</span><span class="lang-en">Amplifier</span></dt>
+<dd><span class="lang-ru">Mesa/Boogie Express 5:25 (первое поколение)</span><span class="lang-en">Mesa/Boogie Express 5:25 (First Generation)</span></dd>
+</div>
+<div>
+<dt><span class="lang-ru">Режим работы</span><span class="lang-en">Operating mode</span></dt>
+<dd><span class="lang-ru">5 Вт, класс A</span><span class="lang-en">5 watts, Class A</span></dd>
+</div>
+<div>
+<dt><span class="lang-ru">Гитара</span><span class="lang-en">Guitar</span></dt>
+<dd>Fender Custom Shop '62 Heavy Relic Stratocaster</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Звукосниматель</span><span class="lang-en">Pickup</span></dt>
+<dd>Neck - Cleans (Stock - 60 STRAT REL PL 10) / Bridge - High-Gains (DiMarzio Chopper rail)</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Струны</span><span class="lang-en">Strings</span></dt>
+<dd>D'Addario XSE, .009–.042 Mint</dd>
+</div>
+<div>
+<dt><span class="lang-ru">Медиатор</span><span class="lang-en">Guitar pick</span></dt>
+<dd><span class="lang-ru">Gravity Picks, 1,5 мм</span><span class="lang-en">Gravity Picks, 1.5 mm</span></dd>
+</div>
+</div>
+</div>
+<h3><span class="lang-ru">Положение ручек при записи</span><span class="lang-en">Knobs settings while recordings</span></h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th><span class="lang-ru">Канал</span><span class="lang-en">Channel</span></th>
+<th><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CH1 (Clean)</strong></td>
+<td>
+<span class="cell-label"><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></span>
                 Gain 12:00 · Treble 12:00 · Mid 12:00 · Bass 10:00 · Contour 12:00 <em>(Fender Deluxe Reverb sparkle)</em>
-              </td>
-            </tr>
-            <tr>
-              <td><strong>CH2 (Burn)</strong></td>
-              <td>
-                <span class="cell-label"><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></span>
+</td>
+</tr>
+<tr>
+<td><strong>CH2 (Burn)</strong></td>
+<td>
+<span class="cell-label"><span class="lang-ru">Положение ручек</span><span class="lang-en">Control positions</span></span>
                 Gain MAX · Treble 12:00–13:30 · Mid 12:00 · Bass 10:00 · Contour 12:00 <em>(Mark IIC+/IV voicing)</em>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- ===================== NAM A2 ===================== -->
-    <section id="tone3000" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">11</span><span class="lang-en">NAM A2</span><span class="lang-ru">NAM A2</span></p>
-        <h2>
-          <span class="lang-ru">Чистый канал — захват NAM A2 до модификаций</span>
-          <span class="lang-en">Clean channel — NAM A2 capture, before mods</span>
-        </h2>
-      </div>
-
-      <div class="card prose">
-        <p>
-          <span class="lang-ru">Импульс чистого канала <strong>ещё до модификаций</strong> — может, кому-то не хватает его любимого комбо в виде NAM A2 для плагинов, процессоров или записи.</span>
-          <span class="lang-en">A capture of the clean channel <strong>before any modifications</strong> — in case someone misses their beloved combo as a NAM A2 profile for plugins, processors, or recording.</span>
-        </p>
-        <iframe src="https://www.tone3000.com/embed/player?tones=119909"
-                data-t3k-player
-                title="TONE3000 player: Mesa Express 5:25 Clean Tone"
-                width="100%" height="380"
-                style="border:0; display:block"
-                allow="autoplay; microphone; speaker-selection"
-                loading="lazy"></iframe>
-      </div>
-    </section>
-
-    <!-- ===================== ПОСЛЕСЛОВИЕ ===================== -->
-    <section id="epilogue" class="section">
-      <div class="section-head">
-        <p class="eyebrow"><span class="num">12</span><span class="lang-ru">Послесловие</span><span class="lang-en">Epilogue</span></p>
-        <h2>
-          <span class="lang-ru">Компромисс — это всегда уступки</span>
-          <span class="lang-en">A compromise is always concessions</span>
-        </h2>
-      </div>
-
-      <div class="epilogue prose">
-        <p>
-          <span class="lang-ru">Это не попытка превратить Express в другой усилитель, а последовательная настройка его собственного характера. В финальной связке все четыре мода работают как единая сбалансированная система: подтянутый низ, более глубокий Contour, сглаженный верх преампа и дозированный Presence оконечника. В сочетании 180 пФ на R28 и Мода 4 ушла прежняя «пластмассовость», вернулась лёгкая, отзывчивая динамика — с гитарой больше не приходится бороться, а чистый и перегруженный каналы воспринимаются целостно. Если вы не уверены в навыках пайки, обратитесь к специалисту. Всегда проверяйте номиналы и напряжения до монтажа. Приятного звука и мощных рифов!</span>
-          <span class="lang-en">This is not an attempt to turn the Express into a different amp, but a careful refinement of its own character. In the final setup, all four mods work as one balanced system: tighter lows, a deeper Contour scoop, smoother preamp highs and controlled Presence in the power amp. With 180 pF on R28 and Mod 4 working together, the former “plastic” quality is gone and light, responsive dynamics return — the guitar feels easier to play, while the clean and overdrive channels sound coherent. If you are not confident in your soldering skills, consult a qualified technician. Always verify component values and voltages before installation. Enjoy the tone and play powerful riffs!</span>
-        </p>
-        <p class="sign">— latters8</p>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>
-      <span class="lang-ru">Гайд по модификации Mesa/Boogie Express 5:25 Rev 1 · открытый HTML для GitHub Pages · 100% обратимые моды</span>
-      <span class="lang-en">Mesa/Boogie Express 5:25 Rev 1 mod guide · open-source HTML for GitHub Pages · 100% reversible mods</span>
-    </p>
-    <p class="doc-links" id="docs">
-      <a href="assets/express-525-550-manual-en.pdf" target="_blank" rel="noopener noreferrer"><span class="lang-ru">Заводское руководство (PDF)</span><span class="lang-en">Factory manual (PDF)</span></a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ===================== NAM A2 ===================== -->
+<section class="section" id="tone3000">
+<div class="section-head">
+<p class="eyebrow"><span class="num">12</span><span class="lang-en">NAM A2</span><span class="lang-ru">NAM A2</span></p>
+<h2>
+<span class="lang-ru">Чистый канал — захват NAM A2 до модификаций</span>
+<span class="lang-en">Clean channel — NAM A2 capture, before mods</span>
+</h2>
+</div>
+<div class="card prose">
+<p>
+<span class="lang-ru">Импульс чистого канала <strong>ещё до модификаций</strong> — может, кому-то не хватает его любимого комбо в виде NAM A2 для плагинов, процессоров или записи.</span>
+<span class="lang-en">A capture of the clean channel <strong>before any modifications</strong> — in case someone misses their beloved combo as a NAM A2 profile for plugins, processors, or recording.</span>
+</p>
+<iframe allow="autoplay; microphone; speaker-selection" data-t3k-player="" height="380" loading="lazy" src="https://www.tone3000.com/embed/player?tones=119909" style="border:0; display:block" title="TONE3000 player: Mesa Express 5:25 Clean Tone" width="100%"></iframe>
+</div>
+</section>
+<!-- ===================== ПОСЛЕСЛОВИЕ ===================== -->
+<section class="section" id="epilogue">
+<div class="section-head">
+<p class="eyebrow"><span class="num">13</span><span class="lang-ru">Послесловие</span><span class="lang-en">Epilogue</span></p>
+<h2>
+<span class="lang-ru">Компромисс — это всегда уступки</span>
+<span class="lang-en">A compromise is always concessions</span>
+</h2>
+</div>
+<div class="epilogue prose">
+<p>
+<span class="lang-ru">Это не попытка превратить Express в другой усилитель, а последовательная настройка его собственного характера. Пять обратимых модов дают набор независимых вариантов, а не обязательную комбинацию, которую нужно включать целиком. 1 МОм параллельно R29 мягко фильтрует инфраниз и сохраняет плотный басовый фундамент. Дополнительные 0,01 мкФ на C44 углубляют Contour V-вырез с резонансом около 768 Гц, но этот мод можно отключить, если хочется сохранить больше певучей середины. 240 пФ на R28 сглаживает транзисторный шип и песок на тянущихся нотах. Mod 4 позволяет дозировать носовую верхнюю середину в перегруженном тракте: 180 пФ — мягче и сохраняет больше певучести, 240 пФ — заметнее убирает середину и подходит для более острого ритм-звука; в текущем тесте конденсатор пока отключён. Mod 5 на R75 — последовательная цепочка 0,01 мкФ + 470 Ом — возвращает дозированную открытость и динамику оконечника. Подбирая включённые моды по вкусу, можно сохранить больше певучей середины или сместить звук в сторону более глубокого Contour и более агрессивного ритм-тонального баланса в связке 5 Вт Class A и штатного 12-дюймового Celestion Vintage 30. Важно: Contour и общая цепь NFB могут влиять на звучание чистого режима; полностью обходятся именно узлы R29/R28/R31. Если вы не уверены в навыках пайки, обратитесь к специалисту. Всегда проверяйте номиналы, соединения и напряжения до монтажа. Приятного звука и мощных рифов!</span>
+<span class="lang-en">This is not an attempt to turn the Express into a different amp, but a careful refinement of its own character. The five reversible mods provide independent voicing options rather than one mandatory all-on combination. A 1 MΩ resistor across R29 gently filters infrasonic energy while preserving the solid bass foundation. The optional 0.01 µF capacitor at C44 creates a deeper, classic Contour V-scoop with resonance around 768 Hz, but can be left out when more vocal mids are preferred. A 240 pF capacitor across R28 smooths transistor-like hiss and fizz on sustained notes. Mod 4 lets the player adjust nasal upper mids in the overdrive path: 180 pF is gentler and retains more vocal character, while 240 pF reduces the mids more decisively for a sharper rhythm voicing; the capacitor is currently disconnected in this test. Mod 5 at R75 — a 0.01 µF + 470 Ω series network — restores controlled openness and power-amp dynamics. By selecting the mods to taste, the player can retain more vocal mids or move toward a deeper Contour and a more aggressive rhythm voicing with the amp in 5 W Class A mode and its stock 12-inch Celestion Vintage 30. Note: Contour and the global NFB loop can still affect the clean sound; it is specifically the R29/R28/R31 nodes that the main CH1 Clean preamp path bypasses. If you are not confident in your soldering skills, consult a qualified technician. Always verify component values, connections and voltages before installation. Enjoy the tone and play powerful riffs!</span>
+</p>
+<p class="sign">— latters8</p>
+</div>
+</section>
+</main>
+<footer>
+<p>
+<span class="lang-ru">Гайд по модификации Mesa/Boogie Express 5:25 Rev 1 · открытый HTML для GitHub Pages · 100% обратимые моды</span>
+<span class="lang-en">Mesa/Boogie Express 5:25 Rev 1 mod guide · open-source HTML for GitHub Pages · 100% reversible mods</span>
+</p>
+<p class="doc-links" id="docs">
+<a href="assets/express-525-550-manual-en.pdf" rel="noopener noreferrer" target="_blank"><span class="lang-ru">Заводское руководство (PDF)</span><span class="lang-en">Factory manual (PDF)</span></a>
       ·
-      <a href="assets/express-525-550-schematic-en.pdf" target="_blank" rel="noopener noreferrer"><span class="lang-ru">Схема (PDF)</span><span class="lang-en">Schematic (PDF)</span></a>
-    </p>
-    <p class="footnote">
-      <span class="lang-ru">* — В более поздних ревизиях нумерация элементов или их номиналы могли измениться. Перед пайкой убедитесь, что на вашей плате: R29 = 220 кОм, C44 = 0,033 мкФ (проверьте маркировку на детали — по схеме 0,033), R28 = 100 кОм, резистор NFB Mod 4 — R75 = 33 кОм (подтвердите мультиметром).</span>
-      <span class="lang-en">* — Later revisions (Rev 2, etc.) may have different element numbering or values. Before soldering, verify your board: R29 = 220 kΩ, C44 = 0.033 µF (check the actual marking on the cap — schematic shows 0.033), R28 = 100 kΩ, and the Mod 4 NFB resistor R75 = 33 kΩ (confirm with a meter).</span>
-    </p>
-  </footer>
-
-  <script src="https://www.tone3000.com/embed.js" async></script>
-  <script src="script.js" defer></script>
+      <a href="assets/express-525-550-schematic-en.pdf" rel="noopener noreferrer" target="_blank"><span class="lang-ru">Схема (PDF)</span><span class="lang-en">Schematic (PDF)</span></a>
+</p>
+<p class="footnote">
+<span class="lang-ru">* — В более поздних ревизиях нумерация элементов или их номиналы могли измениться. Перед пайкой убедитесь, что на вашей плате: R29 = 220 кОм, C44 = 0,033 мкФ (проверьте маркировку), R28 = 100 кОм, R31 = 475 кОм, R75 = 33 кОм. Номиналы и электрические соединения подтвердите по схеме и мультиметром.</span>
+<span class="lang-en">* — Later revisions may use different component numbers or values. Before soldering, verify your board: R29 = 220 kΩ, C44 = 0.033 µF (check the marking), R28 = 100 kΩ, R31 = 475 kΩ, and R75 = 33 kΩ. Confirm values and electrical connections against the schematic and with a meter.</span>
+</p>
+</footer>
+<script async="" src="https://www.tone3000.com/embed.js"></script>
+<script defer="" src="script.js"></script>
 </body>
 </html>
