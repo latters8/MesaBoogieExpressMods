@@ -5,13 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Mesa/Boogie Express 5:25 Rev 1 — five reversible tone mods</title>
-<meta content="Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: пять обратимых модов (R29, C44, R28, R31 и R75 / Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты и настройки." name="description"/>
+<meta content="Инженерный гайд по пяти обратимым вариантам настройки Mesa/Boogie Express 5:25 Rev 1 (R29, C44, R28, R31 и R75 / Presence): схемы, точки пайки, расчёты, компромиссы и прослушивание." name="description"/>
 <meta content="latters8" name="author"/>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#14110f" name="theme-color"/>
 <meta content="dark" name="color-scheme"/>
 <meta content="website" property="og:type"/>
-<meta content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV" property="og:title"/>
+<meta content="Mesa/Boogie Express 5:25 Rev 1 — варианты настройки в духе Mark IIC+ / IV" property="og:title"/>
 <meta content="Пять обратимых модов (R29, C44, R28, R31 и R75 / Presence): схемы, точки пайки, расчёты и настройки." property="og:description"/>
 <meta content="https://latters8.github.io/MesaBoogieExpressMods/" property="og:url"/>
 <meta content="Express 5:25 Mod Guide" property="og:site_name"/>
@@ -23,7 +23,7 @@
 <meta content="ru_RU" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV" name="twitter:title"/>
+<meta content="Mesa/Boogie Express 5:25 Rev 1 — варианты настройки в духе Mark IIC+ / IV" name="twitter:title"/>
 <meta content="Пять обратимых модов (R29, C44, R28, R31 и Presence): схемы, точки пайки, расчёты и настройки." name="twitter:description"/>
 <meta content="https://latters8.github.io/MesaBoogieExpressMods/assets/img/og-image.png" name="twitter:image"/>
 <link href="https://latters8.github.io/MesaBoogieExpressMods/" rel="canonical"/>
@@ -44,8 +44,8 @@
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    "name": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
-    "headline": "Mesa/Boogie Express 5:25 Rev 1 — мод до характера Mark IIC+ / IV",
+    "name": "Mesa/Boogie Express 5:25 Rev 1 — варианты настройки в духе Mark IIC+ / IV",
+    "headline": "Mesa/Boogie Express 5:25 Rev 1 — варианты настройки в духе Mark IIC+ / IV",
     "description": "Инженерный гайд по модификации Mesa/Boogie Express 5:25 Rev 1: пять обратимых модов (R29, C44, R28 и цепь Presence) в сторону характера Mark IIC+ / Mark IV — схемы, точки пайки, расчёты, настройки и записи усилителя.",
     "inLanguage": ["ru", "en"],
     "url": "https://latters8.github.io/MesaBoogieExpressMods/",
@@ -118,8 +118,8 @@
 <span class="lang-en">Engineering notes · amp modification</span>
 </p>
 <h1>
-<span class="lang-ru">Express 5:25 Rev 1 — путь к характеру Mark IIC+ / IV</span>
-<span class="lang-en">Express 5:25 Rev 1 — the road to Mark IIC+ / IV voicing</span>
+<span class="lang-ru">Express 5:25 Rev 1 — варианты настройки в духе Mark IIC+ / IV</span>
+<span class="lang-en">Express 5:25 Rev 1 — voicing options inspired by Mark IIC+ / IV</span>
 </h1>
 <div class="lead">
 <p>
@@ -154,7 +154,7 @@
 </div>
 <div>
 <dt><span class="lang-ru">Цель</span><span class="lang-en">Target</span></dt>
-<dd>Mark IIC+ / Mark IV</dd>
+<dd>Mark-inspired voicing</dd>
 </div>
 </dl>
 <div class="grid-2" style="margin-top:2.5rem">
@@ -225,14 +225,18 @@
 </div>
 <div class="card prose">
 <p>
-<span class="lang-ru">Первая ревизия Express 5:25 обладает коротким, прямым ламповым трактом: в ней нет множества реле, оптронов и буферов 5-полосного эквалайзера более поздней версии Plus, благодаря чему усилитель звучит живее и органичнее. Точный расчёт RC-цепей позволил всего пятью модификациями (и это всё стоит порядка $5) устранить заводские компромиссы и поднять звучание до уровня легендарных Mesa/Boogie Mark IIC+ / Mark IV. По опыту — ближе к характеру серии IV (ну или Mark 5:25, если учитывать выходные лампы). Мод 5 добавляет дозированный Presence в петлю отрицательной обратной связи оконечника: после сглаживания верхней середины в преампе (Мод 3) он возвращает ощущение воздуха, открытости и живой динамики.</span>
-<span class="lang-en">The first revision of the Express 5:25 has a short, direct all-tube signal path — no multiple relays, optocouplers and 5-band EQ buffers of the later Plus version, which makes the amp sound livelier and more organic. Precise calculation of the RC networks allowed five targeted component changes (and it turned out this all costs around $5) to eliminate the factory compromises and raise the sound to the level of the legendary Mesa/Boogie Mark IIC+ / Mark IV — in my experience, closer to the character of the IV series (or, well, Mark 5:25, given the output tubes). Mod 5 adds a controlled Presence response in the power amp negative-feedback loop: after Mod 3 smooths the preamp top end, it restores a sense of air, openness and responsive dynamics.</span>
+<span class="lang-ru">Первая ревизия Express 5:25 обладает сравнительно коротким и прямым ламповым трактом. Это хорошая основа для точечной настройки, но не означает, что заводской звук ошибочен или обязательно нуждается в исправлении. Пять описанных здесь изменений — не универсальный апгрейд и не способ превратить Express в Mark IIC+ или Mark IV. Это набор вкусовых вариантов, которые могут приблизить отдельные черты звучания к желаемому ориентиру; результат зависит от гитары, звукоснимателей, кабинета, громкости, настроек усилителя и музыкального контекста. По моему опыту, некоторые сочетания дают характер, который мне напоминает Mark IV, но это субъективное впечатление, а не эквивалентность усилителей. Mod 5 отличается от остальных: он меняет частотную характеристику глобальной петли отрицательной обратной связи (NFB) оконечного каскада, а не только тембр отдельного участка преампа. Поэтому его влияние может ощущаться и на чистом канале. Все изменения стоит оценивать по отдельности и оставлять только те, которые действительно решают вашу задачу.</span>
+<span class="lang-en">The first revision of the Express 5:25 has a comparatively short, direct all-tube signal path. That makes it a useful platform for targeted voicing, but it does not mean the factory sound is wrong or needs to be fixed. The five changes described here are not universal upgrades and do not turn the Express into a Mark IIC+ or Mark IV. They are optional tonal choices that may move selected aspects of the sound toward a chosen reference; the result depends on the guitar, pickups, cabinet, volume, amp settings and musical context. In my experience, some combinations suggest aspects of the Mark IV character, but that is a subjective impression, not equivalence between amplifiers. Mod 5 is different from the others: it changes the frequency response of the power amp’s global negative-feedback loop (NFB), rather than only voicing one preamp stage. Its effect may therefore also be heard on the clean channel. Evaluate each change separately and keep only those that solve a real tonal problem for you.</span>
 </p>
 <div class="callout callout-warning">
 <span class="callout-label"><span class="lang-ru">Рекомендация</span><span class="lang-en">Recommendation</span></span>
 <p>
-<span class="lang-ru">Найдите время протестировать эти моды как <strong>все вместе</strong>, так и <strong>по отдельности</strong> — так вы услышите, что именно делает каждый из них со звуком. Каждый мод независим и на 100% обратим, но только сравнив сток с каждым шагом, вы поймёте, какое изменение вам действительно нравится. Это самый быстрый способ подобрать <em>свой</em> звук. Заметки «мой выбор» описывают проверенные предпочтения и варианты настройки; не все пять модов обязательно должны оставаться включёнными одновременно. Мод 1 будет отличной отправной точкой, и, скорее всего, достаточен самостоятельно.</span>
-<span class="lang-en">Find time to test these mods both all together and individually (one at a time), so you can hear exactly what each one does to the tone. Each mod is independent and 100% reversible — but only by comparing the stock amp against each step will you understand which change you actually like. This is the fastest way to dial in your sound. The "my choice" notes describe tested preferences and voicing options; all five mods do not have to remain engaged at the same time. Mod 1 is an excellent starting point and is likely sufficient on its own.</span>
+<span class="lang-ru">Сначала запишите или внимательно запомните звучание усилителя в стоковой конфигурации. Затем проверяйте <strong>по одному изменению за раз</strong>, возвращаясь к стоку перед следующим сравнением; только после этого пробуйте сочетания. Слушайте на нескольких уровнях громкости, с разными гитарами и минусовками, отдельно и в миксе. На малой громкости и в плотной аранжировке баланс может восприниматься иначе, чем при игре в одиночку на репетиционной громкости. Не обязательно устанавливать все пять модов: иногда достаточно одного, двух или трёх, а иногда лучший результат — оставить усилитель штатным. Начните с конкретной задачи — например, избыточный субниз, слишком глубокая/недостаточная середина или ВЧ-песок — и не добавляйте коррекцию, если проблема уже решена. Заметки «мой выбор» описывают личный опыт, а не обязательную комбинацию. Каждый мод задуман как обратимый при аккуратном монтаже и сохранении штатных деталей.</span>
+<span class="lang-en">First, record or carefully note the amp’s stock sound. Then test <strong>one change at a time</strong>, returning to stock before the next comparison; only after that should you try combinations. Listen at several volume levels, with different guitars and backing tracks, both on its own and in a mix. The balance can feel different at low volume or in a dense arrangement than it does when playing alone at rehearsal volume. You do not need all five mods: one, two or three may be enough, and sometimes the stock amp is the best result. Start with a specific problem — for example, excessive sub-bass, too much or too little midrange, or high-frequency fizz — and stop adding correction once that problem is solved. The “my choice” notes describe personal experience, not a mandatory combination. Each mod is intended to be reversible if installed carefully and the original parts are retained.</span>
+</p>
+<p>
+<span class="lang-ru">Ориентируйтесь не на название жанра, а на нужную роль звука. Например, для Fusion может оказаться предпочтительнее стоковая середина Express, тогда как для плотного металлического ритма кому-то понравится более глубокий Contour и собранный низ. Это лишь возможный сценарий, а не правило: решает конкретная гитара, партия и микс.</span>
+<span class="lang-en">Choose by the role the tone needs to play, not by genre labels. For example, the stock Express midrange may suit a Fusion part better, while some players may prefer a deeper Contour and tighter lows for dense metal rhythm work. This is only one possible scenario, not a rule: the guitar, part and mix decide.</span>
 </p>
 </div>
 <ul>
@@ -319,12 +323,20 @@
 <span class="lang-ru"><strong>Добавляем один металлоплёночный резистор 1 МОм / 0,25 Вт параллельно штатному R29 (220 кОм).</strong> Итоговое сопротивление — около 180,3 кОм; частота среза ФВЧ сдвигается примерно с 36 до 44 Гц, а с учётом делителя R31 — с ~53 до ~61 Гц. Это мягкая фильтрация инфраниза: убирает гул и избыточную нагрузку на пружинный ревербератор, сохраняя плотный бас и фундамент риффов.</span>
 <span class="lang-en"><strong>Add one 1 MΩ / 0.25 W metal-film resistor in parallel with the stock 220 kΩ R29.</strong> The resulting resistance is about 180.3 kΩ; the HPF cutoff shifts from approximately 36 to 44 Hz, or from ~53 to ~61 Hz when the R31 divider is included. This gently removes infrasonic rumble while preserving a full bass foundation.</span>
 </p>
+<p class="mod-summary">
+<span class="lang-ru"><strong>На что обратить внимание:</strong> более собранный низ может восприниматься и как более сухой: в зависимости от строя, кабинета и настроек может стать меньше ощущения самого нижнего басового фундамента. В выбранном варианте 1 МОм коррекция сравнительно мягкая; не переносите на него автоматически эффект более сильной фильтрации, например варианта 360 кОм.</span>
+<span class="lang-en"><strong>What to listen for:</strong> a tighter low end can also feel drier, with less perceived deep-bass foundation depending on tuning, cabinet and settings. The selected 1 MΩ version is relatively gentle; do not assume it will have the stronger filtering effect of, for example, the 360 kΩ option.</span>
+</p>
 </div>
 <div class="mod-card mod-2">
 <h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
 <p class="mod-summary">
 <span class="lang-ru"><strong>Опционально добавляем плёночный конденсатор 0,01 мкФ / 100 В параллельно штатному C44 (0,033 мкФ).</strong> Итоговая ёмкость — 0,043 мкФ; при L1 = 1 Гн резонанс LC-контура Contour смещается примерно с 876 до 768 Гц. Вырез становится глубже и агрессивнее, середина отступает. Это полезно для более плотного ритм-звука, но не обязательно для универсальной настройки: если важны певучесть и выраженная середина, штатный C44 можно оставить без добавочного конденсатора. При включённом Contour изменение влияет и на окраску чистого CH1.</span>
 <span class="lang-en"><strong>Optionally add a 0.01 µF / 100 V film capacitor in parallel with the stock 0.033 µF C44.</strong> Total capacitance becomes 0.043 µF; with L1 = 1 H, the Contour LC resonance shifts from approximately 876 to 768 Hz. The scoop becomes deeper and more aggressive, pushing the mids back. This can suit a tighter rhythm voicing, but it is not mandatory for an all-round setup: if vocal mids and note character matter, leave the stock C44 without the extra capacitor. When Contour is engaged, the change also affects the clean CH1 voicing.</span>
+</p>
+<p class="mod-summary">
+<span class="lang-ru"><strong>На что обратить внимание:</strong> вместе с «коробочной» серединой можно убрать и полезную певучесть, плотность нот и читаемость в миксе. При глубоком V-вырезе бас и верх субъективно выступают сильнее; звук может стать эффектнее в одиночку, но потерять часть середины, которая помогает гитаре держаться в группе. Если важны вокальная середина и универсальность, оставьте штатный C44 или выберите более мягкое изменение.</span>
+<span class="lang-en"><strong>What to listen for:</strong> along with boxy mids, you may also lose useful vocal character, note density and mix presence. With a deeper V-scoop, bass and treble can seem more prominent; the sound may feel impressive on its own but lose some of the midrange that helps a guitar sit in a band mix. If vocal mids and versatility matter, keep the stock C44 or choose a gentler change.</span>
 </p>
 </div>
 <div class="mod-card mod-3">
@@ -333,6 +345,10 @@
 <span class="lang-ru"><strong>Добавляем высоковольтный конденсатор к R28</strong> (анодный резистор 100 кОм лампы V3A). Он сглаживает «песок» в верхней части спектра. Для 240 пФ номинальная fc — около 6,6 кГц; расчётная частота в схеме с учётом r_a ≈ 62 кОм лампы 12AX7 — около 17,3 кГц.</span>
 <span class="lang-en"><strong>Add a high-voltage capacitor to R28</strong> (100 kΩ anode resistor of V3A). It smooths out the high-frequency fizz. For 240 pF, nominal fc is ~6.6 kHz; the estimated in-circuit pole with 12AX7 r_a ≈ 62 kΩ is ~17.3 kHz.</span>
 </p>
+<p class="mod-summary">
+<span class="lang-ru"><strong>На что обратить внимание:</strong> сглаживание песка может одновременно уменьшить ощущение воздуха, блеска и начальной атаки, особенно с тёмной гитарой или кабинетом. Сравнивайте не только отдельные ноты, но и читаемость аккордов в миксе. Если звук стал слишком закрытым, уменьшите ёмкость или вернитесь к стоку.</span>
+<span class="lang-en"><strong>What to listen for:</strong> reducing fizz can also reduce perceived air, sparkle and pick-edge, especially with a dark guitar or cabinet. Compare not only individual notes but also chord definition in a mix. If the sound becomes too closed-in, use a smaller capacitance or return to stock.</span>
+</p>
 </div>
 <div class="mod-card mod-4">
 <h3><span class="tag tag-4">Mod 4</span><span class="ref">R31 · 475 kΩ</span></h3>
@@ -340,12 +356,20 @@
 <span class="lang-ru"><strong>Мой текущий подход — подбирать ёмкость по вкусу, а не считать 240 пФ обязательным номиналом.</strong> В этой области середины есть и полезная певучесть, поэтому коррекция R31 нужна не каждому. 180 пФ — более мягкий первый вариант: он должен лишь приглушить носовой оттенок, сохранив больше середины и выразительности нот. 240 пФ — более сильная коррекция; если хочется более острого, менее носового звука и плотных риффов в направлении Rectifier, можно попробовать именно его. В моём прослушивании 240 пФ убрал часть полезной середины, поэтому сейчас конденсатор снят; следующий эксперимент — 180 пФ. Это варианты настройки, а не гарантия конкретного фирменного звучания. Перед монтажом идентифицируйте оба вывода R31 только на полностью отключённом и безопасно разряженном усилителе и отдельно проверьте отсутствие опасного DC.</span>
 <span class="lang-en"><strong>My current approach is to choose the capacitance by ear rather than treat 240 pF as mandatory.</strong> This part of the midrange also contributes useful vocal character and sustain, so not every player will want to reduce it. 180 pF is the gentler first option: it should trim some nasal coloration while retaining more midrange presence and note character. 240 pF applies a stronger correction; if you want a sharper, less nasal sound and tighter heavy riffs in a Rectifier-like direction, try that value. In my listening test, 240 pF removed some useful mids, so it is currently disconnected; the next experiment is 180 pF. These are voicing options, not a promise of an exact brand sound. Identify both R31 leads only with the amp unplugged and safely discharged, then separately verify that no hazardous DC remains.</span>
 </p>
+<p class="mod-summary">
+<span class="lang-ru"><strong>На что обратить внимание:</strong> коррекция может убрать не только носовой оттенок, но и часть той самой певучей верхней середины, которая помогает соло звучать выразительно. При чрезмерной коррекции баланс может субъективно сместиться к более жёсткой/режущей верхней середине. Не следует приписывать этому моду точную полосу вроде 1,5–5 кГц без измерения полной схемы: воспринимаемый результат зависит от эквивалентного сопротивления узла и остального тракта.</span>
+<span class="lang-en"><strong>What to listen for:</strong> the correction may remove not only nasal coloration but also some of the vocal upper-mid character that helps lead notes sing. Too much correction can make the remaining upper mids feel harder or more cutting. Do not assign this mod a precise band such as 1.5–5 kHz without measuring the complete circuit; the perceived result depends on the node’s equivalent resistance and the rest of the signal path.</span>
+</p>
 </div>
 <div class="mod-card mod-5">
 <h3><span class="tag tag-5">Mod 5</span><span class="ref">R75 · NFB · 33 kΩ</span></h3>
 <p class="mod-summary">
 <span class="lang-ru"><strong>Добавляем последовательную RC-цепочку 0,01 мкФ + 470 Ом</strong> параллельно штатному резистору R75 (33 кОм) в петле отрицательной обратной связи оконечника. Цепочка формирует дозированный Presence: возвращает верхний «воздух», открытость и более живую динамическую отдачу, компенсируя сглаживание Мода 3 без чрезмерной резкости.</span>
 <span class="lang-en"><strong>Add a 0.01 µF + 470 Ω series RC network</strong> across the stock R75 resistor (33 kΩ) in the power amp negative-feedback loop. This creates a controlled Presence response: restoring high-frequency air, openness and more responsive dynamics while balancing Mod 3 without excessive bite.</span>
+</p>
+<p class="mod-summary">
+<span class="lang-ru"><strong>На что обратить внимание:</strong> Mod 5 меняет глобальную NFB оконечного каскада, а не только локальный фильтр преампа. Подъём Presence добавляет высокочастотной энергии и может сделать звук открытее, но при большом перегрузе и высокой громкости в некоторых сочетаниях гитары, звукоснимателей, кабинета и помещения может усилиться акустическая обратная связь — гитарный свист. Это не обязательный эффект и не то же самое, что электрическое самовозбуждение усилителя. Начинайте проверку с умеренной громкости; при необычном свисте, шуме или нестабильной работе прекратите тест и обратитесь к специалисту. Из-за глобальной NFB влияние возможно и на чистом канале.</span>
+<span class="lang-en"><strong>What to listen for:</strong> Mod 5 changes the power amp’s global NFB loop, not merely a local preamp filter. The Presence lift adds high-frequency energy and can make the amp feel more open, but at high gain and volume some guitar/pickup, cabinet and room combinations may become more prone to acoustic feedback — guitar squeal. This is not an inevitable result, and it is not the same as electrical amplifier oscillation. Start testing at moderate volume; if you hear unusual squealing, noise or unstable operation, stop and consult a qualified technician. Because the NFB loop is global, the change may also affect the clean channel.</span>
 </p>
 </div>
 </section>
@@ -552,6 +576,7 @@
 <span class="lang-ru">Эффект: срез ФВЧ с ~36 Гц до ~44 Гц (с делителем R31: ~53 → ~61 Гц) — подтягивается palm-mute. Падает и импеданс сетки (220 кОм → ~180,3 кОм), а значит и шум, и гул в пружинах реверба. На слух низ становится собраннее, а эквалайзер — внятнее, особенно на басах при включённом Contour.</span>
 <span class="lang-en">Effect: shifts HPF cutoff from ~36 Hz to ~44 Hz (with R31 divider in circuit: ~53 → ~61 Hz), tightening palm-mute response. Also lowers grid impedance (220 kΩ → ~180.3 kΩ), reducing noise floor, and cleans up spring reverb. By ear the low end gets tighter and the EQ more articulate, especially in the bass with Contour engaged.</span>
 </p>
+
 </div>
 <div class="mod-card mod-2">
 <h3><span class="tag tag-2">Mod 2</span><span class="ref">C44</span></h3>
@@ -574,6 +599,7 @@
 <span class="lang-ru">Эффект: V-вырез Contour углубляется с заводских 0,033 мкФ до ~0,043 мкФ. При L1 = 1 Гн резонанс смещается с ~876 Гц до ~768 Гц — почти идеальное попадание в классический слайдер 750 Гц серии Mark. На выходе классическая месовская V-кривая: срезанная середина, плотный низ, сохранённая атака. Учтите: при более глубоком срезе середины верхние частоты и бас начинают звучать острее — это естественное следствие того, что середина «проваливается». Но если нужно сделать мягче - сглаживается Модом №3.</span>
 <span class="lang-en">Effect: deepens the Contour V-scoop from stock 0.033 µF to ~0.043 µF. With L1 = 1 H, resonance shifts from ~876 Hz to ~768 Hz — a near-perfect match to the classic 750 Hz Mark slider. Result: classic Mesa V-curve, scooped mids, tight lows, preserved attack. Note: since we cut the mids deeper, the highs and bass will start to feel sharper and more pronounced — a natural consequence of carving out the middle. But Mod 3 can fix it if needed.</span>
 </p>
+
 </div>
 </div>
 </section>
@@ -1095,8 +1121,8 @@
 </div>
 <div class="epilogue prose">
 <p>
-<span class="lang-ru">Это не попытка превратить Express в другой усилитель, а последовательная настройка его собственного характера. Пять обратимых модов дают набор независимых вариантов, а не обязательную комбинацию, которую нужно включать целиком. 1 МОм параллельно R29 мягко фильтрует инфраниз и сохраняет плотный басовый фундамент. Дополнительные 0,01 мкФ на C44 углубляют Contour V-вырез с резонансом около 768 Гц, но этот мод можно отключить, если хочется сохранить больше певучей середины. 240 пФ на R28 сглаживает транзисторный шип и песок на тянущихся нотах. Mod 4 позволяет дозировать носовую верхнюю середину в перегруженном тракте: 180 пФ — мягче и сохраняет больше певучести, 240 пФ — заметнее убирает середину и подходит для более острого ритм-звука; в текущем тесте конденсатор пока отключён. Mod 5 на R75 — последовательная цепочка 0,01 мкФ + 470 Ом — возвращает дозированную открытость и динамику оконечника. Подбирая включённые моды по вкусу, можно сохранить больше певучей середины или сместить звук в сторону более глубокого Contour и более агрессивного ритм-тонального баланса в связке 5 Вт Class A и штатного 12-дюймового Celestion Vintage 30. Важно: Contour и общая цепь NFB могут влиять на звучание чистого режима; полностью обходятся именно узлы R29/R28/R31. Если вы не уверены в навыках пайки, обратитесь к специалисту. Всегда проверяйте номиналы, соединения и напряжения до монтажа. Приятного звука и мощных рифов!</span>
-<span class="lang-en">This is not an attempt to turn the Express into a different amp, but a careful refinement of its own character. The five reversible mods provide independent voicing options rather than one mandatory all-on combination. A 1 MΩ resistor across R29 gently filters infrasonic energy while preserving the solid bass foundation. The optional 0.01 µF capacitor at C44 creates a deeper, classic Contour V-scoop with resonance around 768 Hz, but can be left out when more vocal mids are preferred. A 240 pF capacitor across R28 smooths transistor-like hiss and fizz on sustained notes. Mod 4 lets the player adjust nasal upper mids in the overdrive path: 180 pF is gentler and retains more vocal character, while 240 pF reduces the mids more decisively for a sharper rhythm voicing; the capacitor is currently disconnected in this test. Mod 5 at R75 — a 0.01 µF + 470 Ω series network — restores controlled openness and power-amp dynamics. By selecting the mods to taste, the player can retain more vocal mids or move toward a deeper Contour and a more aggressive rhythm voicing with the amp in 5 W Class A mode and its stock 12-inch Celestion Vintage 30. Note: Contour and the global NFB loop can still affect the clean sound; it is specifically the R29/R28/R31 nodes that the main CH1 Clean preamp path bypasses. If you are not confident in your soldering skills, consult a qualified technician. Always verify component values, connections and voltages before installation. Enjoy the tone and play powerful riffs!</span>
+<span class="lang-ru">Это не попытка превратить Express в другой усилитель и не полная инженерная переработка его схемы. Это скорее приправить уже хорошо приготовленное блюдо несколькими специями: небольшие изменения могут подчеркнуть нужные свойства, но избыток специй легко нарушит баланс. Пять модов — независимые варианты настройки, а не обязательный комплект. Штатный Express уже может давать именно тот звук, который нужен; иногда достаточно одного изменения, иногда двух-трёх, а иногда лучше ничего не менять. 1 МОм параллельно R29 мягко сдвигает фильтрацию инфраниза; возможный компромисс — более сухое ощущение низа. Дополнительные 0,01 мкФ на C44 углубляют Contour V-вырез примерно до 768 Гц, но могут убрать часть певучей середины. Конденсатор на R28 сглаживает верхний песок, но при чрезмерной коррекции может уменьшить воздух и атаку. Mod 4 на R31 позволяет корректировать носовую верхнюю середину: 180 пФ — мягче, 240 пФ — заметнее; вместе с нежелательным оттенком можно потерять и полезную певучесть. Mod 5 на R75 добавляет Presence в глобальную петлю NFB оконечного каскада: это может открыть верх, но увеличить ВЧ-энергию и в некоторых условиях склонность к акустической обратной связи. Ни один из этих эффектов не универсален. Проверяйте изменения по одному, на разных уровнях громкости, с разными минусовками, отдельно и в миксе; остановитесь на минимальном наборе, который решает конкретную задачу. Например, стоковая середина может лучше сработать для одной Fusion-партии, а более глубокий Contour — для конкретного металлического ритма, но жанр сам по себе ничего не гарантирует. Полная переработка усилителя — совсем другая задача: она требует анализа и расчёта каскадов, режимов ламп, нагрузок, цепей обратной связи и их взаимного влияния. Здесь же речь только о точечных изменениях в существующей схеме, и это не отменяет уважения к исходной инженерной работе Mesa/Boogie. Идея переключаемых вариантов STOCK / BASS / CONTOUR / HIGH CUT / MID / PRESENCE может быть интересным отдельным проектом, но обычные переключатели нельзя просто добавить без проверки схемы, коммутационных режимов, уровней напряжения и переходных процессов. Особенно это касается глобальной NFB: не переключайте и не разрывайте её на работающем усилителе; безопасная переключаемая реализация требует отдельного инженерного проектирования. Contour и глобальная NFB могут влиять на чистый режим; узлы R29/R28/R31 находятся в других участках тракта. Внутри усилителя присутствуют опасные напряжения даже после отключения от сети. Если нет квалификации и оборудования для безопасной проверки, поручите работу специалисту. Перед монтажом необходимо подтвердить номиналы, соединения и фактические напряжения на конкретной ревизии платы.</span>
+<span class="lang-en">This is not an attempt to turn the Express into a different amplifier, nor a complete engineering redesign of its circuit. It is closer to seasoning a dish that is already well prepared: a small adjustment can bring out a quality you want, but too much seasoning can upset the balance. The five mods are independent voicing options, not a mandatory package. The stock Express may already deliver exactly the sound you need; sometimes one change is enough, sometimes two or three, and sometimes the best choice is to leave it untouched. The 1 MΩ resistor across R29 gently shifts the sub-bass filtering; the possible trade-off is a drier-feeling low end. The additional 0.01 µF at C44 deepens the Contour V-scoop to around 768 Hz, but may remove some vocal midrange. The capacitor at R28 smooths upper fizz, but excessive correction may reduce air and pick attack. Mod 4 at R31 adjusts nasal upper mids: 180 pF is gentler, 240 pF more pronounced; along with unwanted coloration, it may also remove useful vocal character. Mod 5 at R75 adds Presence in the power amp’s global NFB loop: it may open up the top end, but it also increases high-frequency energy and can make some setups more prone to acoustic feedback. None of these outcomes is universal. Test one change at a time at different volume levels, with different backing tracks, both on its own and in a mix; keep the smallest set that solves a specific problem. For example, the stock midrange may work better for one Fusion part, while a deeper Contour may suit a particular metal rhythm tone, but genre alone guarantees nothing. A full amplifier redesign is a different undertaking: it requires analysis and calculation of gain stages, tube operating points, loads, feedback networks and their interactions. This guide deals only with targeted changes within the existing circuit, and that distinction does not diminish the engineering work behind the original Mesa/Boogie design. A switchable STOCK / BASS / CONTOUR / HIGH CUT / MID / PRESENCE system could be an interesting separate project, but ordinary toggle switches cannot simply be added without evaluating the circuit, switching states, voltage ratings and transients. This is especially important for the global NFB loop: do not switch or interrupt it while the amplifier is operating; a safe switchable implementation requires its own engineering design. Contour and global NFB may affect the clean mode; R29/R28/R31 are in other parts of the signal path. Hazardous voltages can remain inside the amplifier after it is unplugged. If you lack the qualifications and equipment for safe verification, have a qualified technician do the work. Before installation, confirm component values, circuit connections and actual voltages on the specific board revision.</span>
 </p>
 <p class="sign">— latters8</p>
 </div>
@@ -1104,8 +1130,8 @@
 </main>
 <footer>
 <p>
-<span class="lang-ru">Гайд по модификации Mesa/Boogie Express 5:25 Rev 1 · открытый HTML для GitHub Pages · 100% обратимые моды</span>
-<span class="lang-en">Mesa/Boogie Express 5:25 Rev 1 mod guide · open-source HTML for GitHub Pages · 100% reversible mods</span>
+<span class="lang-ru">Гайд по модификации Mesa/Boogie Express 5:25 Rev 1 · открытый HTML для GitHub Pages · обратимые варианты настройки</span>
+<span class="lang-en">Mesa/Boogie Express 5:25 Rev 1 mod guide · open-source HTML for GitHub Pages · reversible voicing options</span>
 </p>
 <p class="doc-links" id="docs">
 <a href="assets/express-525-550-manual-en.pdf" rel="noopener noreferrer" target="_blank"><span class="lang-ru">Заводское руководство (PDF)</span><span class="lang-en">Factory manual (PDF)</span></a>
